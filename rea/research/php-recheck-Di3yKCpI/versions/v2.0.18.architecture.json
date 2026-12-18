@@ -1,0 +1,41 @@
+{
+  "tag": "v2.0.18",
+  "source": "GitHub release ZIP selected members only, CRC32 checked",
+  "parts": {
+    "Hongguo.Licensing.dll": {
+      "size": 491520,
+      "sha256": "689c1ad56e51117eecb238223b064d1c8bdaedf4e1f1cdfed4598e2430181fb3",
+      "markers": [
+        "activation",
+        "author_domain",
+        "free_limit",
+        "user_access"
+      ],
+      "references_http_assembly": true,
+      "related_application_assemblies": [],
+      "method_categories": {
+        "quota_or_usage": 11,
+        "authorization": 53,
+        "platform_security": 0,
+        "video_models": 0
+      }
+    },
+    "hongguo_core.dll": {
+      "size": 3731456,
+      "sha256": "19bac7ac1e633126b3b2fc6c00b906d097fad336f8b377fd996e5fc58c7816b6",
+      "markers": [
+        "activation",
+        "platform_security_domain",
+        "quota",
+        "user_access",
+        "v5"
+      ],
+      "export_categories": {
+        "v5": 3,
+        "sdi": 2,
+        "licensing": 0
+      },
+      "windows_network_library_import": false
+    }
+  }
+}

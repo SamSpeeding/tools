@@ -1,0 +1,1932 @@
+
+METHOD 0x2820c Hongguo.Engine.Net.UpstreamHttpClient::.ctor SIG 2003011280a01280e015128155010e [(1, 'paths'), (2, 'identity'), (3, 'log')]
+000c ldarg.0           
+000d ldarg.1           
+000e ldarg.2           
+000f ldarg.3           
+0010 ldnull            
+0011 ldnull            
+0012 ldnull            
+0013 ldnull            
+0014 ldnull            
+0015 ldnull            
+0016 call              Hongguo.Engine.Net.UpstreamHttpClient::.ctor
+001b ret               
+
+METHOD 0x28228 Hongguo.Engine.Net.UpstreamHttpClient::.ctor SIG 2009011280a01280e015128155010e12840d1280e415128135010a151283ed04124c12501181851512818101125015128405070e0e1d05124c1250118185151281810115118225021d0511840115128409050e0e124c118185151281810115118225021d05118401 [(1, 'paths'), (2, 'identity'), (3, 'log'), (4, 'apiHandler'), (5, 'playbackOpts'), (6, 'utcNowMs'), (7, 'sdiExchanger'), (8, 'playbackTransport'), (9, 'videoTabTransport')]
+000c ldarg.0           
+000d ldc.i4.1          
+000e ldc.i4.1          
+000f newobj            System.Threading.SemaphoreSlim::.ctor
+0014 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_v5InitLock
+0019 ldarg.0           
+001a ldc.i4.1          
+001b ldc.i4.1          
+001c newobj            System.Threading.SemaphoreSlim::.ctor
+0021 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_sdiLock
+0026 ldarg.0           
+0027 ldc.i4.1          
+0028 ldc.i4.1          
+0029 newobj            System.Threading.SemaphoreSlim::.ctor
+002e stfld             Hongguo.Engine.Net.UpstreamHttpClient::_batchPaceLock
+0033 ldarg.0           
+0034 ldc.i4.1          
+0035 ldc.i4.1          
+0036 newobj            System.Threading.SemaphoreSlim::.ctor
+003b stfld             Hongguo.Engine.Net.UpstreamHttpClient::_singlePaceLock
+0040 ldarg.0           
+0041 call              System.Object::.ctor
+0046 ldarg.0           
+0047 ldarg.1           
+0048 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+004d ldarg.0           
+004e ldarg.2           
+004f stfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+0054 ldarg.0           
+0055 ldarg.3           
+0056 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+005b ldarg.0           
+005c ldarg.s           argument(0x0005)
+005e dup               
+005f brtrue.s          103
+0061 pop               
+0062 call              Hongguo.Engine.Net.PlaybackTimingOptions::get_Default
+0067 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_playbackOpts
+006c ldarg.0           
+006d ldarg.s           argument(0x0006)
+006f dup               
+0070 brtrue.s          146
+0072 pop               
+0073 ldsfld            .<>c::<>9__21_0
+0078 dup               
+0079 brtrue.s          146
+007b pop               
+007c ldsfld            .<>c::<>9
+0081 ldftn             .<>c::<.ctor>b__21_0
+0087 newobj            TypeSpec(15128135010a)::.ctor
+008c dup               
+008d stsfld            .<>c::<>9__21_0
+0092 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_utcNowMs
+0097 ldarg.0           
+0098 ldarg.s           argument(0x0007)
+009a stfld             Hongguo.Engine.Net.UpstreamHttpClient::_sdiExchanger
+009f ldarg.0           
+00a0 ldarg.s           argument(0x0008)
+00a2 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_playbackTransport
+00a7 ldarg.0           
+00a8 ldarg.s           argument(0x0009)
+00aa stfld             Hongguo.Engine.Net.UpstreamHttpClient::_videoTabTransport
+00af ldarg.s           argument(0x0004)
+00b1 dup               
+00b2 brtrue.s          242
+00b4 pop               
+00b5 newobj            System.Net.Http.SocketsHttpHandler::.ctor
+00ba dup               
+00bb ldc.i4.s          10
+00bd conv.i8           
+00be call              System.TimeSpan::FromMinutes
+00c3 callvirt          System.Net.Http.SocketsHttpHandler::set_PooledConnectionLifetime
+00c8 dup               
+00c9 ldc.i4.2          
+00ca conv.i8           
+00cb call              System.TimeSpan::FromMinutes
+00d0 callvirt          System.Net.Http.SocketsHttpHandler::set_PooledConnectionIdleTimeout
+00d5 dup               
+00d6 ldc.i4.s          16
+00d8 callvirt          System.Net.Http.SocketsHttpHandler::set_MaxConnectionsPerServer
+00dd dup               
+00de ldc.i4.3          
+00df callvirt          System.Net.Http.SocketsHttpHandler::set_AutomaticDecompression
+00e4 dup               
+00e5 ldc.i4.1          
+00e6 callvirt          System.Net.Http.SocketsHttpHandler::set_AllowAutoRedirect
+00eb dup               
+00ec ldc.i4.0          
+00ed callvirt          System.Net.Http.SocketsHttpHandler::set_UseCookies
+00f2 stloc.0           
+00f3 ldarg.0           
+00f4 ldloc.0           
+00f5 newobj            System.Net.Http.HttpClient::.ctor
+00fa dup               
+00fb ldc.i4.s          30
+00fd conv.i8           
+00fe call              System.TimeSpan::FromSeconds
+0103 callvirt          System.Net.Http.HttpClient::set_Timeout
+0108 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_apiHttp
+010d newobj            System.Net.Http.SocketsHttpHandler::.ctor
+0112 dup               
+0113 ldc.i4.s          10
+0115 conv.i8           
+0116 call              System.TimeSpan::FromMinutes
+011b callvirt          System.Net.Http.SocketsHttpHandler::set_PooledConnectionLifetime
+0120 dup               
+0121 ldc.i4.2          
+0122 conv.i8           
+0123 call              System.TimeSpan::FromMinutes
+0128 callvirt          System.Net.Http.SocketsHttpHandler::set_PooledConnectionIdleTimeout
+012d dup               
+012e ldc.i4.s          32
+0130 callvirt          System.Net.Http.SocketsHttpHandler::set_MaxConnectionsPerServer
+0135 dup               
+0136 ldc.i4.0          
+0137 callvirt          System.Net.Http.SocketsHttpHandler::set_AutomaticDecompression
+013c dup               
+013d ldc.i4.1          
+013e callvirt          System.Net.Http.SocketsHttpHandler::set_AllowAutoRedirect
+0143 stloc.1           
+0144 ldarg.0           
+0145 ldloc.1           
+0146 newobj            System.Net.Http.HttpClient::.ctor
+014b dup               
+014c ldc.i4.s          60
+014e conv.i8           
+014f call              System.TimeSpan::FromSeconds
+0154 callvirt          System.Net.Http.HttpClient::set_Timeout
+0159 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_cdnHttp
+015e newobj            System.Net.Http.SocketsHttpHandler::.ctor
+0163 dup               
+0164 ldc.i4.5          
+0165 conv.i8           
+0166 call              System.TimeSpan::FromMinutes
+016b callvirt          System.Net.Http.SocketsHttpHandler::set_PooledConnectionLifetime
+0170 dup               
+0171 ldc.i4.1          
+0172 conv.i8           
+0173 call              System.TimeSpan::FromMinutes
+0178 callvirt          System.Net.Http.SocketsHttpHandler::set_PooledConnectionIdleTimeout
+017d dup               
+017e ldc.i4.8          
+017f callvirt          System.Net.Http.SocketsHttpHandler::set_MaxConnectionsPerServer
+0184 dup               
+0185 ldc.i4.0          
+0186 callvirt          System.Net.Http.SocketsHttpHandler::set_AllowAutoRedirect
+018b dup               
+018c ldc.i4.0          
+018d callvirt          System.Net.Http.SocketsHttpHandler::set_UseCookies
+0192 stloc.2           
+0193 ldarg.0           
+0194 ldloc.2           
+0195 newobj            System.Net.Http.HttpClient::.ctor
+019a dup               
+019b ldc.i4.s          10
+019d conv.i8           
+019e call              System.TimeSpan::FromSeconds
+01a3 callvirt          System.Net.Http.HttpClient::set_Timeout
+01a8 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_linkExpandHttp
+01ad ret               
+
+METHOD 0x286d8 Hongguo.Engine.Net.UpstreamHttpClient::SendVideoTabAsync SIG 200715128181011d050e118185020215128139021d050215128155010e15128155010e [(1, 'videoId'), (2, 'ct'), (3, 'allowRegisterOnCooling'), (4, 'restOnEmpty'), (5, 'accepted'), (6, 'answeredBy'), (7, 'silentOn')]
+000c ldloca.s          local(0x0000)
+000e call              TypeSpec(1511819d011d05)::Create
+0013 stfld             .<SendVideoTabAsync>d__43::<>t__builder
+0018 ldloca.s          local(0x0000)
+001a ldarg.0           
+001b stfld             .<SendVideoTabAsync>d__43::<>4__this
+0020 ldloca.s          local(0x0000)
+0022 ldarg.1           
+0023 stfld             .<SendVideoTabAsync>d__43::videoId
+0028 ldloca.s          local(0x0000)
+002a ldarg.2           
+002b stfld             .<SendVideoTabAsync>d__43::ct
+0030 ldloca.s          local(0x0000)
+0032 ldarg.3           
+0033 stfld             .<SendVideoTabAsync>d__43::allowRegisterOnCooling
+0038 ldloca.s          local(0x0000)
+003a ldarg.s           argument(0x0004)
+003c stfld             .<SendVideoTabAsync>d__43::restOnEmpty
+0041 ldloca.s          local(0x0000)
+0043 ldarg.s           argument(0x0005)
+0045 stfld             .<SendVideoTabAsync>d__43::accepted
+004a ldloca.s          local(0x0000)
+004c ldarg.s           argument(0x0006)
+004e stfld             .<SendVideoTabAsync>d__43::answeredBy
+0053 ldloca.s          local(0x0000)
+0055 ldarg.s           argument(0x0007)
+0057 stfld             .<SendVideoTabAsync>d__43::silentOn
+005c ldloca.s          local(0x0000)
+005e ldc.i4.m1         
+005f stfld             .<SendVideoTabAsync>d__43::<>1__state
+0064 ldloca.s          local(0x0000)
+0066 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+006b ldloca.s          local(0x0000)
+006d call              TypeSpec(1511819d011d05)::Start<0a011185b8>
+0072 ldloca.s          local(0x0000)
+0074 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+0079 call              TypeSpec(1511819d011d05)::get_Task
+007e ret               
+
+METHOD 0x28758 Hongguo.Engine.Net.UpstreamHttpClient::BuildVideoTabOriginOrder SIG 2000151279010e []
+000c ldarg.0           
+000d volatile.         
+000f ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_preferredVideoTabOrigin
+0014 stloc.0           
+0015 ldloc.0           
+0016 call              System.String::IsNullOrEmpty
+001b brtrue.s          52
+001d ldsfld            Hongguo.Engine.Net.UpstreamHttpClient::DefaultVideoTabOrigins
+0022 call              TypeSpec(151180a5010e)::op_Implicit
+0027 ldloc.0           
+0028 call              System.StringComparer::get_OrdinalIgnoreCase
+002d call              System.MemoryExtensions::Contains<0a010e>
+0032 brtrue.s          58
+0034 ldsfld            Hongguo.Engine.Net.UpstreamHttpClient::DefaultVideoTabOrigins
+0039 ret               
+003a ldsfld            Hongguo.Engine.Net.UpstreamHttpClient::DefaultVideoTabOrigins
+003f ldlen             
+0040 conv.i4           
+0041 newobj            TypeSpec(15128085010e)::.ctor
+0046 dup               
+0047 ldloc.0           
+0048 callvirt          TypeSpec(15128085010e)::Add
+004d stloc.1           
+004e ldsfld            Hongguo.Engine.Net.UpstreamHttpClient::DefaultVideoTabOrigins
+0053 stloc.2           
+0054 ldc.i4.0          
+0055 stloc.3           
+0056 br.s              116
+0058 ldloc.2           
+0059 ldloc.3           
+005a ldelem.ref        
+005b stloc.s           local(0x0004)
+005d ldloc.s           local(0x0004)
+005f ldloc.0           
+0060 ldc.i4.5          
+0061 call              System.String::Equals
+0066 brtrue.s          112
+0068 ldloc.1           
+0069 ldloc.s           local(0x0004)
+006b callvirt          TypeSpec(15128085010e)::Add
+0070 ldloc.3           
+0071 ldc.i4.1          
+0072 add               
+0073 stloc.3           
+0074 ldloc.3           
+0075 ldloc.2           
+0076 ldlen             
+0077 conv.i4           
+0078 blt.s             88
+007a ldloc.1           
+007b ret               
+
+METHOD 0x287d4 Hongguo.Engine.Net.UpstreamHttpClient::ProbeVideoTabOriginsAsync SIG 20051512818101151183f5041d05020202151279010e0e0e124c118185 [(0, ''), (1, 'origins'), (2, 'pathname'), (3, 'videoId'), (4, 'device'), (5, 'ct')]
+000c ldloca.s          local(0x0000)
+000e call              TypeSpec(1511819d01151183f5041d05020202)::Create
+0013 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+0018 ldloca.s          local(0x0000)
+001a ldarg.0           
+001b stfld             .<ProbeVideoTabOriginsAsync>d__45::<>4__this
+0020 ldloca.s          local(0x0000)
+0022 ldarg.1           
+0023 stfld             .<ProbeVideoTabOriginsAsync>d__45::origins
+0028 ldloca.s          local(0x0000)
+002a ldarg.2           
+002b stfld             .<ProbeVideoTabOriginsAsync>d__45::pathname
+0030 ldloca.s          local(0x0000)
+0032 ldarg.3           
+0033 stfld             .<ProbeVideoTabOriginsAsync>d__45::videoId
+0038 ldloca.s          local(0x0000)
+003a ldarg.s           argument(0x0004)
+003c stfld             .<ProbeVideoTabOriginsAsync>d__45::device
+0041 ldloca.s          local(0x0000)
+0043 ldarg.s           argument(0x0005)
+0045 stfld             .<ProbeVideoTabOriginsAsync>d__45::ct
+004a ldloca.s          local(0x0000)
+004c ldc.i4.m1         
+004d stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+0052 ldloca.s          local(0x0000)
+0054 ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+0059 ldloca.s          local(0x0000)
+005b call              TypeSpec(1511819d01151183f5041d05020202)::Start<0a01118590>
+0060 ldloca.s          local(0x0000)
+0062 ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+0067 call              TypeSpec(1511819d01151183f5041d05020202)::get_Task
+006c ret               
+
+METHOD 0x28ec0 Hongguo.Engine.Net.UpstreamHttpClient::EnsureV5MaterialLoadedAsync SIG 200112815d118185 [(1, 'ct')]
+000c ldloca.s          local(0x0000)
+000e call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Create
+0013 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+0018 ldloca.s          local(0x0000)
+001a ldarg.0           
+001b stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>4__this
+0020 ldloca.s          local(0x0000)
+0022 ldarg.1           
+0023 stfld             .<EnsureV5MaterialLoadedAsync>d__63::ct
+0028 ldloca.s          local(0x0000)
+002a ldc.i4.m1         
+002b stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0030 ldloca.s          local(0x0000)
+0032 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+0037 ldloca.s          local(0x0000)
+0039 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Start<0a01118574>
+003e ldloca.s          local(0x0000)
+0040 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+0045 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::get_Task
+004a ret               
+
+METHOD 0x28f0c Hongguo.Engine.Net.UpstreamHttpClient::TryLoadBundledV5Material SIG 20010208 [(1, 'expectedLen')]
+000c ldtoken           Hongguo.Engine.Net.UpstreamHttpClient
+0011 call              System.Type::GetTypeFromHandle
+0016 callvirt          System.Type::get_Assembly
+001b ldstr             'Hongguo.Engine.Assets.metasec-v5-74532.cache'
+0020 callvirt          System.Reflection.Assembly::GetManifestResourceStream
+0025 stloc.0           
+0026 ldloc.0           
+0027 brtrue.s          48
+0029 ldc.i4.0          
+002a stloc.3           
+002b leave             321
+0030 ldarg.1           
+0031 newobj            System.IO.MemoryStream::.ctor
+0036 stloc.1           
+0037 ldloc.0           
+0038 ldloc.1           
+0039 callvirt          System.IO.Stream::CopyTo
+003e ldloc.1           
+003f callvirt          System.IO.MemoryStream::ToArray
+0044 stloc.2           
+0045 ldloc.2           
+0046 ldlen             
+0047 conv.i4           
+0048 ldarg.1           
+0049 beq.s             82
+004b ldc.i4.0          
+004c stloc.3           
+004d leave             321
+0052 ldloc.2           
+0053 call              TypeSpec(151180a50105)::op_Implicit
+0058 call              Hongguo.Core.Interop.NativeCore::InitV5Material
+005d ldc.i4.5          
+005e ldc.i4.2          
+005f newobj            System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor
+0064 stloc.s           local(0x0004)
+0066 ldloca.s          local(0x0004)
+0068 ldarg.0           
+0069 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+006e callvirt          Hongguo.Engine.Storage.EnginePaths::get_V5MaterialCacheFile
+0073 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted
+0078 ldloca.s          local(0x0004)
+007a ldstr             '.'
+007f call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+0084 ldloca.s          local(0x0004)
+0086 call              System.Guid::NewGuid
+008b ldstr             'N'
+0090 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<0a011183dd>
+0095 ldloca.s          local(0x0004)
+0097 ldstr             '.tmp'
+009c call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+00a1 ldloca.s          local(0x0004)
+00a3 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear
+00a8 dup               
+00a9 ldloc.2           
+00aa call              System.IO.File::WriteAllBytes
+00af ldarg.0           
+00b0 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+00b5 callvirt          Hongguo.Engine.Storage.EnginePaths::get_V5MaterialCacheFile
+00ba ldc.i4.1          
+00bb call              System.IO.File::Move
+00c0 ldarg.0           
+00c1 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+00c6 ldstr             'Loaded bundled MetaSec v5 material.'
+00cb callvirt          TypeSpec(15128155010e)::Invoke
+00d0 ldc.i4.1          
+00d1 stloc.3           
+00d2 leave.s           321
+00d4 ldloc.1           
+00d5 brfalse.s         221
+00d7 ldloc.1           
+00d8 callvirt          System.IDisposable::Dispose
+00dd endfinally        
+00de ldloc.0           
+00df brfalse.s         231
+00e1 ldloc.0           
+00e2 callvirt          System.IDisposable::Dispose
+00e7 endfinally        
+00e8 isinst            System.Exception
+00ed dup               
+00ee brtrue.s          244
+00f0 pop               
+00f1 ldc.i4.0          
+00f2 br.s              286
+00f4 stloc.s           local(0x0005)
+00f6 ldloc.s           local(0x0005)
+00f8 isinst            System.IO.IOException
+00fd brtrue.s          273
+00ff ldloc.s           local(0x0005)
+0101 isinst            System.UnauthorizedAccessException
+0106 brtrue.s          273
+0108 ldloc.s           local(0x0005)
+010a isinst            Hongguo.Core.Interop.NativeCoreException
+010f brfalse.s         278
+0111 ldc.i4.1          
+0112 stloc.s           local(0x0006)
+0114 br.s              281
+0116 ldc.i4.0          
+0117 stloc.s           local(0x0006)
+0119 ldloc.s           local(0x0006)
+011b ldc.i4.0          
+011c cgt.un            
+011e endfilter         
+0120 pop               
+0121 ldarg.0           
+0122 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+0127 ldstr             'Bundled MetaSec v5 material was skipped: '
+012c ldloc.s           local(0x0005)
+012e callvirt          System.Exception::get_Message
+0133 call              System.String::Concat
+0138 callvirt          TypeSpec(15128155010e)::Invoke
+013d ldc.i4.0          
+013e stloc.3           
+013f leave.s           321
+0141 ldloc.3           
+0142 ret               
+
+METHOD 0x54860 .<EnsureV5MaterialLoadedAsync>d__63::MoveNext SIG 200001 []
+000c ldarg.0           
+000d ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0012 stloc.0           
+0013 ldarg.0           
+0014 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<>4__this
+0019 stloc.1           
+001a ldloc.0           
+001b brfalse.s         124
+001d ldloc.0           
+001e ldc.i4.1          
+001f sub               
+0020 ldc.i4.2          
+0021 ble.un.s          159
+0023 call              Hongguo.Core.Interop.NativeCore::HasV5Material
+0028 brfalse.s         47
+002a leave             1045
+002f ldloc.1           
+0030 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_v5InitLock
+0035 ldarg.0           
+0036 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::ct
+003b callvirt          System.Threading.SemaphoreSlim::WaitAsync
+0040 ldc.i4.0          
+0041 callvirt          System.Threading.Tasks.Task::ConfigureAwait
+0046 stloc.s           local(0x0004)
+0048 ldloca.s          local(0x0004)
+004a call              System.Runtime.CompilerServices.ConfiguredTaskAwaitable::GetAwaiter
+004f stloc.3           
+0050 ldloca.s          local(0x0003)
+0052 call              .ConfiguredTaskAwaiter::get_IsCompleted
+0057 brtrue.s          152
+0059 ldarg.0           
+005a ldc.i4.0          
+005b dup               
+005c stloc.0           
+005d stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0062 ldarg.0           
+0063 ldloc.3           
+0064 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__1
+0069 ldarg.0           
+006a ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+006f ldloca.s          local(0x0003)
+0071 ldarg.0           
+0072 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<0a021181b1118574>
+0077 leave             1064
+007c ldarg.0           
+007d ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__1
+0082 stloc.3           
+0083 ldarg.0           
+0084 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>u__1
+0089 initobj           .ConfiguredTaskAwaiter
+008f ldarg.0           
+0090 ldc.i4.m1         
+0091 dup               
+0092 stloc.0           
+0093 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0098 ldloca.s          local(0x0003)
+009a call              .ConfiguredTaskAwaiter::GetResult
+009f nop               
+00a0 ldloc.0           
+00a1 ldc.i4.1          
+00a2 sub               
+00a3 switch            [243, 620, 904]
+00b4 call              Hongguo.Core.Interop.NativeCore::HasV5Material
+00b9 brfalse.s         192
+00bb leave             1045
+00c0 ldarg.0           
+00c1 ldc.i4            5412313
+00c6 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<expectedLen>5__2
+00cb ldloc.1           
+00cc ldarg.0           
+00cd ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<expectedLen>5__2
+00d2 call              Hongguo.Engine.Net.UpstreamHttpClient::TryLoadBundledV5Material
+00d7 brfalse.s         222
+00d9 leave             1045
+00de ldloc.1           
+00df ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+00e4 callvirt          Hongguo.Engine.Storage.EnginePaths::get_V5MaterialCacheFile
+00e9 call              System.IO.File::Exists
+00ee brfalse           449
+00f3 nop               
+00f4 ldloc.0           
+00f5 ldc.i4.1          
+00f6 beq.s             332
+00f8 ldloc.1           
+00f9 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+00fe callvirt          Hongguo.Engine.Storage.EnginePaths::get_V5MaterialCacheFile
+0103 ldarg.0           
+0104 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::ct
+0109 call              System.IO.File::ReadAllBytesAsync
+010e ldc.i4.0          
+010f callvirt          TypeSpec(15128181011d05)::ConfigureAwait
+0114 stloc.s           local(0x000A)
+0116 ldloca.s          local(0x000A)
+0118 call              TypeSpec(15118195011d05)::GetAwaiter
+011d stloc.s           local(0x0009)
+011f ldloca.s          local(0x0009)
+0121 call              TypeSpec(15118199011d05)::get_IsCompleted
+0126 brtrue.s          361
+0128 ldarg.0           
+0129 ldc.i4.1          
+012a dup               
+012b stloc.0           
+012c stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0131 ldarg.0           
+0132 ldloc.s           local(0x0009)
+0134 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__2
+0139 ldarg.0           
+013a ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+013f ldloca.s          local(0x0009)
+0141 ldarg.0           
+0142 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<0a0215118199011d05118574>
+0147 leave             1064
+014c ldarg.0           
+014d ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__2
+0152 stloc.s           local(0x0009)
+0154 ldarg.0           
+0155 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>u__2
+015a initobj           TypeSpec(15118199011d05)
+0160 ldarg.0           
+0161 ldc.i4.m1         
+0162 dup               
+0163 stloc.0           
+0164 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0169 ldloca.s          local(0x0009)
+016b call              TypeSpec(15118199011d05)::GetResult
+0170 stloc.s           local(0x0008)
+0172 ldloc.s           local(0x0008)
+0174 ldlen             
+0175 conv.i4           
+0176 ldarg.0           
+0177 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<expectedLen>5__2
+017c bne.un.s          415
+017e ldloc.s           local(0x0008)
+0180 call              TypeSpec(151180a50105)::op_Implicit
+0185 call              Hongguo.Core.Interop.NativeCore::InitV5Material
+018a ldloc.1           
+018b ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+0190 ldstr             'Loaded cached MetaSec v5 material.'
+0195 callvirt          TypeSpec(15128155010e)::Invoke
+019a leave             1045
+019f leave.s           449
+01a1 stloc.s           local(0x000B)
+01a3 ldloc.1           
+01a4 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+01a9 ldstr             'Cached v5 material failed integrity check, re-downloading: '
+01ae ldloc.s           local(0x000B)
+01b0 callvirt          System.Exception::get_Message
+01b5 call              System.String::Concat
+01ba callvirt          TypeSpec(15128155010e)::Invoke
+01bf leave.s           449
+01c1 ldarg.0           
+01c2 ldloc.1           
+01c3 ldc.i4            68002997
+01c8 conv.i8           
+01c9 ldc.i4            3914490
+01ce ldarg.0           
+01cf ldfld             .<EnsureV5MaterialLoadedAsync>d__63::ct
+01d4 call              Hongguo.Engine.Net.UpstreamHttpClient::FetchApkSliceAsync
+01d9 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<dexTask>5__3
+01de ldarg.0           
+01df ldloc.1           
+01e0 ldc.i4            115882007
+01e5 conv.i8           
+01e6 ldc.i4            1497823
+01eb ldarg.0           
+01ec ldfld             .<EnsureV5MaterialLoadedAsync>d__63::ct
+01f1 call              Hongguo.Engine.Net.UpstreamHttpClient::FetchApkSliceAsync
+01f6 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<elfTask>5__4
+01fb ldloca.s          local(0x0002)
+01fd initobj           TypeSpec(151182c10115128181011d05)
+0203 ldloca.s          local(0x0002)
+0205 ldc.i4.0          
+0206 call              .<PrivateImplementationDetails>::InlineArrayElementRef<0a02151182c10115128181011d0515128181011d05>
+020b ldarg.0           
+020c ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<dexTask>5__3
+0211 stind.ref         
+0212 ldloca.s          local(0x0002)
+0214 ldc.i4.1          
+0215 call              .<PrivateImplementationDetails>::InlineArrayElementRef<0a02151182c10115128181011d0515128181011d05>
+021a ldarg.0           
+021b ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<elfTask>5__4
+0220 stind.ref         
+0221 ldloca.s          local(0x0002)
+0223 ldc.i4.2          
+0224 call              .<PrivateImplementationDetails>::InlineArrayAsReadOnlySpan<0a02151182c10115128181011d0515128181011d05>
+0229 call              System.Threading.Tasks.Task::WhenAll<0a011d05>
+022e ldc.i4.0          
+022f callvirt          TypeSpec(15128181011d1d05)::ConfigureAwait
+0234 stloc.s           local(0x000D)
+0236 ldloca.s          local(0x000D)
+0238 call              TypeSpec(15118195011d1d05)::GetAwaiter
+023d stloc.s           local(0x000C)
+023f ldloca.s          local(0x000C)
+0241 call              TypeSpec(15118199011d1d05)::get_IsCompleted
+0246 brtrue.s          649
+0248 ldarg.0           
+0249 ldc.i4.2          
+024a dup               
+024b stloc.0           
+024c stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0251 ldarg.0           
+0252 ldloc.s           local(0x000C)
+0254 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__3
+0259 ldarg.0           
+025a ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+025f ldloca.s          local(0x000C)
+0261 ldarg.0           
+0262 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<0a0215118199011d1d05118574>
+0267 leave             1064
+026c ldarg.0           
+026d ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__3
+0272 stloc.s           local(0x000C)
+0274 ldarg.0           
+0275 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>u__3
+027a initobj           TypeSpec(15118199011d1d05)
+0280 ldarg.0           
+0281 ldc.i4.m1         
+0282 dup               
+0283 stloc.0           
+0284 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0289 ldloca.s          local(0x000C)
+028b call              TypeSpec(15118199011d1d05)::GetResult
+0290 pop               
+0291 ldarg.0           
+0292 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<dexTask>5__3
+0297 callvirt          TypeSpec(15128181011d05)::get_Result
+029c stloc.s           local(0x0005)
+029e ldarg.0           
+029f ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<elfTask>5__4
+02a4 callvirt          TypeSpec(15128181011d05)::get_Result
+02a9 stloc.s           local(0x0006)
+02ab ldloc.s           local(0x0005)
+02ad ldlen             
+02ae conv.i4           
+02af ldloc.s           local(0x0006)
+02b1 ldlen             
+02b2 conv.i4           
+02b3 add               
+02b4 newarr            System.Byte
+02b9 stloc.s           local(0x0007)
+02bb ldloc.s           local(0x0005)
+02bd ldc.i4.0          
+02be ldloc.s           local(0x0007)
+02c0 ldc.i4.0          
+02c1 ldloc.s           local(0x0005)
+02c3 ldlen             
+02c4 conv.i4           
+02c5 call              System.Buffer::BlockCopy
+02ca ldloc.s           local(0x0006)
+02cc ldc.i4.0          
+02cd ldloc.s           local(0x0007)
+02cf ldloc.s           local(0x0005)
+02d1 ldlen             
+02d2 conv.i4           
+02d3 ldloc.s           local(0x0006)
+02d5 ldlen             
+02d6 conv.i4           
+02d7 call              System.Buffer::BlockCopy
+02dc ldloc.s           local(0x0007)
+02de call              TypeSpec(151180a50105)::op_Implicit
+02e3 call              Hongguo.Core.Interop.NativeCore::InitV5Material
+02e8 ldarg.0           
+02e9 ldc.i4.5          
+02ea ldc.i4.2          
+02eb newobj            System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor
+02f0 stloc.s           local(0x000E)
+02f2 ldloca.s          local(0x000E)
+02f4 ldloc.1           
+02f5 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+02fa callvirt          Hongguo.Engine.Storage.EnginePaths::get_V5MaterialCacheFile
+02ff call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted
+0304 ldloca.s          local(0x000E)
+0306 ldstr             '.'
+030b call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+0310 ldloca.s          local(0x000E)
+0312 call              System.Guid::NewGuid
+0317 ldstr             'N'
+031c call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<0a011183dd>
+0321 ldloca.s          local(0x000E)
+0323 ldstr             '.tmp'
+0328 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+032d ldloca.s          local(0x000E)
+032f call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear
+0334 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<temp>5__5
+0339 ldarg.0           
+033a ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<temp>5__5
+033f ldloc.s           local(0x0007)
+0341 ldarg.0           
+0342 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::ct
+0347 call              System.IO.File::WriteAllBytesAsync
+034c ldc.i4.0          
+034d callvirt          System.Threading.Tasks.Task::ConfigureAwait
+0352 stloc.s           local(0x0004)
+0354 ldloca.s          local(0x0004)
+0356 call              System.Runtime.CompilerServices.ConfiguredTaskAwaitable::GetAwaiter
+035b stloc.3           
+035c ldloca.s          local(0x0003)
+035e call              .ConfiguredTaskAwaiter::get_IsCompleted
+0363 brtrue.s          932
+0365 ldarg.0           
+0366 ldc.i4.3          
+0367 dup               
+0368 stloc.0           
+0369 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+036e ldarg.0           
+036f ldloc.3           
+0370 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__1
+0375 ldarg.0           
+0376 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+037b ldloca.s          local(0x0003)
+037d ldarg.0           
+037e call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<0a021181b1118574>
+0383 leave             1064
+0388 ldarg.0           
+0389 ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<>u__1
+038e stloc.3           
+038f ldarg.0           
+0390 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>u__1
+0395 initobj           .ConfiguredTaskAwaiter
+039b ldarg.0           
+039c ldc.i4.m1         
+039d dup               
+039e stloc.0           
+039f stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+03a4 ldloca.s          local(0x0003)
+03a6 call              .ConfiguredTaskAwaiter::GetResult
+03ab ldarg.0           
+03ac ldfld             .<EnsureV5MaterialLoadedAsync>d__63::<temp>5__5
+03b1 ldloc.1           
+03b2 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_paths
+03b7 callvirt          Hongguo.Engine.Storage.EnginePaths::get_V5MaterialCacheFile
+03bc ldc.i4.1          
+03bd call              System.IO.File::Move
+03c2 ldloc.1           
+03c3 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+03c8 ldstr             'Verified and cached MetaSec v5 material from upstream APK ranges.'
+03cd callvirt          TypeSpec(15128155010e)::Invoke
+03d2 ldarg.0           
+03d3 ldnull            
+03d4 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<dexTask>5__3
+03d9 ldarg.0           
+03da ldnull            
+03db stfld             .<EnsureV5MaterialLoadedAsync>d__63::<elfTask>5__4
+03e0 ldarg.0           
+03e1 ldnull            
+03e2 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<temp>5__5
+03e7 leave.s           1018
+03e9 ldloc.0           
+03ea ldc.i4.0          
+03eb bge.s             1017
+03ed ldloc.1           
+03ee ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_v5InitLock
+03f3 callvirt          System.Threading.SemaphoreSlim::Release
+03f8 pop               
+03f9 endfinally        
+03fa leave.s           1045
+03fc stloc.s           local(0x000F)
+03fe ldarg.0           
+03ff ldc.i4.s          -2
+0401 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+0406 ldarg.0           
+0407 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+040c ldloc.s           local(0x000F)
+040e call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetException
+0413 leave.s           1064
+0415 ldarg.0           
+0416 ldc.i4.s          -2
+0418 stfld             .<EnsureV5MaterialLoadedAsync>d__63::<>1__state
+041d ldarg.0           
+041e ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+0423 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetResult
+0428 ret               
+
+METHOD 0x54cd8 .<EnsureV5MaterialLoadedAsync>d__63::SetStateMachine SIG 20010112818d [(1, 'stateMachine')]
+0001 ldarg.0           
+0002 ldflda            .<EnsureV5MaterialLoadedAsync>d__63::<>t__builder
+0007 ldarg.1           
+0008 call              System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetStateMachine
+000d ret               
+
+METHOD 0x55bd4 .<ProbeVideoTabOriginsAsync>d__45::MoveNext SIG 200001 []
+000c ldarg.0           
+000d ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+0012 stloc.0           
+0013 ldarg.0           
+0014 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>4__this
+0019 stloc.1           
+001a ldloc.0           
+001b ldc.i4.2          
+001c ble.un.s          68
+001e ldarg.0           
+001f ldc.i4.0          
+0020 stfld             .<ProbeVideoTabOriginsAsync>d__45::<hardAuthError>5__2
+0025 ldarg.0           
+0026 ldc.i4.0          
+0027 stfld             .<ProbeVideoTabOriginsAsync>d__45::<sawEmpty200>5__3
+002c ldarg.0           
+002d ldc.i4.0          
+002e stfld             .<ProbeVideoTabOriginsAsync>d__45::<anySuccessHttp>5__4
+0033 ldarg.0           
+0034 ldarg.0           
+0035 ldfld             .<ProbeVideoTabOriginsAsync>d__45::origins
+003a callvirt          TypeSpec(15126d010e)::GetEnumerator
+003f stfld             .<ProbeVideoTabOriginsAsync>d__45::<>7__wrap4
+0044 nop               
+0045 ldloc.0           
+0046 brfalse           225
+004b ldloc.0           
+004c ldc.i4.1          
+004d sub               
+004e ldc.i4.1          
+004f ble.un            463
+0054 br                1279
+0059 ldarg.0           
+005a ldarg.0           
+005b ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>7__wrap4
+0060 callvirt          TypeSpec(151271010e)::get_Current
+0065 stfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+006a ldarg.0           
+006b ldflda            .<ProbeVideoTabOriginsAsync>d__45::ct
+0070 call              System.Threading.CancellationToken::ThrowIfCancellationRequested
+0075 ldloc.1           
+0076 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_videoTabTransport
+007b brfalse           391
+0080 ldloc.1           
+0081 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_videoTabTransport
+0086 ldarg.0           
+0087 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+008c ldarg.0           
+008d ldfld             .<ProbeVideoTabOriginsAsync>d__45::videoId
+0092 ldarg.0           
+0093 ldfld             .<ProbeVideoTabOriginsAsync>d__45::device
+0098 ldarg.0           
+0099 ldfld             .<ProbeVideoTabOriginsAsync>d__45::ct
+009e callvirt          TypeSpec(15128409050e0e124c118185151281810115118225021d05118401)::Invoke
+00a3 ldc.i4.0          
+00a4 callvirt          TypeSpec(151281810115118225021d05118401)::ConfigureAwait
+00a9 stloc.s           local(0x0008)
+00ab ldloca.s          local(0x0008)
+00ad call              TypeSpec(151181950115118225021d05118401)::GetAwaiter
+00b2 stloc.s           local(0x0007)
+00b4 ldloca.s          local(0x0007)
+00b6 call              TypeSpec(151181990115118225021d05118401)::get_IsCompleted
+00bb brtrue.s          254
+00bd ldarg.0           
+00be ldc.i4.0          
+00bf dup               
+00c0 stloc.0           
+00c1 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+00c6 ldarg.0           
+00c7 ldloc.s           local(0x0007)
+00c9 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>u__1
+00ce ldarg.0           
+00cf ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+00d4 ldloca.s          local(0x0007)
+00d6 ldarg.0           
+00d7 call              TypeSpec(1511819d01151183f5041d05020202)::AwaitUnsafeOnCompleted<0a02151181990115118225021d05118401118590>
+00dc leave             1404
+00e1 ldarg.0           
+00e2 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>u__1
+00e7 stloc.s           local(0x0007)
+00e9 ldarg.0           
+00ea ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>u__1
+00ef initobj           TypeSpec(151181990115118225021d05118401)
+00f5 ldarg.0           
+00f6 ldc.i4.m1         
+00f7 dup               
+00f8 stloc.0           
+00f9 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+00fe ldloca.s          local(0x0007)
+0100 call              TypeSpec(151181990115118225021d05118401)::GetResult
+0105 dup               
+0106 ldfld             TypeSpec(15118225021d05118401)::Item1
+010b stloc.s           local(0x0005)
+010d ldfld             TypeSpec(15118225021d05118401)::Item2
+0112 stloc.s           local(0x0006)
+0114 ldloc.s           local(0x0006)
+0116 ldloc.s           local(0x0005)
+0118 call              Hongguo.Engine.Net.UpstreamHttpClient::IsSuccessPlaybackBytes
+011d brfalse.s         317
+011f ldloc.1           
+0120 ldarg.0           
+0121 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+0126 volatile.         
+0128 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_preferredVideoTabOrigin
+012d ldloc.s           local(0x0005)
+012f ldc.i4.0          
+0130 ldc.i4.0          
+0131 ldc.i4.1          
+0132 newobj            TypeSpec(151183f5041d05020202)::.ctor
+0137 stloc.2           
+0138 leave             1384
+013d ldloc.s           local(0x0006)
+013f ldloc.s           local(0x0005)
+0141 call              Hongguo.Engine.Net.UpstreamHttpClient::IsHardAuthStatus
+0146 brfalse.s         340
+0148 ldarg.0           
+0149 ldc.i4.1          
+014a stfld             .<ProbeVideoTabOriginsAsync>d__45::<hardAuthError>5__2
+014f br                1295
+0154 ldloc.s           local(0x0006)
+0156 ldc.i4            200
+015b blt               1279
+0160 ldloc.s           local(0x0006)
+0162 ldc.i4            300
+0167 bge               1279
+016c ldarg.0           
+016d ldc.i4.1          
+016e stfld             .<ProbeVideoTabOriginsAsync>d__45::<anySuccessHttp>5__4
+0173 ldloc.s           local(0x0005)
+0175 ldlen             
+0176 brtrue            1279
+017b ldarg.0           
+017c ldc.i4.1          
+017d stfld             .<ProbeVideoTabOriginsAsync>d__45::<sawEmpty200>5__3
+0182 br                1279
+0187 ldloc.1           
+0188 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_utcNowMs
+018d callvirt          TypeSpec(15128135010a)::Invoke
+0192 stloc.3           
+0193 ldarg.0           
+0194 ldfld             .<ProbeVideoTabOriginsAsync>d__45::device
+0199 callvirt          Hongguo.Engine.StoredDeviceState::get_ProfileJson
+019e ldarg.0           
+019f ldfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+01a4 ldarg.0           
+01a5 ldfld             .<ProbeVideoTabOriginsAsync>d__45::pathname
+01aa ldarg.0           
+01ab ldfld             .<ProbeVideoTabOriginsAsync>d__45::videoId
+01b0 ldloc.3           
+01b1 call              Hongguo.Core.Interop.NativeCore::SignTabV5
+01b6 stloc.s           local(0x0004)
+01b8 ldarg.0           
+01b9 call              System.Net.Http.HttpMethod::get_Get
+01be ldloc.s           local(0x0004)
+01c0 callvirt          Hongguo.Core.Interop.NativeSignedRequest::get_Url
+01c5 newobj            System.Net.Http.HttpRequestMessage::.ctor
+01ca stfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+01cf nop               
+01d0 ldloc.0           
+01d1 ldc.i4.1          
+01d2 sub               
+01d3 ldc.i4.1          
+01d4 ble.un.s          591
+01d6 ldloc.s           local(0x0004)
+01d8 callvirt          Hongguo.Core.Interop.NativeSignedRequest::get_Headers
+01dd callvirt          TypeSpec(15126d011511812d020e0e)::GetEnumerator
+01e2 stloc.s           local(0x0009)
+01e4 br.s              546
+01e6 ldloc.s           local(0x0009)
+01e8 callvirt          TypeSpec(151271011511812d020e0e)::get_Current
+01ed stloc.s           local(0x000A)
+01ef ldloca.s          local(0x000A)
+01f1 call              TypeSpec(1511812d020e0e)::get_Key
+01f6 ldstr             'content-type'
+01fb ldc.i4.5          
+01fc callvirt          System.String::Equals
+0201 brtrue.s          546
+0203 ldarg.0           
+0204 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+0209 callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+020e ldloca.s          local(0x000A)
+0210 call              TypeSpec(1511812d020e0e)::get_Key
+0215 ldloca.s          local(0x000A)
+0217 call              TypeSpec(1511812d020e0e)::get_Value
+021c callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+0221 pop               
+0222 ldloc.s           local(0x0009)
+0224 callvirt          System.Collections.IEnumerator::MoveNext
+0229 brtrue.s          486
+022b leave.s           573
+022d ldloc.0           
+022e ldc.i4.0          
+022f bge.s             572
+0231 ldloc.s           local(0x0009)
+0233 brfalse.s         572
+0235 ldloc.s           local(0x0009)
+0237 callvirt          System.IDisposable::Dispose
+023c endfinally        
+023d ldloc.1           
+023e ldarg.0           
+023f ldfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+0244 ldarg.0           
+0245 ldfld             .<ProbeVideoTabOriginsAsync>d__45::device
+024a call              Hongguo.Engine.Net.UpstreamHttpClient::ApplyReadingContextHeaders
+024f nop               
+0250 ldloc.0           
+0251 ldc.i4.1          
+0252 beq.s             689
+0254 ldloc.0           
+0255 ldc.i4.2          
+0256 beq               735
+025b ldloc.1           
+025c ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_apiHttp
+0261 ldarg.0           
+0262 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+0267 ldc.i4.1          
+0268 ldarg.0           
+0269 ldfld             .<ProbeVideoTabOriginsAsync>d__45::ct
+026e callvirt          System.Net.Http.HttpClient::SendAsync
+0273 ldc.i4.0          
+0274 callvirt          TypeSpec(15128181011282c9)::ConfigureAwait
+0279 stloc.s           local(0x000E)
+027b ldloca.s          local(0x000E)
+027d call              TypeSpec(15118195011282c9)::GetAwaiter
+0282 stloc.s           local(0x000D)
+0284 ldloca.s          local(0x000D)
+0286 call              TypeSpec(15118199011282c9)::get_IsCompleted
+028b brtrue.s          718
+028d ldarg.0           
+028e ldc.i4.1          
+028f dup               
+0290 stloc.0           
+0291 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+0296 ldarg.0           
+0297 ldloc.s           local(0x000D)
+0299 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>u__2
+029e ldarg.0           
+029f ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+02a4 ldloca.s          local(0x000D)
+02a6 ldarg.0           
+02a7 call              TypeSpec(1511819d01151183f5041d05020202)::AwaitUnsafeOnCompleted<0a0215118199011282c9118590>
+02ac leave             1404
+02b1 ldarg.0           
+02b2 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>u__2
+02b7 stloc.s           local(0x000D)
+02b9 ldarg.0           
+02ba ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>u__2
+02bf initobj           TypeSpec(15118199011282c9)
+02c5 ldarg.0           
+02c6 ldc.i4.m1         
+02c7 dup               
+02c8 stloc.0           
+02c9 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+02ce ldloca.s          local(0x000D)
+02d0 call              TypeSpec(15118199011282c9)::GetResult
+02d5 stloc.s           local(0x000C)
+02d7 ldarg.0           
+02d8 ldloc.s           local(0x000C)
+02da stfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+02df nop               
+02e0 ldloc.0           
+02e1 ldc.i4.2          
+02e2 beq.s             866
+02e4 ldloc.1           
+02e5 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+02ea ldarg.0           
+02eb ldfld             .<ProbeVideoTabOriginsAsync>d__45::device
+02f0 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+02f5 ldarg.0           
+02f6 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+02fb callvirt          Hongguo.Engine.Net.DeviceIdentityManager::AbsorbSetCookieHeaders
+0300 pop               
+0301 ldarg.0           
+0302 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+0307 callvirt          System.Net.Http.HttpResponseMessage::get_IsSuccessStatusCode
+030c brfalse.s         906
+030e ldarg.0           
+030f ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+0314 callvirt          System.Net.Http.HttpResponseMessage::get_Content
+0319 ldarg.0           
+031a ldfld             .<ProbeVideoTabOriginsAsync>d__45::ct
+031f callvirt          System.Net.Http.HttpContent::ReadAsByteArrayAsync
+0324 ldc.i4.0          
+0325 callvirt          TypeSpec(15128181011d05)::ConfigureAwait
+032a stloc.s           local(0x0011)
+032c ldloca.s          local(0x0011)
+032e call              TypeSpec(15118195011d05)::GetAwaiter
+0333 stloc.s           local(0x0010)
+0335 ldloca.s          local(0x0010)
+0337 call              TypeSpec(15118199011d05)::get_IsCompleted
+033c brtrue.s          895
+033e ldarg.0           
+033f ldc.i4.2          
+0340 dup               
+0341 stloc.0           
+0342 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+0347 ldarg.0           
+0348 ldloc.s           local(0x0010)
+034a stfld             .<ProbeVideoTabOriginsAsync>d__45::<>u__3
+034f ldarg.0           
+0350 ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+0355 ldloca.s          local(0x0010)
+0357 ldarg.0           
+0358 call              TypeSpec(1511819d01151183f5041d05020202)::AwaitUnsafeOnCompleted<0a0215118199011d05118590>
+035d leave             1404
+0362 ldarg.0           
+0363 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>u__3
+0368 stloc.s           local(0x0010)
+036a ldarg.0           
+036b ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>u__3
+0370 initobj           TypeSpec(15118199011d05)
+0376 ldarg.0           
+0377 ldc.i4.m1         
+0378 dup               
+0379 stloc.0           
+037a stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+037f ldloca.s          local(0x0010)
+0381 call              TypeSpec(15118199011d05)::GetResult
+0386 stloc.s           local(0x000F)
+0388 br.s              913
+038a call              System.Array::Empty<0a0105>
+038f stloc.s           local(0x000F)
+0391 ldloc.s           local(0x000F)
+0393 stloc.s           local(0x000B)
+0395 ldarg.0           
+0396 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+039b callvirt          System.Net.Http.HttpResponseMessage::get_StatusCode
+03a0 ldloc.s           local(0x000B)
+03a2 call              Hongguo.Engine.Net.UpstreamHttpClient::IsSuccessPlaybackBytes
+03a7 brfalse.s         967
+03a9 ldloc.1           
+03aa ldarg.0           
+03ab ldfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+03b0 volatile.         
+03b2 stfld             Hongguo.Engine.Net.UpstreamHttpClient::_preferredVideoTabOrigin
+03b7 ldloc.s           local(0x000B)
+03b9 ldc.i4.0          
+03ba ldc.i4.0          
+03bb ldc.i4.1          
+03bc newobj            TypeSpec(151183f5041d05020202)::.ctor
+03c1 stloc.2           
+03c2 leave             1384
+03c7 ldarg.0           
+03c8 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+03cd callvirt          System.Net.Http.HttpResponseMessage::get_StatusCode
+03d2 ldloc.s           local(0x000B)
+03d4 call              Hongguo.Engine.Net.UpstreamHttpClient::IsHardAuthStatus
+03d9 brfalse.s         999
+03db ldarg.0           
+03dc ldc.i4.1          
+03dd stfld             .<ProbeVideoTabOriginsAsync>d__45::<hardAuthError>5__2
+03e2 leave             1295
+03e7 ldarg.0           
+03e8 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+03ed callvirt          System.Net.Http.HttpResponseMessage::get_IsSuccessStatusCode
+03f2 brfalse.s         1031
+03f4 ldarg.0           
+03f5 ldc.i4.1          
+03f6 stfld             .<ProbeVideoTabOriginsAsync>d__45::<anySuccessHttp>5__4
+03fb ldloc.s           local(0x000B)
+03fd ldlen             
+03fe brtrue.s          1031
+0400 ldarg.0           
+0401 ldc.i4.1          
+0402 stfld             .<ProbeVideoTabOriginsAsync>d__45::<sawEmpty200>5__3
+0407 leave.s           1057
+0409 ldloc.0           
+040a ldc.i4.0          
+040b bge.s             1056
+040d ldarg.0           
+040e ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+0413 brfalse.s         1056
+0415 ldarg.0           
+0416 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+041b callvirt          System.IDisposable::Dispose
+0420 endfinally        
+0421 ldarg.0           
+0422 ldnull            
+0423 stfld             .<ProbeVideoTabOriginsAsync>d__45::<resp>5__8
+0428 leave             1239
+042d isinst            System.ObjectDisposedException
+0432 dup               
+0433 brtrue.s          1081
+0435 pop               
+0436 ldc.i4.0          
+0437 br.s              1096
+0439 pop               
+043a ldarg.0           
+043b ldflda            .<ProbeVideoTabOriginsAsync>d__45::ct
+0440 call              System.Threading.CancellationToken::get_IsCancellationRequested
+0445 ldc.i4.0          
+0446 cgt.un            
+0448 endfilter         
+044a pop               
+044b ldarg.0           
+044c ldfld             .<ProbeVideoTabOriginsAsync>d__45::ct
+0451 newobj            System.OperationCanceledException::.ctor
+0456 throw             
+0457 pop               
+0458 call              System.Array::Empty<0a0105>
+045d ldc.i4.0          
+045e ldc.i4.0          
+045f ldc.i4.0          
+0460 newobj            TypeSpec(151183f5041d05020202)::.ctor
+0465 stloc.2           
+0466 leave             1384
+046b isinst            System.Exception
+0470 dup               
+0471 brtrue.s          1143
+0473 pop               
+0474 ldc.i4.0          
+0475 br.s              1195
+0477 stloc.s           local(0x0012)
+0479 ldloc.s           local(0x0012)
+047b isinst            System.Net.Http.HttpRequestException
+0480 brtrue.s          1163
+0482 ldloc.s           local(0x0012)
+0484 isinst            System.Threading.Tasks.TaskCanceledException
+0489 brfalse.s         1168
+048b ldc.i4.1          
+048c stloc.s           local(0x0013)
+048e br.s              1171
+0490 ldc.i4.0          
+0491 stloc.s           local(0x0013)
+0493 ldloc.s           local(0x0013)
+0495 brfalse.s         1191
+0497 ldarg.0           
+0498 ldflda            .<ProbeVideoTabOriginsAsync>d__45::ct
+049d call              System.Threading.CancellationToken::get_IsCancellationRequested
+04a2 ldc.i4.0          
+04a3 ceq               
+04a5 br.s              1192
+04a7 ldc.i4.0          
+04a8 ldc.i4.0          
+04a9 cgt.un            
+04ab endfilter         
+04ad pop               
+04ae ldloc.1           
+04af ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_log
+04b4 ldstr             'Video tab '
+04b9 ldarg.0           
+04ba ldfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+04bf ldstr             ' failed: '
+04c4 ldloc.s           local(0x0012)
+04c6 callvirt          System.Exception::get_Message
+04cb call              System.String::Concat
+04d0 callvirt          TypeSpec(15128155010e)::Invoke
+04d5 leave.s           1239
+04d7 leave.s           1265
+04d9 ldloc.0           
+04da ldc.i4.0          
+04db bge.s             1264
+04dd ldarg.0           
+04de ldfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+04e3 brfalse.s         1264
+04e5 ldarg.0           
+04e6 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+04eb callvirt          System.IDisposable::Dispose
+04f0 endfinally        
+04f1 ldarg.0           
+04f2 ldnull            
+04f3 stfld             .<ProbeVideoTabOriginsAsync>d__45::<req>5__7
+04f8 ldarg.0           
+04f9 ldnull            
+04fa stfld             .<ProbeVideoTabOriginsAsync>d__45::<origin>5__6
+04ff ldarg.0           
+0500 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>7__wrap4
+0505 callvirt          System.Collections.IEnumerator::MoveNext
+050a brtrue            89
+050f leave.s           1321
+0511 ldloc.0           
+0512 ldc.i4.0          
+0513 bge.s             1320
+0515 ldarg.0           
+0516 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>7__wrap4
+051b brfalse.s         1320
+051d ldarg.0           
+051e ldfld             .<ProbeVideoTabOriginsAsync>d__45::<>7__wrap4
+0523 callvirt          System.IDisposable::Dispose
+0528 endfinally        
+0529 ldarg.0           
+052a ldnull            
+052b stfld             .<ProbeVideoTabOriginsAsync>d__45::<>7__wrap4
+0530 call              System.Array::Empty<0a0105>
+0535 ldarg.0           
+0536 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<hardAuthError>5__2
+053b ldarg.0           
+053c ldfld             .<ProbeVideoTabOriginsAsync>d__45::<sawEmpty200>5__3
+0541 ldarg.0           
+0542 ldfld             .<ProbeVideoTabOriginsAsync>d__45::<anySuccessHttp>5__4
+0547 newobj            TypeSpec(151183f5041d05020202)::.ctor
+054c stloc.2           
+054d leave.s           1384
+054f stloc.s           local(0x0014)
+0551 ldarg.0           
+0552 ldc.i4.s          -2
+0554 stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+0559 ldarg.0           
+055a ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+055f ldloc.s           local(0x0014)
+0561 call              TypeSpec(1511819d01151183f5041d05020202)::SetException
+0566 leave.s           1404
+0568 ldarg.0           
+0569 ldc.i4.s          -2
+056b stfld             .<ProbeVideoTabOriginsAsync>d__45::<>1__state
+0570 ldarg.0           
+0571 ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+0576 ldloc.2           
+0577 call              TypeSpec(1511819d01151183f5041d05020202)::SetResult
+057c ret               
+
+METHOD 0x56218 .<ProbeVideoTabOriginsAsync>d__45::SetStateMachine SIG 20010112818d [(1, 'stateMachine')]
+0001 ldarg.0           
+0002 ldflda            .<ProbeVideoTabOriginsAsync>d__45::<>t__builder
+0007 ldarg.1           
+0008 call              TypeSpec(1511819d01151183f5041d05020202)::SetStateMachine
+000d ret               
+
+METHOD 0x596e4 .<SendVideoTabAsync>d__43::MoveNext SIG 200001 []
+000c ldarg.0           
+000d ldfld             .<SendVideoTabAsync>d__43::<>1__state
+0012 stloc.0           
+0013 ldarg.0           
+0014 ldfld             .<SendVideoTabAsync>d__43::<>4__this
+0019 stloc.1           
+001a ldloc.0           
+001b switch            [260, 453, 612, 962, 1095]
+0034 ldloc.1           
+0035 call              Hongguo.Engine.Net.UpstreamHttpClient::get_UsesRealPlaybackTransport
+003a brtrue.s          71
+003c call              System.Array::Empty<0a0105>
+0041 stloc.2           
+0042 leave             1630
+0047 ldarg.0           
+0048 ldloc.1           
+0049 call              Hongguo.Engine.Net.UpstreamHttpClient::BuildVideoTabOriginOrder
+004e stfld             .<SendVideoTabAsync>d__43::<origins>5__2
+0053 ldarg.0           
+0054 call              System.StringComparer::get_Ordinal
+0059 newobj            TypeSpec(15128211010e)::.ctor
+005e stfld             .<SendVideoTabAsync>d__43::<triedDevices>5__3
+0063 ldarg.0           
+0064 ldc.i4.0          
+0065 stfld             .<SendVideoTabAsync>d__43::<sawHttpAnswer>5__4
+006a ldarg.0           
+006b ldc.i4.0          
+006c stfld             .<SendVideoTabAsync>d__43::<probe>5__5
+0071 ldarg.0           
+0072 ldnull            
+0073 stfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+0078 ldarg.0           
+0079 ldc.i4.0          
+007a stfld             .<SendVideoTabAsync>d__43::<hop>5__7
+007f br                1452
+0084 ldarg.0           
+0085 ldflda            .<SendVideoTabAsync>d__43::ct
+008a call              System.Threading.CancellationToken::ThrowIfCancellationRequested
+008f ldarg.0           
+0090 ldfld             .<SendVideoTabAsync>d__43::allowRegisterOnCooling
+0095 brfalse.s         162
+0097 ldarg.0           
+0098 ldfld             .<SendVideoTabAsync>d__43::<hop>5__7
+009d ldc.i4.0          
+009e ceq               
+00a0 br.s              163
+00a2 ldc.i4.0          
+00a3 stloc.s           local(0x0004)
+00a5 ldloc.1           
+00a6 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+00ab ldloc.1           
+00ac ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_apiHttp
+00b1 ldc.i4.0          
+00b2 ldloc.s           local(0x0004)
+00b4 ldarg.0           
+00b5 ldfld             .<SendVideoTabAsync>d__43::<triedDevices>5__3
+00ba ldarg.0           
+00bb ldfld             .<SendVideoTabAsync>d__43::ct
+00c0 ldc.i4.1          
+00c1 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::TryAcquirePlaybackSlotAsync
+00c6 ldc.i4.0          
+00c7 callvirt          TypeSpec(15128181011280dc)::ConfigureAwait
+00cc stloc.s           local(0x000B)
+00ce ldloca.s          local(0x000B)
+00d0 call              TypeSpec(15118195011280dc)::GetAwaiter
+00d5 stloc.s           local(0x000A)
+00d7 ldloca.s          local(0x000A)
+00d9 call              TypeSpec(15118199011280dc)::get_IsCompleted
+00de brtrue.s          289
+00e0 ldarg.0           
+00e1 ldc.i4.0          
+00e2 dup               
+00e3 stloc.0           
+00e4 stfld             .<SendVideoTabAsync>d__43::<>1__state
+00e9 ldarg.0           
+00ea ldloc.s           local(0x000A)
+00ec stfld             .<SendVideoTabAsync>d__43::<>u__1
+00f1 ldarg.0           
+00f2 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+00f7 ldloca.s          local(0x000A)
+00f9 ldarg.0           
+00fa call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a0215118199011280dc1185b8>
+00ff leave             1671
+0104 ldarg.0           
+0105 ldfld             .<SendVideoTabAsync>d__43::<>u__1
+010a stloc.s           local(0x000A)
+010c ldarg.0           
+010d ldflda            .<SendVideoTabAsync>d__43::<>u__1
+0112 initobj           TypeSpec(15118199011280dc)
+0118 ldarg.0           
+0119 ldc.i4.m1         
+011a dup               
+011b stloc.0           
+011c stfld             .<SendVideoTabAsync>d__43::<>1__state
+0121 ldloca.s          local(0x000A)
+0123 call              TypeSpec(15118199011280dc)::GetResult
+0128 stloc.s           local(0x0009)
+012a ldarg.0           
+012b ldloc.s           local(0x0009)
+012d stfld             .<SendVideoTabAsync>d__43::<lease>5__8
+0132 ldarg.0           
+0133 ldfld             .<SendVideoTabAsync>d__43::<lease>5__8
+0138 callvirt          Hongguo.Engine.Net.PlaybackSlotLease::get_Slot
+013d brtrue.s          356
+013f ldarg.0           
+0140 ldfld             .<SendVideoTabAsync>d__43::<lease>5__8
+0145 callvirt          Hongguo.Engine.Net.PlaybackSlotLease::get_Reason
+014a dup               
+014b brtrue.s          339
+014d pop               
+014e ldstr             'All playback devices are cooling down.'
+0153 ldarg.0           
+0154 ldfld             .<SendVideoTabAsync>d__43::<lease>5__8
+0159 callvirt          Hongguo.Engine.Net.PlaybackSlotLease::get_EarliestReadyAtMs
+015e newobj            Hongguo.Engine.Net.AllDevicesCoolingException::.ctor
+0163 throw             
+0164 ldarg.0           
+0165 ldarg.0           
+0166 ldfld             .<SendVideoTabAsync>d__43::<lease>5__8
+016b callvirt          Hongguo.Engine.Net.PlaybackSlotLease::get_Slot
+0170 callvirt          Hongguo.Engine.StoredDevicePoolSlot::get_Device
+0175 stfld             .<SendVideoTabAsync>d__43::<device>5__9
+017a ldloc.1           
+017b ldc.i4.1          
+017c ldarg.0           
+017d ldfld             .<SendVideoTabAsync>d__43::ct
+0182 call              Hongguo.Engine.Net.UpstreamHttpClient::PaceLinkAsync
+0187 ldc.i4.0          
+0188 callvirt          TypeSpec(151281810102)::ConfigureAwait
+018d stloc.s           local(0x000D)
+018f ldloca.s          local(0x000D)
+0191 call              TypeSpec(151181950102)::GetAwaiter
+0196 stloc.s           local(0x000C)
+0198 ldloca.s          local(0x000C)
+019a call              TypeSpec(151181990102)::get_IsCompleted
+019f brtrue.s          482
+01a1 ldarg.0           
+01a2 ldc.i4.1          
+01a3 dup               
+01a4 stloc.0           
+01a5 stfld             .<SendVideoTabAsync>d__43::<>1__state
+01aa ldarg.0           
+01ab ldloc.s           local(0x000C)
+01ad stfld             .<SendVideoTabAsync>d__43::<>u__2
+01b2 ldarg.0           
+01b3 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+01b8 ldloca.s          local(0x000C)
+01ba ldarg.0           
+01bb call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a021511819901021185b8>
+01c0 leave             1671
+01c5 ldarg.0           
+01c6 ldfld             .<SendVideoTabAsync>d__43::<>u__2
+01cb stloc.s           local(0x000C)
+01cd ldarg.0           
+01ce ldflda            .<SendVideoTabAsync>d__43::<>u__2
+01d3 initobj           TypeSpec(151181990102)
+01d9 ldarg.0           
+01da ldc.i4.m1         
+01db dup               
+01dc stloc.0           
+01dd stfld             .<SendVideoTabAsync>d__43::<>1__state
+01e2 ldloca.s          local(0x000C)
+01e4 call              TypeSpec(151181990102)::GetResult
+01e9 brfalse.s         515
+01eb ldarg.0           
+01ec ldc.i4.1          
+01ed stfld             .<SendVideoTabAsync>d__43::<probe>5__5
+01f2 ldarg.0           
+01f3 ldarg.0           
+01f4 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+01f9 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+01fe stfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+0203 ldloc.1           
+0204 ldarg.0           
+0205 ldfld             .<SendVideoTabAsync>d__43::<origins>5__2
+020a ldstr             '/reading/bookapi/video_tab/multi_video_model/v1/'
+020f ldarg.0           
+0210 ldfld             .<SendVideoTabAsync>d__43::videoId
+0215 ldarg.0           
+0216 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+021b ldarg.0           
+021c ldfld             .<SendVideoTabAsync>d__43::ct
+0221 call              Hongguo.Engine.Net.UpstreamHttpClient::ProbeVideoTabOriginsAsync
+0226 ldc.i4.0          
+0227 callvirt          TypeSpec(1512818101151183f5041d05020202)::ConfigureAwait
+022c stloc.s           local(0x000F)
+022e ldloca.s          local(0x000F)
+0230 call              TypeSpec(1511819501151183f5041d05020202)::GetAwaiter
+0235 stloc.s           local(0x000E)
+0237 ldloca.s          local(0x000E)
+0239 call              TypeSpec(1511819901151183f5041d05020202)::get_IsCompleted
+023e brtrue.s          641
+0240 ldarg.0           
+0241 ldc.i4.2          
+0242 dup               
+0243 stloc.0           
+0244 stfld             .<SendVideoTabAsync>d__43::<>1__state
+0249 ldarg.0           
+024a ldloc.s           local(0x000E)
+024c stfld             .<SendVideoTabAsync>d__43::<>u__3
+0251 ldarg.0           
+0252 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+0257 ldloca.s          local(0x000E)
+0259 ldarg.0           
+025a call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a021511819901151183f5041d050202021185b8>
+025f leave             1671
+0264 ldarg.0           
+0265 ldfld             .<SendVideoTabAsync>d__43::<>u__3
+026a stloc.s           local(0x000E)
+026c ldarg.0           
+026d ldflda            .<SendVideoTabAsync>d__43::<>u__3
+0272 initobj           TypeSpec(1511819901151183f5041d05020202)
+0278 ldarg.0           
+0279 ldc.i4.m1         
+027a dup               
+027b stloc.0           
+027c stfld             .<SendVideoTabAsync>d__43::<>1__state
+0281 ldloca.s          local(0x000E)
+0283 call              TypeSpec(1511819901151183f5041d05020202)::GetResult
+0288 dup               
+0289 ldfld             TypeSpec(151183f5041d05020202)::Item1
+028e stloc.s           local(0x0005)
+0290 dup               
+0291 ldfld             TypeSpec(151183f5041d05020202)::Item2
+0296 stloc.s           local(0x0006)
+0298 dup               
+0299 ldfld             TypeSpec(151183f5041d05020202)::Item3
+029e stloc.s           local(0x0007)
+02a0 ldfld             TypeSpec(151183f5041d05020202)::Item4
+02a5 stloc.s           local(0x0008)
+02a7 ldarg.0           
+02a8 ldarg.0           
+02a9 ldfld             .<SendVideoTabAsync>d__43::<sawHttpAnswer>5__4
+02ae ldloc.s           local(0x0008)
+02b0 ldloc.s           local(0x0006)
+02b2 or                
+02b3 or                
+02b4 stfld             .<SendVideoTabAsync>d__43::<sawHttpAnswer>5__4
+02b9 ldloc.s           local(0x0005)
+02bb ldlen             
+02bc brfalse.s         808
+02be ldloc.1           
+02bf ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+02c4 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyLinkAnswered
+02c9 ldarg.0           
+02ca ldfld             .<SendVideoTabAsync>d__43::accepted
+02cf brfalse.s         736
+02d1 ldarg.0           
+02d2 ldfld             .<SendVideoTabAsync>d__43::accepted
+02d7 ldloc.s           local(0x0005)
+02d9 callvirt          TypeSpec(15128139021d0502)::Invoke
+02de brfalse.s         772
+02e0 ldloc.1           
+02e1 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+02e6 ldarg.0           
+02e7 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+02ec callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+02f1 ldc.i4.1          
+02f2 ldarg.0           
+02f3 ldfld             .<SendVideoTabAsync>d__43::<lease>5__8
+02f8 callvirt          Hongguo.Engine.Net.PlaybackSlotLease::get_IsCooling
+02fd ldc.i4.1          
+02fe ldc.i4.0          
+02ff callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyPlaybackSuccess
+0304 ldarg.0           
+0305 ldfld             .<SendVideoTabAsync>d__43::answeredBy
+030a dup               
+030b brtrue.s          784
+030d pop               
+030e br.s              800
+0310 ldarg.0           
+0311 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+0316 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+031b callvirt          TypeSpec(15128155010e)::Invoke
+0320 ldloc.s           local(0x0005)
+0322 stloc.2           
+0323 leave             1630
+0328 ldloc.s           local(0x0006)
+032a ldc.i4.0          
+032b ceq               
+032d ldloc.s           local(0x0007)
+032f and               
+0330 brfalse           1291
+0335 ldarg.0           
+0336 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+033b callvirt          Hongguo.Engine.StoredDeviceState::get_RegisteredAtMs
+0340 ldc.i4.0          
+0341 conv.i8           
+0342 ble               1291
+0347 ldloc.1           
+0348 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_utcNowMs
+034d callvirt          TypeSpec(15128135010a)::Invoke
+0352 ldarg.0           
+0353 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+0358 callvirt          Hongguo.Engine.StoredDeviceState::get_RegisteredAtMs
+035d sub               
+035e ldloc.1           
+035f ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_playbackOpts
+0364 callvirt          Hongguo.Engine.Net.PlaybackTimingOptions::get_FreshDeviceSyncWindowMs
+0369 bge               1291
+036e ldloc.1           
+036f ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_playbackOpts
+0374 callvirt          Hongguo.Engine.Net.PlaybackTimingOptions::get_FreshDeviceSyncDelayMs
+0379 ldarg.0           
+037a ldfld             .<SendVideoTabAsync>d__43::ct
+037f call              Hongguo.Engine.Net.UpstreamHttpClient::PauseRetryAsync
+0384 ldc.i4.0          
+0385 callvirt          System.Threading.Tasks.Task::ConfigureAwait
+038a stloc.s           local(0x0011)
+038c ldloca.s          local(0x0011)
+038e call              System.Runtime.CompilerServices.ConfiguredTaskAwaitable::GetAwaiter
+0393 stloc.s           local(0x0010)
+0395 ldloca.s          local(0x0010)
+0397 call              .ConfiguredTaskAwaiter::get_IsCompleted
+039c brtrue.s          991
+039e ldarg.0           
+039f ldc.i4.3          
+03a0 dup               
+03a1 stloc.0           
+03a2 stfld             .<SendVideoTabAsync>d__43::<>1__state
+03a7 ldarg.0           
+03a8 ldloc.s           local(0x0010)
+03aa stfld             .<SendVideoTabAsync>d__43::<>u__4
+03af ldarg.0           
+03b0 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+03b5 ldloca.s          local(0x0010)
+03b7 ldarg.0           
+03b8 call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a021181b11185b8>
+03bd leave             1671
+03c2 ldarg.0           
+03c3 ldfld             .<SendVideoTabAsync>d__43::<>u__4
+03c8 stloc.s           local(0x0010)
+03ca ldarg.0           
+03cb ldflda            .<SendVideoTabAsync>d__43::<>u__4
+03d0 initobj           .ConfiguredTaskAwaiter
+03d6 ldarg.0           
+03d7 ldc.i4.m1         
+03d8 dup               
+03d9 stloc.0           
+03da stfld             .<SendVideoTabAsync>d__43::<>1__state
+03df ldloca.s          local(0x0010)
+03e1 call              .ConfiguredTaskAwaiter::GetResult
+03e6 ldloc.1           
+03e7 ldarg.0           
+03e8 ldfld             .<SendVideoTabAsync>d__43::<origins>5__2
+03ed ldstr             '/reading/bookapi/video_tab/multi_video_model/v1/'
+03f2 ldarg.0           
+03f3 ldfld             .<SendVideoTabAsync>d__43::videoId
+03f8 ldarg.0           
+03f9 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+03fe ldarg.0           
+03ff ldfld             .<SendVideoTabAsync>d__43::ct
+0404 call              Hongguo.Engine.Net.UpstreamHttpClient::ProbeVideoTabOriginsAsync
+0409 ldc.i4.0          
+040a callvirt          TypeSpec(1512818101151183f5041d05020202)::ConfigureAwait
+040f stloc.s           local(0x000F)
+0411 ldloca.s          local(0x000F)
+0413 call              TypeSpec(1511819501151183f5041d05020202)::GetAwaiter
+0418 stloc.s           local(0x000E)
+041a ldloca.s          local(0x000E)
+041c call              TypeSpec(1511819901151183f5041d05020202)::get_IsCompleted
+0421 brtrue.s          1124
+0423 ldarg.0           
+0424 ldc.i4.4          
+0425 dup               
+0426 stloc.0           
+0427 stfld             .<SendVideoTabAsync>d__43::<>1__state
+042c ldarg.0           
+042d ldloc.s           local(0x000E)
+042f stfld             .<SendVideoTabAsync>d__43::<>u__3
+0434 ldarg.0           
+0435 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+043a ldloca.s          local(0x000E)
+043c ldarg.0           
+043d call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a021511819901151183f5041d050202021185b8>
+0442 leave             1671
+0447 ldarg.0           
+0448 ldfld             .<SendVideoTabAsync>d__43::<>u__3
+044d stloc.s           local(0x000E)
+044f ldarg.0           
+0450 ldflda            .<SendVideoTabAsync>d__43::<>u__3
+0455 initobj           TypeSpec(1511819901151183f5041d05020202)
+045b ldarg.0           
+045c ldc.i4.m1         
+045d dup               
+045e stloc.0           
+045f stfld             .<SendVideoTabAsync>d__43::<>1__state
+0464 ldloca.s          local(0x000E)
+0466 call              TypeSpec(1511819901151183f5041d05020202)::GetResult
+046b dup               
+046c ldfld             TypeSpec(151183f5041d05020202)::Item1
+0471 stloc.s           local(0x0005)
+0473 dup               
+0474 ldfld             TypeSpec(151183f5041d05020202)::Item2
+0479 stloc.s           local(0x0006)
+047b dup               
+047c ldfld             TypeSpec(151183f5041d05020202)::Item3
+0481 stloc.s           local(0x0007)
+0483 ldfld             TypeSpec(151183f5041d05020202)::Item4
+0488 stloc.s           local(0x0008)
+048a ldarg.0           
+048b ldarg.0           
+048c ldfld             .<SendVideoTabAsync>d__43::<sawHttpAnswer>5__4
+0491 ldloc.s           local(0x0008)
+0493 ldloc.s           local(0x0006)
+0495 or                
+0496 or                
+0497 stfld             .<SendVideoTabAsync>d__43::<sawHttpAnswer>5__4
+049c ldloc.s           local(0x0005)
+049e ldlen             
+049f brfalse.s         1291
+04a1 ldloc.1           
+04a2 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+04a7 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyLinkAnswered
+04ac ldarg.0           
+04ad ldfld             .<SendVideoTabAsync>d__43::accepted
+04b2 brfalse.s         1219
+04b4 ldarg.0           
+04b5 ldfld             .<SendVideoTabAsync>d__43::accepted
+04ba ldloc.s           local(0x0005)
+04bc callvirt          TypeSpec(15128139021d0502)::Invoke
+04c1 brfalse.s         1255
+04c3 ldloc.1           
+04c4 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+04c9 ldarg.0           
+04ca ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+04cf callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+04d4 ldc.i4.1          
+04d5 ldarg.0           
+04d6 ldfld             .<SendVideoTabAsync>d__43::<lease>5__8
+04db callvirt          Hongguo.Engine.Net.PlaybackSlotLease::get_IsCooling
+04e0 ldc.i4.1          
+04e1 ldc.i4.0          
+04e2 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyPlaybackSuccess
+04e7 ldarg.0           
+04e8 ldfld             .<SendVideoTabAsync>d__43::answeredBy
+04ed dup               
+04ee brtrue.s          1267
+04f0 pop               
+04f1 br.s              1283
+04f3 ldarg.0           
+04f4 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+04f9 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+04fe callvirt          TypeSpec(15128155010e)::Invoke
+0503 ldloc.s           local(0x0005)
+0505 stloc.2           
+0506 leave             1630
+050b ldloc.s           local(0x0006)
+050d brtrue.s          1302
+050f ldloc.s           local(0x0007)
+0511 ldloc.s           local(0x0008)
+0513 and               
+0514 brfalse.s         1400
+0516 ldarg.0           
+0517 ldfld             .<SendVideoTabAsync>d__43::silentOn
+051c dup               
+051d brtrue.s          1314
+051f pop               
+0520 br.s              1330
+0522 ldarg.0           
+0523 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+0528 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+052d callvirt          TypeSpec(15128155010e)::Invoke
+0532 ldarg.0           
+0533 ldfld             .<SendVideoTabAsync>d__43::restOnEmpty
+0538 brfalse.s         1464
+053a ldloc.1           
+053b ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+0540 ldarg.0           
+0541 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+0546 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+054b ldloc.s           local(0x0006)
+054d callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyPlaybackRefused
+0552 ldarg.0           
+0553 ldfld             .<SendVideoTabAsync>d__43::<triedDevices>5__3
+0558 ldarg.0           
+0559 ldfld             .<SendVideoTabAsync>d__43::<device>5__9
+055e callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceId
+0563 callvirt          TypeSpec(15128211010e)::Add
+0568 pop               
+0569 ldloc.1           
+056a ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+056f callvirt          Hongguo.Engine.Net.DeviceIdentityManager::HasAnyRestedSlot
+0574 brtrue.s          1434
+0576 br.s              1464
+0578 ldloc.1           
+0579 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+057e ldarg.0           
+057f ldfld             .<SendVideoTabAsync>d__43::<probe>5__5
+0584 ldarg.0           
+0585 ldfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+058a callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyLinkAttemptFailed
+058f call              System.Array::Empty<0a0105>
+0594 stloc.2           
+0595 leave             1630
+059a ldarg.0           
+059b ldfld             .<SendVideoTabAsync>d__43::<hop>5__7
+05a0 stloc.s           local(0x0012)
+05a2 ldarg.0           
+05a3 ldloc.s           local(0x0012)
+05a5 ldc.i4.1          
+05a6 add               
+05a7 stfld             .<SendVideoTabAsync>d__43::<hop>5__7
+05ac ldarg.0           
+05ad ldfld             .<SendVideoTabAsync>d__43::<hop>5__7
+05b2 ldc.i4.2          
+05b3 blt               132
+05b8 ldarg.0           
+05b9 ldfld             .<SendVideoTabAsync>d__43::<sawHttpAnswer>5__4
+05be brfalse.s         1503
+05c0 ldloc.1           
+05c1 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+05c6 ldarg.0           
+05c7 ldfld             .<SendVideoTabAsync>d__43::<probe>5__5
+05cc ldarg.0           
+05cd ldfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+05d2 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyLinkAttemptFailed
+05d7 call              System.Array::Empty<0a0105>
+05dc stloc.2           
+05dd leave.s           1630
+05df ldloc.1           
+05e0 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+05e5 ldloca.s          local(0x0003)
+05e7 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::AreAllSlotsCooling
+05ec brfalse.s         1553
+05ee ldloc.1           
+05ef ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+05f4 ldarg.0           
+05f5 ldfld             .<SendVideoTabAsync>d__43::<probe>5__5
+05fa ldarg.0           
+05fb ldfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+0600 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyLinkAttemptFailed
+0605 ldstr             'All playback devices are cooling down.'
+060a ldloc.3           
+060b newobj            Hongguo.Engine.Net.AllDevicesCoolingException::.ctor
+0610 throw             
+0611 ldloc.1           
+0612 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_identity
+0617 ldarg.0           
+0618 ldfld             .<SendVideoTabAsync>d__43::<probe>5__5
+061d ldarg.0           
+061e ldfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+0623 callvirt          Hongguo.Engine.Net.DeviceIdentityManager::NotifyLinkAttemptFailed
+0628 call              System.Array::Empty<0a0105>
+062d stloc.2           
+062e leave.s           1630
+0630 stloc.s           local(0x0013)
+0632 ldarg.0           
+0633 ldc.i4.s          -2
+0635 stfld             .<SendVideoTabAsync>d__43::<>1__state
+063a ldarg.0           
+063b ldnull            
+063c stfld             .<SendVideoTabAsync>d__43::<origins>5__2
+0641 ldarg.0           
+0642 ldnull            
+0643 stfld             .<SendVideoTabAsync>d__43::<triedDevices>5__3
+0648 ldarg.0           
+0649 ldnull            
+064a stfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+064f ldarg.0           
+0650 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+0655 ldloc.s           local(0x0013)
+0657 call              TypeSpec(1511819d011d05)::SetException
+065c leave.s           1671
+065e ldarg.0           
+065f ldc.i4.s          -2
+0661 stfld             .<SendVideoTabAsync>d__43::<>1__state
+0666 ldarg.0           
+0667 ldnull            
+0668 stfld             .<SendVideoTabAsync>d__43::<origins>5__2
+066d ldarg.0           
+066e ldnull            
+066f stfld             .<SendVideoTabAsync>d__43::<triedDevices>5__3
+0674 ldarg.0           
+0675 ldnull            
+0676 stfld             .<SendVideoTabAsync>d__43::<probeDevice>5__6
+067b ldarg.0           
+067c ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+0681 ldloc.2           
+0682 call              TypeSpec(1511819d011d05)::SetResult
+0687 ret               
+
+METHOD 0x59d88 .<SendVideoTabAsync>d__43::SetStateMachine SIG 20010112818d [(1, 'stateMachine')]
+0001 ldarg.0           
+0002 ldflda            .<SendVideoTabAsync>d__43::<>t__builder
+0007 ldarg.1           
+0008 call              TypeSpec(1511819d011d05)::SetStateMachine
+000d ret               

@@ -1,0 +1,57 @@
+{
+  "scope": "Static observations of Windows v2.0.24. No client or DLL executed. No licensing or signature data retained.",
+  "path": "/Users/tt/tools/rea/research/php-recheck-Di3yKCpI/pc/hongguo_core.dll",
+  "format": "pe",
+  "kind": "executable",
+  "sha256": "94dc0968302baffd49e2cad89ff11c05c11d459bf4c0366e4d36a10d1c0a13a4",
+  "architecture": "x86_64",
+  "provider": "hopper",
+  "inventory": [
+    "ev_8f1d9b4c6637463f87e6755f9e82b4f9c9fd973b8671ce17c11c9dcb81744ffc",
+    "ev_6b7678e5df38e75a4d99f8110ca29c97bac343e1c6f4a07e8d77aea5df65e326",
+    "ev_ebe6a1fbe481b7632fdf1cb90420af54c95543214beb3e97eb8927fc6b2c6e1f"
+  ],
+  "entry_points": [
+    {
+      "role": "V5 initialization or status",
+      "evidence_id": "ev_2044753e598c0efafd723d32edb9a4bebdefac27906ce5dfaea01d152fa63da3",
+      "direct_callee_entries": 3,
+      "confidence": "observed"
+    },
+    {
+      "role": "V5 initialization or status",
+      "evidence_id": "ev_f4d0eddf9022c4f525f44e7588a4eda234dba845dabd9953bc494922d852104b",
+      "direct_callee_entries": 11,
+      "confidence": "observed"
+    },
+    {
+      "role": "V5 signature",
+      "evidence_id": "ev_09ff459a2e274ef7f7d8c895a83a8712aa6b9d6b03e6f6578f2865ea00b42deb",
+      "direct_callee_entries": 18,
+      "confidence": "observed"
+    },
+    {
+      "role": "V5 signature",
+      "evidence_id": "ev_518e29b5376a2a0ffe0d6c41dfdfedc07d15e1f1b01290250556e35605a2ed5a",
+      "direct_callee_entries": 15,
+      "confidence": "observed"
+    },
+    {
+      "role": "session builder",
+      "evidence_id": "ev_d2a01c6d0f841cf1b48ce0c8f4791970409400c9f51777c1698ab25382a9538f",
+      "direct_callee_entries": 18,
+      "confidence": "observed"
+    },
+    {
+      "role": "session reply reader",
+      "evidence_id": "ev_446268c7c5b52d097aa73ed10b50aee0a4e4b6a2adbc824e74bcc7d0415fe7e0",
+      "direct_callee_entries": 17,
+      "confidence": "observed"
+    }
+  ],
+  "managed_evidence": [
+    "ev_7ded4821cbcf332ad771ad74a7d084bf86257ca5e55e17ceb6aeaf2629652a1d",
+    "ev_cc9f7af8793f466e1759d6688c72e675b6cd61ccf415ce889b837bdfeb7e1952"
+  ],
+  "notes": "Provider-derived direct call lists have limited coverage. The companion native-io.json independently walks internal direct branches, including compiler support code. It does not resolve all indirect calls or prove runtime behavior."
+}

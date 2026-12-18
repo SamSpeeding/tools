@@ -1,0 +1,82 @@
+{
+  "scope": "Local v2.0.24. Each entry lists selected direct named references in one managed method. Not ordered, conditional paths included. No remote request or session values. Not a runtime or server policy test.",
+  "engine_sha256": "56de6054d79401df87bbedfdee738ceee050737a4d0d2b986c4ea76d0940bdaa",
+  "method_bodies": 3552,
+  "decode_errors": 0,
+  "named_session_check_call_sites": 1,
+  "observed": {
+    "cache_update": [
+      "invalidate_session",
+      "load_device_session",
+      "persist_state",
+      "write_session_content"
+    ],
+    "shared_failure": [
+      "invalidate_session",
+      "load_device_session",
+      "persist_state",
+      "write_session_content"
+    ],
+    "cookies": [
+      "read_device_cookies"
+    ],
+    "get_headers": [
+      "cookies",
+      "read_device_credential"
+    ],
+    "model_orchestration": [
+      "get_prefetch",
+      "post_playback_path"
+    ],
+    "shared_device_selection": [
+      "can_initialize_without_session",
+      "persist_state"
+    ],
+    "cache_check": [
+      "load_device_session",
+      "read_session_content",
+      "session_exchange",
+      "update_cached_session"
+    ],
+    "session_io": [
+      "http_send",
+      "read_device_profile",
+      "record_update_time",
+      "write_session_content"
+    ],
+    "get_build": [
+      "get_headers",
+      "http_send",
+      "read_device_profile",
+      "update_device_cookies"
+    ],
+    "post_batch_status": [
+      "check_session_age",
+      "load_device_session",
+      "read_session_content",
+      "shared_device_selection",
+      "shared_failure",
+      "update_cached_session"
+    ],
+    "post_send": [
+      "check_or_create_session",
+      "get_headers",
+      "http_send",
+      "read_device_profile",
+      "read_session_content",
+      "shared_failure",
+      "update_cached_session",
+      "update_device_cookies",
+      "write_session_content"
+    ],
+    "get_send": [
+      "get_build",
+      "shared_device_selection",
+      "shared_failure"
+    ],
+    "get_prefetch": [
+      "get_send",
+      "read_task_cancellation"
+    ]
+  }
+}

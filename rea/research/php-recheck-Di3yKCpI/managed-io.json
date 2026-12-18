@@ -1,0 +1,92 @@
+{
+  "scope": "Static .NET inventory, direct named metadata references only. No request parameters, binary payload, session state or secrets included.",
+  "sha256": {
+    "Hongguo.Engine.dll": "56de6054d79401df87bbedfdee738ceee050737a4d0d2b986c4ea76d0940bdaa",
+    "Hongguo.Core.Interop.dll": "5cb5ed2cb73993610995a97e35fbd59ef738cf6cc2bb34a15e48e2118625abe1",
+    "hongguo_core.dll": "94dc0968302baffd49e2cad89ff11c05c11d459bf4c0366e4d36a10d1c0a13a4"
+  },
+  "managed_method_bodies": 3552,
+  "managed_decode_failures": 0,
+  "direct_license_consumers": {
+    "LicenseService": 6
+  },
+  "paths": {
+    "embedded resource": {
+      "calls_http_send_directly": false,
+      "named_application_assemblies": [
+        "Hongguo.Core.Interop"
+      ],
+      "literal_hosts": [],
+      "direct_license_service_reference": false,
+      "matches_manifest_name": true,
+      "uses_manifest_stream": true
+    },
+    "device management": {
+      "calls_http_send_directly": true,
+      "named_application_assemblies": [
+        "Hongguo.Core.Interop"
+      ],
+      "literal_hosts": [
+        "log5-applog.fqnovel.com"
+      ],
+      "direct_license_service_reference": false
+    },
+    "session management": {
+      "calls_http_send_directly": false,
+      "named_application_assemblies": [],
+      "literal_hosts": [],
+      "direct_license_service_reference": false,
+      "uses_per_device_state": true,
+      "has_session_exchange": true
+    },
+    "asset initialization": {
+      "calls_http_send_directly": false,
+      "named_application_assemblies": [
+        "Hongguo.Core.Interop"
+      ],
+      "literal_hosts": [],
+      "direct_license_service_reference": false,
+      "declared_length_matches_check": true,
+      "uses_local_cache": true,
+      "has_network_fallback": true
+    },
+    "session HTTP": {
+      "calls_http_send_directly": true,
+      "named_application_assemblies": [
+        "Hongguo.Core.Interop"
+      ],
+      "literal_hosts": [],
+      "direct_license_service_reference": false
+    },
+    "asset fallback": {
+      "calls_http_send_directly": true,
+      "named_application_assemblies": [],
+      "literal_hosts": [
+        "lf9-apk.ugapk.cn"
+      ],
+      "direct_license_service_reference": false
+    },
+    "GET video tab": {
+      "calls_http_send_directly": true,
+      "named_application_assemblies": [
+        "Hongguo.Core.Interop"
+      ],
+      "literal_hosts": [],
+      "direct_license_service_reference": false,
+      "direct_session_check": false,
+      "direct_native_sign_wrapper": true,
+      "updates_session_cookies": true
+    },
+    "POST playback": {
+      "calls_http_send_directly": true,
+      "named_application_assemblies": [
+        "Hongguo.Core.Interop"
+      ],
+      "literal_hosts": [],
+      "direct_license_service_reference": false,
+      "direct_session_check": true,
+      "direct_native_sign_wrapper": true,
+      "updates_session_cookies": true
+    }
+  }
+}

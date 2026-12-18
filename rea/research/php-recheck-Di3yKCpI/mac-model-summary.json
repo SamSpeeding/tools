@@ -1,0 +1,17 @@
+{
+  "scope": "Offline structure and expiry only. No live model nor session test.",
+  "response_counts": {
+    "batch": 8,
+    "single": 2
+  },
+  "model_counts": {
+    "parsed_batch": 24,
+    "expired_batch": 24,
+    "batch_id_different": 24,
+    "parsed_single": 2,
+    "expired_single": 2
+  },
+  "different_batch_episodes": 8,
+  "batch_episodes_with_multiple_media_ids": 0,
+  "single_media_ids_also_seen_in_batch": 1
+}

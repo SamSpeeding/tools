@@ -1,0 +1,42 @@
+{
+  "e4c390af": {
+    "representative": "v2.0.0",
+    "sha256": "122a1f0c8a5c15fdd46ed646598d7b43f7e6f93fdc6efef06428e36318a5563e",
+    "top_level_keys": [
+      "command",
+      "args"
+    ],
+    "mentions_web_url": false,
+    "program_name": "java.exe"
+  },
+  "82c36674": {
+    "representative": "v2.0.10",
+    "sha256": "9340f260befb4a60a51d01250c6172d0ce6c16880c763e78b72dab57ebd3c2af",
+    "top_level_keys": [
+      "command",
+      "args"
+    ],
+    "mentions_web_url": false,
+    "program_name": "java.exe"
+  },
+  "9dc44e35": {
+    "representative": "v2.0.14",
+    "sha256": "276582d43fa7e6b3ff5c023c2403d7ac67f987dc7b6f923c98c0988c8c7e0e55",
+    "top_level_keys": [
+      "command",
+      "args"
+    ],
+    "mentions_web_url": false,
+    "program_name": "java.exe"
+  },
+  "f3f62755": {
+    "representative": "v2.0.24",
+    "sha256": "24986ced2c3417ab096a7ba0a49b5da91d844c6fb5a53b6f2b41c0f96040aeb6",
+    "top_level_keys": [
+      "command",
+      "args"
+    ],
+    "mentions_web_url": false,
+    "program_name": "hongguo-engine.exe"
+  }
+}

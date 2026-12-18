@@ -1,0 +1,846 @@
+
+METHOD 0x2050 Hongguo.Core.Interop.HgBuffer::AsSpan SIG 20001511510105 []
+0001 ldarg.0           
+0002 ldfld             Hongguo.Core.Interop.HgBuffer::Ptr
+0007 brfalse.s         17
+0009 ldarg.0           
+000a ldfld             Hongguo.Core.Interop.HgBuffer::Len
+000f brtrue.s          23
+0011 call              TypeSpec(1511510105)::get_Empty
+0016 ret               
+0017 ldarg.0           
+0018 ldfld             Hongguo.Core.Interop.HgBuffer::Ptr
+001d ldarg.0           
+001e ldfld             Hongguo.Core.Interop.HgBuffer::Len
+0023 conv.ovf.i4.un    
+0024 newobj            TypeSpec(1511510105)::.ctor
+0029 ret               
+
+METHOD 0x0 Hongguo.Core.Interop.NativeCore::hg_init_v5_material SIG 0002080f0519 [(1, 'bytesPtr'), (2, 'bytesLen')]
+
+METHOD 0x0 Hongguo.Core.Interop.NativeCore::hg_has_v5_material SIG 000008 []
+
+METHOD 0x0 Hongguo.Core.Interop.NativeCore::hg_sign_tab_v5 SIG 000a080f05190f05190f05190f05190b0f1108 [(1, 'profileJsonPtr'), (2, 'profileJsonLen'), (3, 'originPtr'), (4, 'originLen'), (5, 'pathnamePtr'), (6, 'pathnameLen'), (7, 'videoIdPtr'), (8, 'videoIdLen'), (9, 'ticketMs'), (10, 'outJson')]
+
+METHOD 0x2eb8 Hongguo.Core.Interop.NativeCore::ToHeaderPairs SIG 000115127501151179020e0e151280890115128089010e [(0, ''), (1, 'raw')]
+000c ldarg.0           
+000d callvirt          TypeSpec(151280890115128089010e)::get_Count
+0012 newobj            TypeSpec(1512808901151179020e0e)::.ctor
+0017 stloc.0           
+0018 ldarg.0           
+0019 callvirt          TypeSpec(151280890115128089010e)::GetEnumerator
+001e stloc.1           
+001f br.s              75
+0021 ldloca.s          local(0x0001)
+0023 call              TypeSpec(151180950115128089010e)::get_Current
+0028 stloc.2           
+0029 ldloc.2           
+002a callvirt          TypeSpec(15128089010e)::get_Count
+002f ldc.i4.2          
+0030 blt.s             75
+0032 ldloc.0           
+0033 ldloc.2           
+0034 ldc.i4.0          
+0035 callvirt          TypeSpec(15128089010e)::get_Item
+003a ldloc.2           
+003b ldc.i4.1          
+003c callvirt          TypeSpec(15128089010e)::get_Item
+0041 newobj            TypeSpec(151179020e0e)::.ctor
+0046 callvirt          TypeSpec(1512808901151179020e0e)::Add
+004b ldloca.s          local(0x0001)
+004d call              TypeSpec(151180950115128089010e)::MoveNext
+0052 brtrue.s          33
+0054 leave.s           100
+0056 ldloca.s          local(0x0001)
+0058 constrained.      TypeSpec(151180950115128089010e)
+005e callvirt          System.IDisposable::Dispose
+0063 endfinally        
+0064 ldloc.0           
+0065 ret               
+
+METHOD 0x3c32 Hongguo.Core.Interop.WireSignedDto::get_EqualityContract SIG 20001280ad []
+0001 ldtoken           Hongguo.Core.Interop.WireSignedDto
+0006 call              System.Type::GetTypeFromHandle
+000b ret               
+
+METHOD 0x3c3e Hongguo.Core.Interop.WireSignedDto::get_Url SIG 20000e []
+0001 ldarg.0           
+0002 ldfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+0007 ret               
+
+METHOD 0x3c46 Hongguo.Core.Interop.WireSignedDto::set_Url SIG 20011f80b1010e [(1, 'value')]
+0001 ldarg.0           
+0002 ldarg.1           
+0003 stfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+0008 ret               
+
+METHOD 0x3c4f Hongguo.Core.Interop.WireSignedDto::get_Headers SIG 2000151280890115128089010e []
+0001 ldarg.0           
+0002 ldfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+0007 ret               
+
+METHOD 0x3c57 Hongguo.Core.Interop.WireSignedDto::set_Headers SIG 20011f80b101151280890115128089010e [(1, 'value')]
+0001 ldarg.0           
+0002 ldarg.1           
+0003 stfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+0008 ret               
+
+METHOD 0x3c60 Hongguo.Core.Interop.WireSignedDto::get_BodyB64 SIG 20000e []
+0001 ldarg.0           
+0002 ldfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+0007 ret               
+
+METHOD 0x3c68 Hongguo.Core.Interop.WireSignedDto::set_BodyB64 SIG 20011f80b1010e [(1, 'value')]
+0001 ldarg.0           
+0002 ldarg.1           
+0003 stfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+0008 ret               
+
+METHOD 0x3c74 Hongguo.Core.Interop.WireSignedDto::ToString SIG 20000e []
+000c newobj            System.Text.StringBuilder::.ctor
+0011 stloc.0           
+0012 ldloc.0           
+0013 ldstr             'WireSignedDto'
+0018 callvirt          System.Text.StringBuilder::Append
+001d pop               
+001e ldloc.0           
+001f ldstr             ' { '
+0024 callvirt          System.Text.StringBuilder::Append
+0029 pop               
+002a ldarg.0           
+002b ldloc.0           
+002c call              Hongguo.Core.Interop.WireSignedDto::PrintMembers
+0031 brfalse.s         60
+0033 ldloc.0           
+0034 ldc.i4.s          32
+0036 callvirt          System.Text.StringBuilder::Append
+003b pop               
+003c ldloc.0           
+003d ldc.i4.s          125
+003f callvirt          System.Text.StringBuilder::Append
+0044 pop               
+0045 ldloc.0           
+0046 callvirt          System.Object::ToString
+004b ret               
+
+METHOD 0x3cc0 Hongguo.Core.Interop.WireSignedDto::PrintMembers SIG 2001021280b5 [(1, 'builder')]
+000c call              System.Runtime.CompilerServices.RuntimeHelpers::EnsureSufficientExecutionStack
+0011 ldarg.1           
+0012 ldstr             'Url = '
+0017 callvirt          System.Text.StringBuilder::Append
+001c pop               
+001d ldarg.1           
+001e ldarg.0           
+001f call              Hongguo.Core.Interop.WireSignedDto::get_Url
+0024 callvirt          System.Text.StringBuilder::Append
+0029 pop               
+002a ldarg.1           
+002b ldstr             ', Headers = '
+0030 callvirt          System.Text.StringBuilder::Append
+0035 pop               
+0036 ldarg.1           
+0037 ldarg.0           
+0038 call              Hongguo.Core.Interop.WireSignedDto::get_Headers
+003d callvirt          System.Text.StringBuilder::Append
+0042 pop               
+0043 ldarg.1           
+0044 ldstr             ', BodyB64 = '
+0049 callvirt          System.Text.StringBuilder::Append
+004e pop               
+004f ldarg.1           
+0050 ldarg.0           
+0051 call              Hongguo.Core.Interop.WireSignedDto::get_BodyB64
+0056 callvirt          System.Text.StringBuilder::Append
+005b pop               
+005c ldc.i4.1          
+005d ret               
+
+METHOD 0x3d1e Hongguo.Core.Interop.WireSignedDto::op_Inequality SIG 00020212341234 [(1, 'left'), (2, 'right')]
+0001 ldarg.0           
+0002 ldarg.1           
+0003 call              Hongguo.Core.Interop.WireSignedDto::op_Equality
+0008 ldc.i4.0          
+0009 ceq               
+000b ret               
+
+METHOD 0x3d2a Hongguo.Core.Interop.WireSignedDto::op_Equality SIG 00020212341234 [(1, 'left'), (2, 'right')]
+0001 ldarg.0           
+0002 ldarg.1           
+0003 beq.s             18
+0005 ldarg.0           
+0006 brfalse.s         16
+0008 ldarg.0           
+0009 ldarg.1           
+000a callvirt          Hongguo.Core.Interop.WireSignedDto::Equals
+000f ret               
+0010 ldc.i4.0          
+0011 ret               
+0012 ldc.i4.1          
+0013 ret               
+
+METHOD 0x3d40 Hongguo.Core.Interop.WireSignedDto::GetHashCode SIG 200008 []
+000c call              TypeSpec(15128189011280ad)::get_Default
+0011 ldarg.0           
+0012 call              Hongguo.Core.Interop.WireSignedDto::get_EqualityContract
+0017 callvirt          TypeSpec(15128189011280ad)::GetHashCode
+001c ldc.i4            -1521134295
+0021 mul               
+0022 call              TypeSpec(15128189010e)::get_Default
+0027 ldarg.0           
+0028 ldfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+002d callvirt          TypeSpec(15128189010e)::GetHashCode
+0032 add               
+0033 ldc.i4            -1521134295
+0038 mul               
+0039 call              TypeSpec(1512818901151280890115128089010e)::get_Default
+003e ldarg.0           
+003f ldfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+0044 callvirt          TypeSpec(1512818901151280890115128089010e)::GetHashCode
+0049 add               
+004a ldc.i4            -1521134295
+004f mul               
+0050 call              TypeSpec(15128189010e)::get_Default
+0055 ldarg.0           
+0056 ldfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+005b callvirt          TypeSpec(15128189010e)::GetHashCode
+0060 add               
+0061 ret               
+
+METHOD 0x3da2 Hongguo.Core.Interop.WireSignedDto::Equals SIG 2001021c [(1, 'obj')]
+0001 ldarg.0           
+0002 ldarg.1           
+0003 isinst            Hongguo.Core.Interop.WireSignedDto
+0008 call              Hongguo.Core.Interop.WireSignedDto::Equals
+000d ret               
+
+METHOD 0x3db0 Hongguo.Core.Interop.WireSignedDto::Equals SIG 2001021234 [(1, 'other')]
+000c ldarg.0           
+000d ldarg.1           
+000e beq.s             111
+0010 ldarg.1           
+0011 brfalse.s         109
+0013 ldarg.0           
+0014 call              Hongguo.Core.Interop.WireSignedDto::get_EqualityContract
+0019 ldarg.1           
+001a callvirt          Hongguo.Core.Interop.WireSignedDto::get_EqualityContract
+001f call              System.Type::op_Equality
+0024 brfalse.s         109
+0026 call              TypeSpec(15128189010e)::get_Default
+002b ldarg.0           
+002c ldfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+0031 ldarg.1           
+0032 ldfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+0037 callvirt          TypeSpec(15128189010e)::Equals
+003c brfalse.s         109
+003e call              TypeSpec(1512818901151280890115128089010e)::get_Default
+0043 ldarg.0           
+0044 ldfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+0049 ldarg.1           
+004a ldfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+004f callvirt          TypeSpec(1512818901151280890115128089010e)::Equals
+0054 brfalse.s         109
+0056 call              TypeSpec(15128189010e)::get_Default
+005b ldarg.0           
+005c ldfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+0061 ldarg.1           
+0062 ldfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+0067 callvirt          TypeSpec(15128189010e)::Equals
+006c ret               
+006d ldc.i4.0          
+006e ret               
+006f ldc.i4.1          
+0070 ret               
+
+METHOD 0x3e21 Hongguo.Core.Interop.WireSignedDto::<Clone>$ SIG 20001234 []
+0001 ldarg.0           
+0002 newobj            Hongguo.Core.Interop.WireSignedDto::.ctor
+0007 ret               
+
+METHOD 0x3e29 Hongguo.Core.Interop.WireSignedDto::.ctor SIG 2001011234 [(1, 'original')]
+0001 ldarg.0           
+0002 call              System.Object::.ctor
+0007 ldarg.0           
+0008 ldarg.1           
+0009 ldfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+000e stfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+0013 ldarg.0           
+0014 ldarg.1           
+0015 ldfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+001a stfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+001f ldarg.0           
+0020 ldarg.1           
+0021 ldfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+0026 stfld             Hongguo.Core.Interop.WireSignedDto::<BodyB64>k__BackingField
+002b ret               
+
+METHOD 0x3e55 Hongguo.Core.Interop.WireSignedDto::.ctor SIG 200001 []
+0001 ldarg.0           
+0002 ldstr             ''
+0007 stfld             Hongguo.Core.Interop.WireSignedDto::<Url>k__BackingField
+000c ldarg.0           
+000d newobj            TypeSpec(151280890115128089010e)::.ctor
+0012 stfld             Hongguo.Core.Interop.WireSignedDto::<Headers>k__BackingField
+0017 ldarg.0           
+0018 call              System.Object::.ctor
+001d ret               
+
+METHOD 0x5a2c Hongguo.Core.Interop.NativeInteropJsonContext::get_WireSignedDto SIG 2000151280e5011234 []
+000c ldarg.0           
+000d ldfld             Hongguo.Core.Interop.NativeInteropJsonContext::_WireSignedDto
+0012 dup               
+0013 brtrue.s          57
+0015 pop               
+0016 ldarg.0           
+0017 ldarg.0           
+0018 call              System.Text.Json.Serialization.JsonSerializerContext::get_Options
+001d ldtoken           Hongguo.Core.Interop.WireSignedDto
+0022 call              System.Type::GetTypeFromHandle
+0027 callvirt          System.Text.Json.JsonSerializerOptions::GetTypeInfo
+002c castclass         TypeSpec(151280e5011234)
+0031 dup               
+0032 stloc.0           
+0033 stfld             Hongguo.Core.Interop.NativeInteropJsonContext::_WireSignedDto
+0038 ldloc.0           
+0039 ret               
+
+METHOD 0x5a68 Hongguo.Core.Interop.NativeInteropJsonContext::Create_WireSignedDto SIG 2001151280e50112341280e1 [(1, 'options')]
+000c newobj            .<>c__DisplayClass35_0::.ctor
+0011 stloc.0           
+0012 ldloc.0           
+0013 ldarg.1           
+0014 stfld             .<>c__DisplayClass35_0::options
+0019 ldloc.0           
+001a ldfld             .<>c__DisplayClass35_0::options
+001f ldloca.s          local(0x0001)
+0021 call              Hongguo.Core.Interop.NativeInteropJsonContext::TryGetTypeInfoForRuntimeCustomConverter<0a011234>
+0026 brtrue            227
+002b newobj            TypeSpec(151280f1011234)::.ctor
+0030 dup               
+0031 ldnull            
+0032 callvirt          TypeSpec(151280f1011234)::set_ObjectCreator
+0037 dup               
+0038 ldsfld            .<>c::<>9__35_0
+003d dup               
+003e brtrue.s          87
+0040 pop               
+0041 ldsfld            .<>c::<>9
+0046 ldftn             .<>c::<Create_WireSignedDto>b__35_0
+004c newobj            TypeSpec(1512811d021d1c1234)::.ctor
+0051 dup               
+0052 stsfld            .<>c::<>9__35_0
+0057 callvirt          TypeSpec(151280f1011234)::set_ObjectWithParameterizedConstructorCreator
+005c dup               
+005d ldloc.0           
+005e ldftn             .<>c__DisplayClass35_0::<Create_WireSignedDto>b__1
+0064 newobj            TypeSpec(1512811d021280d51d1280f9)::.ctor
+0069 callvirt          TypeSpec(151280f1011234)::set_PropertyMetadataInitializer
+006e dup               
+006f ldsfld            .<>O::<4>__WireSignedDtoCtorParamInit
+0074 dup               
+0075 brtrue.s          138
+0077 pop               
+0078 ldnull            
+0079 ldftn             Hongguo.Core.Interop.NativeInteropJsonContext::WireSignedDtoCtorParamInit
+007f newobj            TypeSpec(15128119011d128109)::.ctor
+0084 dup               
+0085 stsfld            .<>O::<4>__WireSignedDtoCtorParamInit
+008a callvirt          TypeSpec(151280f1011234)::set_ConstructorParameterMetadataInitializer
+008f dup               
+0090 ldsfld            .<>c::<>9__35_2
+0095 dup               
+0096 brtrue.s          175
+0098 pop               
+0099 ldsfld            .<>c::<>9
+009e ldftn             .<>c::<Create_WireSignedDto>b__35_2
+00a4 newobj            TypeSpec(1512811901128121)::.ctor
+00a9 dup               
+00aa stsfld            .<>c::<>9__35_2
+00af callvirt          TypeSpec(151280f1011234)::set_ConstructorAttributeProviderFactory
+00b4 dup               
+00b5 ldarg.0           
+00b6 ldftn             Hongguo.Core.Interop.NativeInteropJsonContext::WireSignedDtoSerializeHandler
+00bc newobj            TypeSpec(15128125021281051234)::.ctor
+00c1 callvirt          TypeSpec(151280f1011234)::set_SerializeHandler
+00c6 stloc.2           
+00c7 ldloc.0           
+00c8 ldfld             .<>c__DisplayClass35_0::options
+00cd ldloc.2           
+00ce call              System.Text.Json.Serialization.Metadata.JsonMetadataServices::CreateObjectInfo<0a011234>
+00d3 stloc.1           
+00d4 ldloc.1           
+00d5 ldloca.s          local(0x0003)
+00d7 initobj           TypeSpec(151180a1011180f5)
+00dd ldloc.3           
+00de callvirt          System.Text.Json.Serialization.Metadata.JsonTypeInfo::set_NumberHandling
+00e3 ldloc.1           
+00e4 ldarg.0           
+00e5 callvirt          System.Text.Json.Serialization.Metadata.JsonTypeInfo::set_OriginatingResolver
+00ea ldloc.1           
+00eb ret               
+
+METHOD 0x5b54 Hongguo.Core.Interop.NativeInteropJsonContext::WireSignedDtoPropInit SIG 00011d1280f91280e1 [(1, 'options')]
+000c ldc.i4.3          
+000d newarr            System.Text.Json.Serialization.Metadata.JsonPropertyInfo
+0012 newobj            TypeSpec(151280fd010e)::.ctor
+0017 dup               
+0018 ldc.i4.1          
+0019 callvirt          TypeSpec(151280fd010e)::set_IsProperty
+001e dup               
+001f ldc.i4.1          
+0020 callvirt          TypeSpec(151280fd010e)::set_IsPublic
+0025 dup               
+0026 ldc.i4.0          
+0027 callvirt          TypeSpec(151280fd010e)::set_IsVirtual
+002c dup               
+002d ldtoken           Hongguo.Core.Interop.WireSignedDto
+0032 call              System.Type::GetTypeFromHandle
+0037 callvirt          TypeSpec(151280fd010e)::set_DeclaringType
+003c dup               
+003d ldnull            
+003e callvirt          TypeSpec(151280fd010e)::set_Converter
+0043 dup               
+0044 ldsfld            .<>c::<>9__36_0
+0049 dup               
+004a brtrue.s          99
+004c pop               
+004d ldsfld            .<>c::<>9
+0052 ldftn             .<>c::<WireSignedDtoPropInit>b__36_0
+0058 newobj            TypeSpec(1512811d021c0e)::.ctor
+005d dup               
+005e stsfld            .<>c::<>9__36_0
+0063 callvirt          TypeSpec(151280fd010e)::set_Getter
+0068 dup               
+0069 ldsfld            .<>c::<>9__36_1
+006e dup               
+006f brtrue.s          136
+0071 pop               
+0072 ldsfld            .<>c::<>9
+0077 ldftn             .<>c::<WireSignedDtoPropInit>b__36_1
+007d newobj            TypeSpec(15128125021c0e)::.ctor
+0082 dup               
+0083 stsfld            .<>c::<>9__36_1
+0088 callvirt          TypeSpec(151280fd010e)::set_Setter
+008d dup               
+008e ldloca.s          local(0x0003)
+0090 initobj           TypeSpec(151180a101118101)
+0096 ldloc.3           
+0097 callvirt          TypeSpec(151280fd010e)::set_IgnoreCondition
+009c dup               
+009d ldc.i4.0          
+009e callvirt          TypeSpec(151280fd010e)::set_HasJsonInclude
+00a3 dup               
+00a4 ldc.i4.0          
+00a5 callvirt          TypeSpec(151280fd010e)::set_IsExtensionData
+00aa dup               
+00ab ldloca.s          local(0x0004)
+00ad initobj           TypeSpec(151180a1011180f5)
+00b3 ldloc.s           local(0x0004)
+00b5 callvirt          TypeSpec(151280fd010e)::set_NumberHandling
+00ba dup               
+00bb ldstr             'Url'
+00c0 callvirt          TypeSpec(151280fd010e)::set_PropertyName
+00c5 dup               
+00c6 ldstr             'url'
+00cb callvirt          TypeSpec(151280fd010e)::set_JsonPropertyName
+00d0 dup               
+00d1 ldsfld            .<>c::<>9__36_2
+00d6 dup               
+00d7 brtrue.s          240
+00d9 pop               
+00da ldsfld            .<>c::<>9
+00df ldftn             .<>c::<WireSignedDtoPropInit>b__36_2
+00e5 newobj            TypeSpec(1512811901128121)::.ctor
+00ea dup               
+00eb stsfld            .<>c::<>9__36_2
+00f0 callvirt          TypeSpec(151280fd010e)::set_AttributeProviderFactory
+00f5 stloc.0           
+00f6 dup               
+00f7 ldc.i4.0          
+00f8 ldarg.0           
+00f9 ldloc.0           
+00fa call              System.Text.Json.Serialization.Metadata.JsonMetadataServices::CreatePropertyInfo<0a010e>
+00ff stelem.ref        
+0100 dup               
+0101 ldc.i4.0          
+0102 ldelem.ref        
+0103 ldc.i4.0          
+0104 callvirt          System.Text.Json.Serialization.Metadata.JsonPropertyInfo::set_IsGetNullable
+0109 dup               
+010a ldc.i4.0          
+010b ldelem.ref        
+010c ldc.i4.0          
+010d callvirt          System.Text.Json.Serialization.Metadata.JsonPropertyInfo::set_IsSetNullable
+0112 newobj            TypeSpec(151280fd01151280890115128089010e)::.ctor
+0117 dup               
+0118 ldc.i4.1          
+0119 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_IsProperty
+011e dup               
+011f ldc.i4.1          
+0120 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_IsPublic
+0125 dup               
+0126 ldc.i4.0          
+0127 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_IsVirtual
+012c dup               
+012d ldtoken           Hongguo.Core.Interop.WireSignedDto
+0132 call              System.Type::GetTypeFromHandle
+0137 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_DeclaringType
+013c dup               
+013d ldnull            
+013e callvirt          TypeSpec(151280fd01151280890115128089010e)::set_Converter
+0143 dup               
+0144 ldsfld            .<>c::<>9__36_3
+0149 dup               
+014a brtrue.s          355
+014c pop               
+014d ldsfld            .<>c::<>9
+0152 ldftn             .<>c::<WireSignedDtoPropInit>b__36_3
+0158 newobj            TypeSpec(1512811d021c151280890115128089010e)::.ctor
+015d dup               
+015e stsfld            .<>c::<>9__36_3
+0163 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_Getter
+0168 dup               
+0169 ldsfld            .<>c::<>9__36_4
+016e dup               
+016f brtrue.s          392
+0171 pop               
+0172 ldsfld            .<>c::<>9
+0177 ldftn             .<>c::<WireSignedDtoPropInit>b__36_4
+017d newobj            TypeSpec(15128125021c151280890115128089010e)::.ctor
+0182 dup               
+0183 stsfld            .<>c::<>9__36_4
+0188 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_Setter
+018d dup               
+018e ldloca.s          local(0x0003)
+0190 initobj           TypeSpec(151180a101118101)
+0196 ldloc.3           
+0197 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_IgnoreCondition
+019c dup               
+019d ldc.i4.0          
+019e callvirt          TypeSpec(151280fd01151280890115128089010e)::set_HasJsonInclude
+01a3 dup               
+01a4 ldc.i4.0          
+01a5 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_IsExtensionData
+01aa dup               
+01ab ldloca.s          local(0x0004)
+01ad initobj           TypeSpec(151180a1011180f5)
+01b3 ldloc.s           local(0x0004)
+01b5 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_NumberHandling
+01ba dup               
+01bb ldstr             'Headers'
+01c0 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_PropertyName
+01c5 dup               
+01c6 ldstr             'headers'
+01cb callvirt          TypeSpec(151280fd01151280890115128089010e)::set_JsonPropertyName
+01d0 dup               
+01d1 ldsfld            .<>c::<>9__36_5
+01d6 dup               
+01d7 brtrue.s          496
+01d9 pop               
+01da ldsfld            .<>c::<>9
+01df ldftn             .<>c::<WireSignedDtoPropInit>b__36_5
+01e5 newobj            TypeSpec(1512811901128121)::.ctor
+01ea dup               
+01eb stsfld            .<>c::<>9__36_5
+01f0 callvirt          TypeSpec(151280fd01151280890115128089010e)::set_AttributeProviderFactory
+01f5 stloc.1           
+01f6 dup               
+01f7 ldc.i4.1          
+01f8 ldarg.0           
+01f9 ldloc.1           
+01fa call              System.Text.Json.Serialization.Metadata.JsonMetadataServices::CreatePropertyInfo<0a01151280890115128089010e>
+01ff stelem.ref        
+0200 dup               
+0201 ldc.i4.1          
+0202 ldelem.ref        
+0203 ldc.i4.0          
+0204 callvirt          System.Text.Json.Serialization.Metadata.JsonPropertyInfo::set_IsGetNullable
+0209 dup               
+020a ldc.i4.1          
+020b ldelem.ref        
+020c ldc.i4.0          
+020d callvirt          System.Text.Json.Serialization.Metadata.JsonPropertyInfo::set_IsSetNullable
+0212 newobj            TypeSpec(151280fd010e)::.ctor
+0217 dup               
+0218 ldc.i4.1          
+0219 callvirt          TypeSpec(151280fd010e)::set_IsProperty
+021e dup               
+021f ldc.i4.1          
+0220 callvirt          TypeSpec(151280fd010e)::set_IsPublic
+0225 dup               
+0226 ldc.i4.0          
+0227 callvirt          TypeSpec(151280fd010e)::set_IsVirtual
+022c dup               
+022d ldtoken           Hongguo.Core.Interop.WireSignedDto
+0232 call              System.Type::GetTypeFromHandle
+0237 callvirt          TypeSpec(151280fd010e)::set_DeclaringType
+023c dup               
+023d ldnull            
+023e callvirt          TypeSpec(151280fd010e)::set_Converter
+0243 dup               
+0244 ldsfld            .<>c::<>9__36_6
+0249 dup               
+024a brtrue.s          611
+024c pop               
+024d ldsfld            .<>c::<>9
+0252 ldftn             .<>c::<WireSignedDtoPropInit>b__36_6
+0258 newobj            TypeSpec(1512811d021c0e)::.ctor
+025d dup               
+025e stsfld            .<>c::<>9__36_6
+0263 callvirt          TypeSpec(151280fd010e)::set_Getter
+0268 dup               
+0269 ldsfld            .<>c::<>9__36_7
+026e dup               
+026f brtrue.s          648
+0271 pop               
+0272 ldsfld            .<>c::<>9
+0277 ldftn             .<>c::<WireSignedDtoPropInit>b__36_7
+027d newobj            TypeSpec(15128125021c0e)::.ctor
+0282 dup               
+0283 stsfld            .<>c::<>9__36_7
+0288 callvirt          TypeSpec(151280fd010e)::set_Setter
+028d dup               
+028e ldloca.s          local(0x0003)
+0290 initobj           TypeSpec(151180a101118101)
+0296 ldloc.3           
+0297 callvirt          TypeSpec(151280fd010e)::set_IgnoreCondition
+029c dup               
+029d ldc.i4.0          
+029e callvirt          TypeSpec(151280fd010e)::set_HasJsonInclude
+02a3 dup               
+02a4 ldc.i4.0          
+02a5 callvirt          TypeSpec(151280fd010e)::set_IsExtensionData
+02aa dup               
+02ab ldloca.s          local(0x0004)
+02ad initobj           TypeSpec(151180a1011180f5)
+02b3 ldloc.s           local(0x0004)
+02b5 callvirt          TypeSpec(151280fd010e)::set_NumberHandling
+02ba dup               
+02bb ldstr             'BodyB64'
+02c0 callvirt          TypeSpec(151280fd010e)::set_PropertyName
+02c5 dup               
+02c6 ldstr             'body_b64'
+02cb callvirt          TypeSpec(151280fd010e)::set_JsonPropertyName
+02d0 dup               
+02d1 ldsfld            .<>c::<>9__36_8
+02d6 dup               
+02d7 brtrue.s          752
+02d9 pop               
+02da ldsfld            .<>c::<>9
+02df ldftn             .<>c::<WireSignedDtoPropInit>b__36_8
+02e5 newobj            TypeSpec(1512811901128121)::.ctor
+02ea dup               
+02eb stsfld            .<>c::<>9__36_8
+02f0 callvirt          TypeSpec(151280fd010e)::set_AttributeProviderFactory
+02f5 stloc.2           
+02f6 dup               
+02f7 ldc.i4.2          
+02f8 ldarg.0           
+02f9 ldloc.2           
+02fa call              System.Text.Json.Serialization.Metadata.JsonMetadataServices::CreatePropertyInfo<0a010e>
+02ff stelem.ref        
+0300 ret               
+
+METHOD 0x5e58 Hongguo.Core.Interop.NativeInteropJsonContext::WireSignedDtoSerializeHandler SIG 2002011281051234 [(1, 'writer'), (2, 'value')]
+000c ldarg.2           
+000d brtrue.s          22
+000f ldarg.1           
+0010 callvirt          System.Text.Json.Utf8JsonWriter::WriteNullValue
+0015 ret               
+0016 ldarg.1           
+0017 callvirt          System.Text.Json.Utf8JsonWriter::WriteStartObject
+001c ldarg.1           
+001d ldsfld            Hongguo.Core.Interop.NativeInteropJsonContext::PropName_url
+0022 ldarg.2           
+0023 callvirt          Hongguo.Core.Interop.WireSignedDto::get_Url
+0028 callvirt          System.Text.Json.Utf8JsonWriter::WriteString
+002d ldarg.1           
+002e ldsfld            Hongguo.Core.Interop.NativeInteropJsonContext::PropName_headers
+0033 callvirt          System.Text.Json.Utf8JsonWriter::WritePropertyName
+0038 ldarg.0           
+0039 ldarg.1           
+003a ldarg.2           
+003b callvirt          Hongguo.Core.Interop.WireSignedDto::get_Headers
+0040 call              Hongguo.Core.Interop.NativeInteropJsonContext::ListListStringSerializeHandler
+0045 ldarg.1           
+0046 ldsfld            Hongguo.Core.Interop.NativeInteropJsonContext::PropName_body_b64
+004b ldarg.2           
+004c callvirt          Hongguo.Core.Interop.WireSignedDto::get_BodyB64
+0051 callvirt          System.Text.Json.Utf8JsonWriter::WriteString
+0056 ldarg.1           
+0057 callvirt          System.Text.Json.Utf8JsonWriter::WriteEndObject
+005c ret               
+
+METHOD 0x5eb8 Hongguo.Core.Interop.NativeInteropJsonContext::WireSignedDtoCtorParamInit SIG 00001d128109 []
+000c ldc.i4.3          
+000d newarr            System.Text.Json.Serialization.Metadata.JsonParameterInfoValues
+0012 dup               
+0013 ldc.i4.0          
+0014 newobj            System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::.ctor
+0019 dup               
+001a ldstr             'Url'
+001f callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_Name
+0024 dup               
+0025 ldtoken           System.String
+002a call              System.Type::GetTypeFromHandle
+002f callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_ParameterType
+0034 dup               
+0035 ldc.i4.0          
+0036 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_Position
+003b dup               
+003c ldc.i4.0          
+003d callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_IsNullable
+0042 dup               
+0043 ldc.i4.1          
+0044 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_IsMemberInitializer
+0049 stelem.ref        
+004a dup               
+004b ldc.i4.1          
+004c newobj            System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::.ctor
+0051 dup               
+0052 ldstr             'Headers'
+0057 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_Name
+005c dup               
+005d ldtoken           TypeSpec(151280890115128089010e)
+0062 call              System.Type::GetTypeFromHandle
+0067 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_ParameterType
+006c dup               
+006d ldc.i4.1          
+006e callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_Position
+0073 dup               
+0074 ldc.i4.0          
+0075 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_IsNullable
+007a dup               
+007b ldc.i4.1          
+007c callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_IsMemberInitializer
+0081 stelem.ref        
+0082 dup               
+0083 ldc.i4.2          
+0084 newobj            System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::.ctor
+0089 dup               
+008a ldstr             'BodyB64'
+008f callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_Name
+0094 dup               
+0095 ldtoken           System.String
+009a call              System.Type::GetTypeFromHandle
+009f callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_ParameterType
+00a4 dup               
+00a5 ldc.i4.2          
+00a6 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_Position
+00ab dup               
+00ac ldc.i4.1          
+00ad callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_IsNullable
+00b2 dup               
+00b3 ldc.i4.1          
+00b4 callvirt          System.Text.Json.Serialization.Metadata.JsonParameterInfoValues::set_IsMemberInitializer
+00b9 stelem.ref        
+00ba ret               
+
+METHOD 0x6d5e .<>c::<Create_WireSignedDto>b__35_0 SIG 200112341d1c [(1, 'args')]
+0001 newobj            Hongguo.Core.Interop.WireSignedDto::.ctor
+0006 dup               
+0007 ldarg.1           
+0008 ldc.i4.0          
+0009 ldelem.ref        
+000a castclass         System.String
+000f callvirt          Hongguo.Core.Interop.WireSignedDto::set_Url
+0014 dup               
+0015 ldarg.1           
+0016 ldc.i4.1          
+0017 ldelem.ref        
+0018 castclass         TypeSpec(151280890115128089010e)
+001d callvirt          Hongguo.Core.Interop.WireSignedDto::set_Headers
+0022 dup               
+0023 ldarg.1           
+0024 ldc.i4.2          
+0025 ldelem.ref        
+0026 castclass         System.String
+002b callvirt          Hongguo.Core.Interop.WireSignedDto::set_BodyB64
+0030 ret               
+
+METHOD 0x6d8f .<>c::<Create_WireSignedDto>b__35_2 SIG 2000128121 []
+0001 ldtoken           Hongguo.Core.Interop.WireSignedDto
+0006 call              System.Type::GetTypeFromHandle
+000b ldc.i4.s          52
+000d ldnull            
+000e call              System.Array::Empty<0a011280ad>
+0013 ldnull            
+0014 call              System.Type::GetConstructor
+0019 ret               
+
+METHOD 0x6da9 .<>c::<WireSignedDtoPropInit>b__36_0 SIG 20010e1c [(0, ''), (1, 'obj')]
+0001 ldarg.1           
+0002 castclass         Hongguo.Core.Interop.WireSignedDto
+0007 callvirt          Hongguo.Core.Interop.WireSignedDto::get_Url
+000c ret               
+
+METHOD 0x6db6 .<>c::<WireSignedDtoPropInit>b__36_1 SIG 2002011c0e [(1, 'obj'), (2, 'value')]
+0001 ldstr             'Setting init-only properties is not supported in source generation mode.'
+0006 newobj            System.InvalidOperationException::.ctor
+000b throw             
+
+METHOD 0x6dc2 .<>c::<WireSignedDtoPropInit>b__36_2 SIG 2000128121 []
+0001 ldtoken           Hongguo.Core.Interop.WireSignedDto
+0006 call              System.Type::GetTypeFromHandle
+000b ldstr             'Url'
+0010 ldc.i4.s          52
+0012 ldnull            
+0013 ldtoken           System.String
+0018 call              System.Type::GetTypeFromHandle
+001d call              System.Array::Empty<0a011280ad>
+0022 ldnull            
+0023 call              System.Type::GetProperty
+0028 ret               
+
+METHOD 0x6deb .<>c::<WireSignedDtoPropInit>b__36_3 SIG 2001151280890115128089010e1c [(0, ''), (1, 'obj')]
+0001 ldarg.1           
+0002 castclass         Hongguo.Core.Interop.WireSignedDto
+0007 callvirt          Hongguo.Core.Interop.WireSignedDto::get_Headers
+000c ret               
+
+METHOD 0x6df8 .<>c::<WireSignedDtoPropInit>b__36_4 SIG 2002011c151280890115128089010e [(1, 'obj'), (2, 'value')]
+0001 ldstr             'Setting init-only properties is not supported in source generation mode.'
+0006 newobj            System.InvalidOperationException::.ctor
+000b throw             
+
+METHOD 0x6e04 .<>c::<WireSignedDtoPropInit>b__36_5 SIG 2000128121 []
+0001 ldtoken           Hongguo.Core.Interop.WireSignedDto
+0006 call              System.Type::GetTypeFromHandle
+000b ldstr             'Headers'
+0010 ldc.i4.s          52
+0012 ldnull            
+0013 ldtoken           TypeSpec(151280890115128089010e)
+0018 call              System.Type::GetTypeFromHandle
+001d call              System.Array::Empty<0a011280ad>
+0022 ldnull            
+0023 call              System.Type::GetProperty
+0028 ret               
+
+METHOD 0x6e2d .<>c::<WireSignedDtoPropInit>b__36_6 SIG 20010e1c [(0, ''), (1, 'obj')]
+0001 ldarg.1           
+0002 castclass         Hongguo.Core.Interop.WireSignedDto
+0007 callvirt          Hongguo.Core.Interop.WireSignedDto::get_BodyB64
+000c ret               
+
+METHOD 0x6e3a .<>c::<WireSignedDtoPropInit>b__36_7 SIG 2002011c0e [(1, 'obj'), (2, 'value')]
+0001 ldstr             'Setting init-only properties is not supported in source generation mode.'
+0006 newobj            System.InvalidOperationException::.ctor
+000b throw             
+
+METHOD 0x6e46 .<>c::<WireSignedDtoPropInit>b__36_8 SIG 2000128121 []
+0001 ldtoken           Hongguo.Core.Interop.WireSignedDto
+0006 call              System.Type::GetTypeFromHandle
+000b ldstr             'BodyB64'
+0010 ldc.i4.s          52
+0012 ldnull            
+0013 ldtoken           System.String
+0018 call              System.Type::GetTypeFromHandle
+001d call              System.Array::Empty<0a011280ad>
+0022 ldnull            
+0023 call              System.Type::GetProperty
+0028 ret               
+
+METHOD 0x6ec4 .<>c__DisplayClass35_0::<Create_WireSignedDto>b__1 SIG 20011d1280f91280d5 [(1, '_')]
+0001 ldarg.0           
+0002 ldfld             .<>c__DisplayClass35_0::options
+0007 call              Hongguo.Core.Interop.NativeInteropJsonContext::WireSignedDtoPropInit
+000c ret               

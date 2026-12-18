@@ -1,0 +1,105 @@
+
+METHOD 0x28b3e Hongguo.Engine.Net.UpstreamHttpClient::IsSuccessPlaybackBytes SIG 0002021184011d05 [(1, 'status'), (2, 'bytes')]
+0001 ldarg.0           
+0002 ldc.i4            200
+0007 blt.s             31
+0009 ldarg.0           
+000a ldc.i4            300
+000f bge.s             31
+0011 ldarg.1           
+0012 ldlen             
+0013 brfalse.s         31
+0015 ldarg.1           
+0016 call              Hongguo.Engine.Net.UpstreamHttpClient::IsIllegalAccess
+001b ldc.i4.0          
+001c ceq               
+001e ret               
+001f ldc.i4.0          
+0020 ret               
+
+METHOD 0x28b60 Hongguo.Engine.Net.UpstreamHttpClient::IsHardAuthStatus SIG 0002021184011d05 [(1, 'status'), (2, 'bytes')]
+000c ldarg.0           
+000d ldc.i4            401
+0012 beq.s             28
+0014 ldarg.0           
+0015 ldc.i4            403
+001a bne.un.s          32
+001c ldc.i4.1          
+001d stloc.0           
+001e br.s              34
+0020 ldc.i4.0          
+0021 stloc.0           
+0022 ldloc.0           
+0023 brtrue.s          66
+0025 ldarg.0           
+0026 ldc.i4            200
+002b blt.s             64
+002d ldarg.0           
+002e ldc.i4            300
+0033 bge.s             64
+0035 ldarg.1           
+0036 ldlen             
+0037 brfalse.s         64
+0039 ldarg.1           
+003a call              Hongguo.Engine.Net.UpstreamHttpClient::IsIllegalAccess
+003f ret               
+0040 ldc.i4.0          
+0041 ret               
+0042 ldc.i4.1          
+0043 ret               
+
+METHOD 0x29442 Hongguo.Engine.Net.UpstreamHttpClient::.cctor SIG 000001 []
+0001 ldc.i4.5          
+0002 newarr            System.String
+0007 dup               
+0008 ldc.i4.0          
+0009 ldstr             'https://api5-normal-sinfonlineb.fqnovel.com'
+000e stelem.ref        
+000f dup               
+0010 ldc.i4.1          
+0011 ldstr             'https://api5-normal-hl.fqnovel.com'
+0016 stelem.ref        
+0017 dup               
+0018 ldc.i4.2          
+0019 ldstr             'https://api5-normal-lf.fqnovel.com'
+001e stelem.ref        
+001f dup               
+0020 ldc.i4.3          
+0021 ldstr             'https://api5-normal-sinfonlinea.fqnovel.com'
+0026 stelem.ref        
+0027 dup               
+0028 ldc.i4.4          
+0029 ldstr             'https://api5-normal-sinfonlinec.fqnovel.com'
+002e stelem.ref        
+002f stsfld            Hongguo.Engine.Net.UpstreamHttpClient::DefaultVideoTabOrigins
+0034 ret               
+
+METHOD 0x29ae4 Hongguo.Engine.Net.DeviceProfileJsonContext::DeviceProfileModelSerializeHandler SIG 20020112811d1280f4 [(1, 'writer'), (2, 'value')]
+000c ldarg.2           
+000d brtrue.s          22
+000f ldarg.1           
+0010 callvirt          System.Text.Json.Utf8JsonWriter::WriteNullValue
+0015 ret               
+0016 ldarg.1           
+0017 callvirt          System.Text.Json.Utf8JsonWriter::WriteStartObject
+001c ldarg.1           
+001d ldsfld            Hongguo.Engine.Net.DeviceProfileJsonContext::PropName_fields
+0022 callvirt          System.Text.Json.Utf8JsonWriter::WritePropertyName
+0027 ldarg.0           
+0028 ldarg.1           
+0029 ldarg.2           
+002a callvirt          Hongguo.Engine.Net.DeviceProfileModel::get_Fields
+002f call              Hongguo.Engine.Net.DeviceProfileJsonContext::ListListStringSerializeHandler
+0034 ldarg.1           
+0035 ldsfld            Hongguo.Engine.Net.DeviceProfileJsonContext::PropName_user_agent
+003a ldarg.2           
+003b callvirt          Hongguo.Engine.Net.DeviceProfileModel::get_UserAgent
+0040 callvirt          System.Text.Json.Utf8JsonWriter::WriteString
+0045 ldarg.1           
+0046 ldsfld            Hongguo.Engine.Net.DeviceProfileJsonContext::PropName_ttreq
+004b ldarg.2           
+004c callvirt          Hongguo.Engine.Net.DeviceProfileModel::get_Ttreq
+0051 callvirt          System.Text.Json.Utf8JsonWriter::WriteString
+0056 ldarg.1           
+0057 callvirt          System.Text.Json.Utf8JsonWriter::WriteEndObject
+005c ret               

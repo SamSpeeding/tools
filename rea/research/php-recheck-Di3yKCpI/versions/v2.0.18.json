@@ -1,0 +1,37 @@
+{
+  "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.18",
+  "archive": "HongguoWinUI-2.0.18-full.nupkg",
+  "total": 583,
+  "selected": {
+    "lib/app/Hongguo.Licensing.dll": [
+      491520,
+      226957,
+      "8e214470"
+    ],
+    "lib/app/engine/engine.json": [
+      343,
+      164,
+      "f3f62755"
+    ],
+    "lib/app/engine/hongguo_core.dll": [
+      3731456,
+      1631054,
+      "66739a3d"
+    ],
+    "lib/app/engine/hongguo-engine.exe": [
+      86295302,
+      41811231,
+      "2e635f9b"
+    ],
+    "lib/app/engine/vcruntime140_1.dll": [
+      50112,
+      27003,
+      "9181ef53"
+    ],
+    "lib/app/engine/vcruntime140.dll": [
+      178616,
+      87684,
+      "92723758"
+    ]
+  }
+}

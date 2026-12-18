@@ -1,0 +1,37 @@
+{
+  "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.17",
+  "archive": "HongguoWinUI-2.0.17-full.nupkg",
+  "total": 583,
+  "selected": {
+    "lib/app/Hongguo.Licensing.dll": [
+      491520,
+      226959,
+      "af56c206"
+    ],
+    "lib/app/engine/engine.json": [
+      343,
+      164,
+      "f3f62755"
+    ],
+    "lib/app/engine/hongguo_core.dll": [
+      3731456,
+      1631054,
+      "66739a3d"
+    ],
+    "lib/app/engine/hongguo-engine.exe": [
+      86291206,
+      41809661,
+      "5f6aa485"
+    ],
+    "lib/app/engine/vcruntime140_1.dll": [
+      50112,
+      27003,
+      "9181ef53"
+    ],
+    "lib/app/engine/vcruntime140.dll": [
+      178616,
+      87684,
+      "92723758"
+    ]
+  }
+}

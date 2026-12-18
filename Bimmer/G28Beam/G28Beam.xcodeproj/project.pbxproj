@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		97F8C27E9C2D02C34B55E29E /* DiagnosticMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E6B70EED32429997331651 /* DiagnosticMode.swift */; };
+		3FE7FC8DD9E326C258C5DFF0 /* ENET.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE03C10D033EB5328123DBD /* ENET.swift */; };
+		4E3AE73BFBE7D06EF4B373E6 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = A93D150DCAF4E5ED5B7F288A /* Session.swift */; };
+		68F35F6CFEE9B8439A1DF1BA /* G28BeamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EBBCB04D0099247D9CE6231 /* G28BeamApp.swift */; };
+		D134E4AB0821406C82EADF8C /* LampScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51D5AA07CC34E2CA1239828 /* LampScan.swift */; };
+		6E4E0F6F74E2FF0AA10A17C9 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5AB05B89D989AB04338BA2 /* Diagnostics.swift */; };
+		9C50CDBB1143DE121D0F2FBA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E92790099D80B997D67C51 /* Foundation.framework */; };
+		C0493FD4BD34D48D08566A4F /* WiredNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5B214887C264533F8262ECA /* WiredNetwork.swift */; };
+		E24A38AB49B310CDEF3B3F6F /* ConnectionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A4B0930CC1EAF707CF73D8 /* ConnectionViews.swift */; };
+		E302D4E6AF3338F3C1D01E01 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98DD72F1CB08873652219463 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		54E6B70EED32429997331651 /* DiagnosticMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticMode.swift; sourceTree = "<group>"; };
+		1EBBCB04D0099247D9CE6231 /* G28BeamApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = G28BeamApp.swift; sourceTree = "<group>"; };
+		396DE6429BDDE3A74E46FCA7 /* G28Beam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = G28Beam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		41199F2929BE5568462DBD09 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		84E92790099D80B997D67C51 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		98DD72F1CB08873652219463 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A93D150DCAF4E5ED5B7F288A /* Session.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		C51D5AA07CC34E2CA1239828 /* LampScan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LampScan.swift; sourceTree = "<group>"; };
+		BE5AB05B89D989AB04338BA2 /* Diagnostics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+		CAE03C10D033EB5328123DBD /* ENET.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ENET.swift; sourceTree = "<group>"; };
+		D5B214887C264533F8262ECA /* WiredNetwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WiredNetwork.swift; sourceTree = "<group>"; };
+		F9A4B0930CC1EAF707CF73D8 /* ConnectionViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConnectionViews.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A4A9A3D767046FECCEB0380E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C50CDBB1143DE121D0F2FBA /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09356622FDFA5726230FE58C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				396DE6429BDDE3A74E46FCA7 /* G28Beam.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A168322F81D0254ADE8CB24 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				84E92790099D80B997D67C51 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		3DB7425D0AC4D9F9021417F4 = {
+			isa = PBXGroup;
+			children = (
+				09356622FDFA5726230FE58C /* Products */,
+				6DA072A1EB653490CAD0B46B /* Frameworks */,
+				9B431CA393372037B5C6F65F /* G28Beam */,
+			);
+			sourceTree = "<group>";
+		};
+		6DA072A1EB653490CAD0B46B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1A168322F81D0254ADE8CB24 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9B431CA393372037B5C6F65F /* G28Beam */ = {
+			isa = PBXGroup;
+			children = (
+				F9A4B0930CC1EAF707CF73D8 /* ConnectionViews.swift */,
+				C51D5AA07CC34E2CA1239828 /* LampScan.swift */,
+				BE5AB05B89D989AB04338BA2 /* Diagnostics.swift */,
+				54E6B70EED32429997331651 /* DiagnosticMode.swift */,
+				CAE03C10D033EB5328123DBD /* ENET.swift */,
+				1EBBCB04D0099247D9CE6231 /* G28BeamApp.swift */,
+				A93D150DCAF4E5ED5B7F288A /* Session.swift */,
+				D5B214887C264533F8262ECA /* WiredNetwork.swift */,
+				41199F2929BE5568462DBD09 /* Info.plist */,
+				98DD72F1CB08873652219463 /* Assets.xcassets */,
+			);
+			path = G28Beam;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4241E7474C0C5150A646448 /* G28Beam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49095841038184CA82A96BA5 /* Build configuration list for PBXNativeTarget "G28Beam" */;
+			buildPhases = (
+				2544BB73AEE16D678347E200 /* Sources */,
+				A4A9A3D767046FECCEB0380E /* Frameworks */,
+				197CC2F993A1566B8ED00860 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = G28Beam;
+			productName = G28Beam;
+			productReference = 396DE6429BDDE3A74E46FCA7 /* G28Beam.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7D9F29A475585C620D1A5DA6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F4241E7474C0C5150A646448 = {
+						DevelopmentTeam = UWACD85932;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FF2A360A16CDA0DD23F3829B /* Build configuration list for PBXProject "G28Beam" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3DB7425D0AC4D9F9021417F4;
+			productRefGroup = 09356622FDFA5726230FE58C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F4241E7474C0C5150A646448 /* G28Beam */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		197CC2F993A1566B8ED00860 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E302D4E6AF3338F3C1D01E01 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2544BB73AEE16D678347E200 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E24A38AB49B310CDEF3B3F6F /* ConnectionViews.swift in Sources */,
+				D134E4AB0821406C82EADF8C /* LampScan.swift in Sources */,
+				6E4E0F6F74E2FF0AA10A17C9 /* Diagnostics.swift in Sources */,
+				97F8C27E9C2D02C34B55E29E /* DiagnosticMode.swift in Sources */,
+				3FE7FC8DD9E326C258C5DFF0 /* ENET.swift in Sources */,
+				68F35F6CFEE9B8439A1DF1BA /* G28BeamApp.swift in Sources */,
+				4E3AE73BFBE7D06EF4B373E6 /* Session.swift in Sources */,
+				C0493FD4BD34D48D08566A4F /* WiredNetwork.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		15F3FFECCC3F96DB3D31F53C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		713E21875BD72089D6AF1CF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = UWACD85932;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = G28Beam/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "G28 左远光";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "通过有线 ENET 读取 12 V 电池数据或检查左远光。仅灯光功能可请求诊断模式，复位前会单独确认。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsMultipleScenes = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.6;
+				PRODUCT_BUNDLE_IDENTIFIER = app.g28beam.leftlight;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		93241BC2AACEBB888F5DA188 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = UWACD85932;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = G28Beam/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "G28 左远光";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "通过有线 ENET 读取 12 V 电池数据或检查左远光。仅灯光功能可请求诊断模式，复位前会单独确认。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsMultipleScenes = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.6;
+				PRODUCT_BUNDLE_IDENTIFIER = app.g28beam.leftlight;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A120450D6B280D3B4C1A6216 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		49095841038184CA82A96BA5 /* Build configuration list for PBXNativeTarget "G28Beam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				713E21875BD72089D6AF1CF3 /* Release */,
+				93241BC2AACEBB888F5DA188 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF2A360A16CDA0DD23F3829B /* Build configuration list for PBXProject "G28Beam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15F3FFECCC3F96DB3D31F53C /* Debug */,
+				A120450D6B280D3B4C1A6216 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7D9F29A475585C620D1A5DA6 /* Project object */;
+}

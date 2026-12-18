@@ -1,0 +1,41 @@
+{
+  "tag": "v2.0.24",
+  "source": "Local archive",
+  "parts": {
+    "Hongguo.Licensing.dll": {
+      "size": 532480,
+      "sha256": "7ac74214d78edb99c8d5342f2cb5e197b8a9961c954483b467c489c3784937f6",
+      "markers": [
+        "activation",
+        "author_domain",
+        "free_limit",
+        "user_access"
+      ],
+      "references_http_assembly": true,
+      "related_application_assemblies": [],
+      "method_categories": {
+        "quota_or_usage": 11,
+        "authorization": 53,
+        "platform_security": 0,
+        "video_models": 0
+      }
+    },
+    "hongguo_core.dll": {
+      "size": 3906048,
+      "sha256": "94dc0968302baffd49e2cad89ff11c05c11d459bf4c0366e4d36a10d1c0a13a4",
+      "markers": [
+        "activation",
+        "platform_security_domain",
+        "quota",
+        "user_access",
+        "v5"
+      ],
+      "export_categories": {
+        "v5": 4,
+        "sdi": 2,
+        "licensing": 0
+      },
+      "windows_network_library_import": false
+    }
+  }
+}

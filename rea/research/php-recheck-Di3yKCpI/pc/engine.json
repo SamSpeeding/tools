@@ -1,0 +1,11 @@
+{
+    "command":  "hongguo-engine.exe",
+    "args":  [
+                 "--data",
+                 "%APPDATA%\\HongguoDownloader",
+                 "--save-folder",
+                 "%USERPROFILE%\\Videos\\Hongguo",
+                 "--log",
+                 "%APPDATA%\\HongguoDownloader\\logs\\engine-native.log"
+             ]
+}

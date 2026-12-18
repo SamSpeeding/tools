@@ -1,0 +1,49 @@
+{
+    "case": "identity",
+    "now_utc": "2026-12-18T05:29:54+00:00",
+    "method": "POST",
+    "path": "/novel/player/video_model/v1/",
+    "timestamp_delta_seconds": 0,
+    "status": 200,
+    "headers": {
+        "server": "volc-dcdn",
+        "content-type": "application/json",
+        "content-length": "0",
+        "date": "Fri, 18 Dec 2026 05:29:54 GMT",
+        "via": "n173-117-241.gdguangzhou-mp03-cu.Creative"
+    },
+    "header_names": [
+        "server",
+        "content-type",
+        "content-length",
+        "date",
+        "tt_stable",
+        "x-tt-logid",
+        "server-timing",
+        "tt-idc-switch",
+        "x-tt-trace-host",
+        "x-tt-trace-tag",
+        "x-tt-trace-id",
+        "via",
+        "x-request-ip",
+        "x-dsa-trace-id",
+        "x-dsa-origin-status"
+    ],
+    "raw_bytes": 0,
+    "body_bytes": 272,
+    "http_version": 3,
+    "request_bytes": 2462,
+    "size_download": 0,
+    "size_upload": 272,
+    "redirect_count": 0,
+    "timings": {
+        "total_time": 0.121017,
+        "namelookup_time": 0.003339,
+        "connect_time": 0.012579,
+        "starttransfer_time": 0.120933
+    },
+    "curl_errno_text": "",
+    "response_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pass": false,
+    "error": "平台返回空响应（HTTP 200）"
+}

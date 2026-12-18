@@ -1,0 +1,69 @@
+{
+  "evidence_id": "ev_7ded4821cbcf332ad771ad74a7d084bf86257ca5e55e17ceb6aeaf2629652a1d",
+  "operation": "inspect_managed_artifact",
+  "subject": {
+    "name": "Hongguo.Engine.dll",
+    "digest": {
+      "sha256": "56de6054d79401df87bbedfdee738ceee050737a4d0d2b986c4ea76d0940bdaa"
+    },
+    "format": "pe",
+    "architecture": "x86",
+    "local_path": "/Users/tt/tools/rea/research/php-recheck-Di3yKCpI/pc/Hongguo.Engine.dll"
+  },
+  "authority": "shipped-artifact",
+  "confidence": "observed",
+  "locations": [
+    {
+      "kind": "file-offset-range",
+      "start": 520,
+      "end": 592
+    },
+    {
+      "kind": "file-offset",
+      "offset": 408004
+    },
+    {
+      "kind": "file-offset",
+      "offset": 666354
+    }
+  ],
+  "observations": {
+    "module": {
+      "name": "Hongguo.Engine.dll",
+      "generation": 0,
+      "mvid": "53062b59-3ed0-40db-b747-ef5bb77cba35",
+      "enc_id": null,
+      "enc_base_id": null,
+      "token": "0x00000001",
+      "row_offset": 408004
+    },
+    "assembly": {
+      "name": "Hongguo.Engine",
+      "version": "0.1.0.0",
+      "culture": null,
+      "flags": 0,
+      "hash_algorithm": 32772,
+      "public_key": {
+        "kind": "none",
+        "byte_length": 0,
+        "sha256": null,
+        "token": null
+      },
+      "token": "0x20000001",
+      "row_offset": 666354
+    },
+    "target_frameworks": [
+      ".NETCoreApp,Version=v10.0"
+    ],
+    "coverage": {
+      "state": "complete",
+      "issues": []
+    },
+    "limitations": [
+      "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+    ]
+  },
+  "limitations": [
+    "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+  ]
+}

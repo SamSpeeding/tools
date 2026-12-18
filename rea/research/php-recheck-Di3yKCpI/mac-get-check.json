@@ -1,0 +1,10 @@
+{
+  "tested_at": "2026-12-18T04:26:35.233466+00:00",
+  "request": "Standard GET, one episode ID only. No device emulation, credentials, client signature, or redirects. Not an authenticated V5 test.",
+  "host": "api5-normal-sinfonlinec.fqnovel.com",
+  "episode": 2,
+  "status": 200,
+  "content_type": "application/json",
+  "response_bytes": 0,
+  "parsed_models": 0
+}

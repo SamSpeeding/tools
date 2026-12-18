@@ -1,0 +1,12 @@
+{
+  "audio_end" : 62.439863945578232,
+  "both_readers_completed" : true,
+  "decoded_audio_buffers" : 374,
+  "decoded_video_frames" : 1872,
+  "duration_seconds" : 62.414999999999999,
+  "height" : 1920,
+  "isPlayable" : true,
+  "local_only" : true,
+  "video_end" : 62.366666666666667,
+  "width" : 1080
+}

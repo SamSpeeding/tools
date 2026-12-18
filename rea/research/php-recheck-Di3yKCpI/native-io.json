@@ -1,0 +1,119 @@
+{
+  "sha256": "94dc0968302baffd49e2cad89ff11c05c11d459bf4c0366e4d36a10d1c0a13a4",
+  "tool": "capstone 5.0.6",
+  "import_slots": 148,
+  "dlls": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "combase.dll",
+    "kernel32.dll",
+    "mfplat.dll",
+    "mfreadwrite.dll",
+    "ntdll.dll",
+    "ole32.dll",
+    "oleaut32.dll"
+  ],
+  "delayed_imports": 0,
+  "groups": {
+    "V5 setup and status": {
+      "entries": 2,
+      "sdk_literal_seen": false,
+      "unresolved_indirect_instructions": 77,
+      "decode_gaps": 0,
+      "out_of_section": 0,
+      "imported_api_count": 57,
+      "file_io": [
+        "CreateFileW",
+        "NtReadFile",
+        "NtWriteFile"
+      ],
+      "dynamic_loading": [
+        "GetProcAddress",
+        "LoadLibraryExW"
+      ],
+      "windows_media": [],
+      "classic_network": []
+    },
+    "V5 signer": {
+      "entries": 2,
+      "sdk_literal_seen": false,
+      "unresolved_indirect_instructions": 107,
+      "decode_gaps": 0,
+      "out_of_section": 0,
+      "imported_api_count": 60,
+      "file_io": [
+        "CreateFileW",
+        "NtReadFile",
+        "NtWriteFile"
+      ],
+      "dynamic_loading": [
+        "GetProcAddress",
+        "LoadLibraryExW"
+      ],
+      "windows_media": [],
+      "classic_network": []
+    },
+    "other": {
+      "entries": 14,
+      "sdk_literal_seen": false,
+      "unresolved_indirect_instructions": 180,
+      "decode_gaps": 0,
+      "out_of_section": 0,
+      "imported_api_count": 78,
+      "file_io": [
+        "CreateFileW",
+        "DeleteFileW",
+        "MoveFileExW",
+        "NtReadFile",
+        "NtWriteFile"
+      ],
+      "dynamic_loading": [
+        "GetProcAddress",
+        "LoadLibraryExW"
+      ],
+      "windows_media": [
+        "CoCreateInstance"
+      ],
+      "classic_network": []
+    },
+    "session outbound builder": {
+      "entries": 1,
+      "sdk_literal_seen": true,
+      "unresolved_indirect_instructions": 114,
+      "decode_gaps": 0,
+      "out_of_section": 0,
+      "imported_api_count": 60,
+      "file_io": [
+        "CreateFileW",
+        "NtReadFile",
+        "NtWriteFile"
+      ],
+      "dynamic_loading": [
+        "GetProcAddress",
+        "LoadLibraryExW"
+      ],
+      "windows_media": [],
+      "classic_network": []
+    },
+    "session reply parser": {
+      "entries": 1,
+      "sdk_literal_seen": false,
+      "unresolved_indirect_instructions": 63,
+      "decode_gaps": 0,
+      "out_of_section": 0,
+      "imported_api_count": 57,
+      "file_io": [
+        "CreateFileW",
+        "NtReadFile",
+        "NtWriteFile"
+      ],
+      "dynamic_loading": [
+        "GetProcAddress",
+        "LoadLibraryExW"
+      ],
+      "windows_media": [],
+      "classic_network": []
+    }
+  },
+  "limitations": "Follows direct branches and calls. Counts refer to decoded instructions in basic block walks, including shared tails. Indirect calls, dynamic imports, code and data reachable only by pointers and load-time side effects are not ruled out. No execution."
+}

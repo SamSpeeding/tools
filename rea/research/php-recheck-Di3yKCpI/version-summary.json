@@ -1,0 +1,201 @@
+{
+  "scope": "Public ZIP member inventories. CRC32 used for grouping launch configurations. Components are sampled at the file level. Missing literals do not establish absence of runtime calls.",
+  "published_releases_seen": 23,
+  "checked_2_x": [
+    {
+      "tag": "v2.0.24",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.24",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.23",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.23",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.22",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.22",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.21",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.21",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.20",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.20",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.19",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.19",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.18",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.18",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.17",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.17",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.16",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.16",
+      "type": "native",
+      "configuration_example": "v2.0.24",
+      "configuration_crc32": "f3f62755",
+      "selected_components": [
+        "hongguo_core.dll"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.14",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.14",
+      "type": "java",
+      "configuration_example": "v2.0.14",
+      "configuration_crc32": "9dc44e35",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.13",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.13",
+      "type": "java",
+      "configuration_example": "v2.0.14",
+      "configuration_crc32": "9dc44e35",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.11",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.11",
+      "type": "java",
+      "configuration_example": "v2.0.10",
+      "configuration_crc32": "82c36674",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.10",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.10",
+      "type": "java",
+      "configuration_example": "v2.0.10",
+      "configuration_crc32": "82c36674",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.5",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.5",
+      "type": "java",
+      "configuration_example": "v2.0.10",
+      "configuration_crc32": "82c36674",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.4",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.4",
+      "type": "java",
+      "configuration_example": "v2.0.0",
+      "configuration_crc32": "e4c390af",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.3",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.3",
+      "type": "java",
+      "configuration_example": "v2.0.0",
+      "configuration_crc32": "e4c390af",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    },
+    {
+      "tag": "v2.0.0",
+      "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.0",
+      "type": "java",
+      "configuration_example": "v2.0.0",
+      "configuration_crc32": "e4c390af",
+      "selected_components": [
+        "engine.jar",
+        "helper.jar"
+      ],
+      "vendor_domain_literal_in_selected_components": false
+    }
+  ]
+}

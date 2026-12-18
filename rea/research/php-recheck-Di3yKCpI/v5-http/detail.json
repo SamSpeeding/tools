@@ -1,0 +1,50 @@
+{
+    "case": "detail",
+    "now_utc": "2026-12-18T05:29:23+00:00",
+    "method": "POST",
+    "path": "/novel/player/multi_video_detail/v1/",
+    "timestamp_delta_seconds": 0,
+    "status": 200,
+    "headers": {
+        "server": "volc-dcdn",
+        "content-type": "application/json",
+        "date": "Fri, 18 Dec 2026 05:29:23 GMT",
+        "content-encoding": "br",
+        "via": "n173-117-241.gdguangzhou-mp03-cu.Creative"
+    },
+    "header_names": [
+        "server",
+        "content-type",
+        "date",
+        "vary",
+        "x-tt-agw-login",
+        "x-tt-logid",
+        "server-timing",
+        "tt-idc-switch",
+        "x-tt-trace-host",
+        "x-tt-trace-tag",
+        "x-tt-trace-id",
+        "content-encoding",
+        "via",
+        "x-request-ip",
+        "x-dsa-trace-id",
+        "x-dsa-origin-status"
+    ],
+    "raw_bytes": 70149,
+    "body_bytes": 438,
+    "http_version": 3,
+    "request_bytes": 2650,
+    "size_download": 5495,
+    "size_upload": 438,
+    "redirect_count": 0,
+    "timings": {
+        "total_time": 0.395549,
+        "namelookup_time": 0.004129,
+        "connect_time": 0.025232,
+        "starttransfer_time": 0.38874
+    },
+    "curl_errno_text": "",
+    "response_body_sha256": "2ffce000f8963ca0ad64e0aa2a888794bc633ff8b08d197bfd2b047487a86348",
+    "episodes": 74,
+    "pass": true
+}

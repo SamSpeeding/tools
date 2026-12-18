@@ -1160,7 +1160,7 @@ function hg_profile(): array {
  */
 function hg_app_request(string $method,string $path,array $extraQuery=[],?array $payload=null): array {
     $allowed=[
-        'GET'=>['/reading/bookapi/search/tab/v','/reading/bookapi/bookmall/cell/change/v'],
+        'GET'=>['/reading/bookapi/search/tab/v','/reading/bookapi/search/suggest/v','/reading/bookapi/bookmall/cell/change/v'],
         'POST'=>['/reading/distribution/category/landpage/v','/novel/player/multi_video_detail/v1/','/novel/player/video_model/v1/'],
     ];
     if(!in_array($path,$allowed[$method]??[],true)||($method==='GET'&&$payload!==null))throw new InvalidArgumentException('不支持的平台请求');
@@ -1185,12 +1185,17 @@ function hg_app_request(string $method,string $path,array $extraQuery=[],?array 
     $ok=curl_exec($handle);$status=(int)curl_getinfo($handle,CURLINFO_RESPONSE_CODE);$error=curl_error($handle);curl_close($handle);
     if($ok===false)throw new RuntimeException('平台连接失败：'.$error);
     if($status!==200)throw new RuntimeException("平台 HTTP $status");
-    $json=json_decode($raw,true,512,JSON_THROW_ON_ERROR|JSON_BIGINT_AS_STRING);
+    return hg_app_decode($raw);
+}
+function hg_app_decode(string $raw): array {
+    if(trim($raw)==='')throw new RuntimeException('平台返回空响应（HTTP 200）');
+    try{$json=json_decode($raw,true,512,JSON_THROW_ON_ERROR|JSON_BIGINT_AS_STRING);}
+    catch(JsonException $e){throw new RuntimeException('平台返回的 JSON 无法解析',0,$e);}
     if(!is_array($json)||array_is_list($json))throw new RuntimeException('平台响应不是 JSON 对象');
     $base=$json['BaseResp']??[];
-    if(isset($base['StatusCode'])&&!in_array($base['StatusCode'],[0,'0'],true))throw new RuntimeException('平台业务错误 '.$base['StatusCode'].'：'.($base['StatusMessage']??''));
+    if(isset($base['StatusCode'])&&!in_array($base['StatusCode'],[0,'0'],true))throw new RuntimeException('平台业务错误 '.$base['StatusCode'].'：'.($base['StatusMessage']??''),(int)$base['StatusCode']);
     foreach(['code','Code','status_code','err_no','error_code'] as $name)
-        if(isset($json[$name])&&!in_array($json[$name],[0,'0'],true))throw new RuntimeException('平台业务错误 '.$json[$name].'：'.($json['message']??$json['Message']??$json['msg']??''));
+        if(isset($json[$name])&&!in_array($json[$name],[0,'0'],true))throw new RuntimeException('平台业务错误 '.$json[$name].'：'.($json['message']??$json['Message']??$json['msg']??''),(int)$json[$name]);
     if(!empty($json['error']))throw new RuntimeException('平台返回错误');
     return $json;
 }

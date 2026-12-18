@@ -1,0 +1,322 @@
+
+METHOD 0x29078 Hongguo.Engine.Net.UpstreamHttpClient::FetchApkSliceAsync SIG 200315128181011d050a08118185 [(1, 'start'), (2, 'length'), (3, 'ct')]
+000c ldloca.s          local(0x0000)
+000e call              TypeSpec(1511819d011d05)::Create
+0013 stfld             .<FetchApkSliceAsync>d__65::<>t__builder
+0018 ldloca.s          local(0x0000)
+001a ldarg.0           
+001b stfld             .<FetchApkSliceAsync>d__65::<>4__this
+0020 ldloca.s          local(0x0000)
+0022 ldarg.1           
+0023 stfld             .<FetchApkSliceAsync>d__65::start
+0028 ldloca.s          local(0x0000)
+002a ldarg.2           
+002b stfld             .<FetchApkSliceAsync>d__65::length
+0030 ldloca.s          local(0x0000)
+0032 ldarg.3           
+0033 stfld             .<FetchApkSliceAsync>d__65::ct
+0038 ldloca.s          local(0x0000)
+003a ldc.i4.m1         
+003b stfld             .<FetchApkSliceAsync>d__65::<>1__state
+0040 ldloca.s          local(0x0000)
+0042 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+0047 ldloca.s          local(0x0000)
+0049 call              TypeSpec(1511819d011d05)::Start<0a01118580>
+004e ldloca.s          local(0x0000)
+0050 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+0055 call              TypeSpec(1511819d011d05)::get_Task
+005a ret               
+
+METHOD 0x292e4 Hongguo.Engine.Net.UpstreamHttpClient::IsIllegalAccess SIG 0001021d05 [(1, 'jsonBytes')]
+000c ldarg.0           
+000d call              TypeSpec(151185250105)::op_Implicit
+0012 ldloca.s          local(0x0002)
+0014 initobj           System.Text.Json.JsonDocumentOptions
+001a ldloc.2           
+001b call              System.Text.Json.JsonDocument::Parse
+0020 stloc.0           
+0021 ldloc.0           
+0022 callvirt          System.Text.Json.JsonDocument::get_RootElement
+0027 stloc.3           
+0028 ldloca.s          local(0x0003)
+002a ldstr             'code'
+002f ldloca.s          local(0x0001)
+0031 call              System.Text.Json.JsonElement::TryGetProperty
+0036 brfalse.s         80
+0038 ldloca.s          local(0x0001)
+003a call              System.Text.Json.JsonElement::get_ValueKind
+003f ldc.i4.4          
+0040 bne.un.s          80
+0042 ldloca.s          local(0x0001)
+0044 call              System.Text.Json.JsonElement::GetInt64
+0049 ldc.i4.s          110
+004b conv.i8           
+004c ceq               
+004e br.s              81
+0050 ldc.i4.0          
+0051 stloc.s           local(0x0004)
+0053 leave.s           101
+0055 ldloc.0           
+0056 brfalse.s         94
+0058 ldloc.0           
+0059 callvirt          System.IDisposable::Dispose
+005e endfinally        
+005f pop               
+0060 ldc.i4.0          
+0061 stloc.s           local(0x0004)
+0063 leave.s           101
+0065 ldloc.s           local(0x0004)
+0067 ret               
+
+METHOD 0x55274 .<FetchApkSliceAsync>d__65::MoveNext SIG 200001 []
+000c ldarg.0           
+000d ldfld             .<FetchApkSliceAsync>d__65::<>1__state
+0012 stloc.0           
+0013 ldarg.0           
+0014 ldfld             .<FetchApkSliceAsync>d__65::<>4__this
+0019 stloc.1           
+001a ldloc.0           
+001b ldc.i4.1          
+001c ble.un.s          69
+001e ldarg.0           
+001f ldfld             .<FetchApkSliceAsync>d__65::start
+0024 ldarg.0           
+0025 ldfld             .<FetchApkSliceAsync>d__65::length
+002a conv.i8           
+002b add               
+002c ldc.i4.1          
+002d conv.i8           
+002e sub               
+002f stloc.3           
+0030 ldarg.0           
+0031 call              System.Net.Http.HttpMethod::get_Get
+0036 ldstr             'https://lf9-apk.ugapk.cn/package/apk/novelread/12267_74532/novelread_69310258a_v12267_74532_46e0_1794486862.apk'
+003b newobj            System.Net.Http.HttpRequestMessage::.ctor
+0040 stfld             .<FetchApkSliceAsync>d__65::<req>5__2
+0045 nop               
+0046 ldloc.0           
+0047 brfalse           234
+004c ldloc.0           
+004d ldc.i4.1          
+004e beq               280
+0053 ldarg.0           
+0054 ldfld             .<FetchApkSliceAsync>d__65::<req>5__2
+0059 callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+005e ldarg.0           
+005f ldfld             .<FetchApkSliceAsync>d__65::start
+0064 newobj            TypeSpec(151180b5010a)::.ctor
+0069 ldloc.3           
+006a newobj            TypeSpec(151180b5010a)::.ctor
+006f newobj            System.Net.Http.Headers.RangeHeaderValue::.ctor
+0074 callvirt          System.Net.Http.Headers.HttpRequestHeaders::set_Range
+0079 ldarg.0           
+007a ldfld             .<FetchApkSliceAsync>d__65::<req>5__2
+007f callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+0084 ldstr             'Accept-Encoding'
+0089 ldstr             'identity'
+008e callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+0093 pop               
+0094 ldloc.1           
+0095 ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_cdnHttp
+009a ldarg.0           
+009b ldfld             .<FetchApkSliceAsync>d__65::<req>5__2
+00a0 ldc.i4.0          
+00a1 ldarg.0           
+00a2 ldfld             .<FetchApkSliceAsync>d__65::ct
+00a7 callvirt          System.Net.Http.HttpClient::SendAsync
+00ac ldc.i4.0          
+00ad callvirt          TypeSpec(15128181011282c9)::ConfigureAwait
+00b2 stloc.s           local(0x0007)
+00b4 ldloca.s          local(0x0007)
+00b6 call              TypeSpec(15118195011282c9)::GetAwaiter
+00bb stloc.s           local(0x0006)
+00bd ldloca.s          local(0x0006)
+00bf call              TypeSpec(15118199011282c9)::get_IsCompleted
+00c4 brtrue.s          263
+00c6 ldarg.0           
+00c7 ldc.i4.0          
+00c8 dup               
+00c9 stloc.0           
+00ca stfld             .<FetchApkSliceAsync>d__65::<>1__state
+00cf ldarg.0           
+00d0 ldloc.s           local(0x0006)
+00d2 stfld             .<FetchApkSliceAsync>d__65::<>u__1
+00d7 ldarg.0           
+00d8 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+00dd ldloca.s          local(0x0006)
+00df ldarg.0           
+00e0 call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a0215118199011282c9118580>
+00e5 leave             690
+00ea ldarg.0           
+00eb ldfld             .<FetchApkSliceAsync>d__65::<>u__1
+00f0 stloc.s           local(0x0006)
+00f2 ldarg.0           
+00f3 ldflda            .<FetchApkSliceAsync>d__65::<>u__1
+00f8 initobj           TypeSpec(15118199011282c9)
+00fe ldarg.0           
+00ff ldc.i4.m1         
+0100 dup               
+0101 stloc.0           
+0102 stfld             .<FetchApkSliceAsync>d__65::<>1__state
+0107 ldloca.s          local(0x0006)
+0109 call              TypeSpec(15118199011282c9)::GetResult
+010e stloc.s           local(0x0005)
+0110 ldarg.0           
+0111 ldloc.s           local(0x0005)
+0113 stfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+0118 nop               
+0119 ldloc.0           
+011a ldc.i4.1          
+011b beq               443
+0120 ldarg.0           
+0121 ldfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+0126 callvirt          System.Net.Http.HttpResponseMessage::get_StatusCode
+012b ldc.i4            206
+0130 beq.s             359
+0132 ldc.i4.s          15
+0134 ldc.i4.1          
+0135 newobj            System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor
+013a stloc.s           local(0x0008)
+013c ldloca.s          local(0x0008)
+013e ldstr             'APK range HTTP '
+0143 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+0148 ldloca.s          local(0x0008)
+014a ldarg.0           
+014b ldfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+0150 callvirt          System.Net.Http.HttpResponseMessage::get_StatusCode
+0155 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<0a0108>
+015a ldloca.s          local(0x0008)
+015c call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear
+0161 newobj            System.Net.Http.HttpRequestException::.ctor
+0166 throw             
+0167 ldarg.0           
+0168 ldfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+016d callvirt          System.Net.Http.HttpResponseMessage::get_Content
+0172 ldarg.0           
+0173 ldfld             .<FetchApkSliceAsync>d__65::ct
+0178 callvirt          System.Net.Http.HttpContent::ReadAsByteArrayAsync
+017d ldc.i4.0          
+017e callvirt          TypeSpec(15128181011d05)::ConfigureAwait
+0183 stloc.s           local(0x000A)
+0185 ldloca.s          local(0x000A)
+0187 call              TypeSpec(15118195011d05)::GetAwaiter
+018c stloc.s           local(0x0009)
+018e ldloca.s          local(0x0009)
+0190 call              TypeSpec(15118199011d05)::get_IsCompleted
+0195 brtrue.s          472
+0197 ldarg.0           
+0198 ldc.i4.1          
+0199 dup               
+019a stloc.0           
+019b stfld             .<FetchApkSliceAsync>d__65::<>1__state
+01a0 ldarg.0           
+01a1 ldloc.s           local(0x0009)
+01a3 stfld             .<FetchApkSliceAsync>d__65::<>u__2
+01a8 ldarg.0           
+01a9 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+01ae ldloca.s          local(0x0009)
+01b0 ldarg.0           
+01b1 call              TypeSpec(1511819d011d05)::AwaitUnsafeOnCompleted<0a0215118199011d05118580>
+01b6 leave             690
+01bb ldarg.0           
+01bc ldfld             .<FetchApkSliceAsync>d__65::<>u__2
+01c1 stloc.s           local(0x0009)
+01c3 ldarg.0           
+01c4 ldflda            .<FetchApkSliceAsync>d__65::<>u__2
+01c9 initobj           TypeSpec(15118199011d05)
+01cf ldarg.0           
+01d0 ldc.i4.m1         
+01d1 dup               
+01d2 stloc.0           
+01d3 stfld             .<FetchApkSliceAsync>d__65::<>1__state
+01d8 ldloca.s          local(0x0009)
+01da call              TypeSpec(15118199011d05)::GetResult
+01df stloc.s           local(0x0004)
+01e1 ldloc.s           local(0x0004)
+01e3 ldlen             
+01e4 conv.i4           
+01e5 ldarg.0           
+01e6 ldfld             .<FetchApkSliceAsync>d__65::length
+01eb beq.s             564
+01ed ldc.i4.s          42
+01ef ldc.i4.2          
+01f0 newobj            System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor
+01f5 stloc.s           local(0x000B)
+01f7 ldloca.s          local(0x000B)
+01f9 ldstr             'APK range length mismatch: expected '
+01fe call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+0203 ldloca.s          local(0x000B)
+0205 ldarg.0           
+0206 ldfld             .<FetchApkSliceAsync>d__65::length
+020b call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<0a0108>
+0210 ldloca.s          local(0x000B)
+0212 ldstr             ', got '
+0217 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral
+021c ldloca.s          local(0x000B)
+021e ldloc.s           local(0x0004)
+0220 ldlen             
+0221 conv.i4           
+0222 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<0a0108>
+0227 ldloca.s          local(0x000B)
+0229 call              System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear
+022e newobj            System.Net.Http.HttpRequestException::.ctor
+0233 throw             
+0234 ldloc.s           local(0x0004)
+0236 stloc.2           
+0237 leave.s           656
+0239 ldloc.0           
+023a ldc.i4.0          
+023b bge.s             592
+023d ldarg.0           
+023e ldfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+0243 brfalse.s         592
+0245 ldarg.0           
+0246 ldfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+024b callvirt          System.IDisposable::Dispose
+0250 endfinally        
+0251 ldloc.0           
+0252 ldc.i4.0          
+0253 bge.s             616
+0255 ldarg.0           
+0256 ldfld             .<FetchApkSliceAsync>d__65::<req>5__2
+025b brfalse.s         616
+025d ldarg.0           
+025e ldfld             .<FetchApkSliceAsync>d__65::<req>5__2
+0263 callvirt          System.IDisposable::Dispose
+0268 endfinally        
+0269 stloc.s           local(0x000C)
+026b ldarg.0           
+026c ldc.i4.s          -2
+026e stfld             .<FetchApkSliceAsync>d__65::<>1__state
+0273 ldarg.0           
+0274 ldnull            
+0275 stfld             .<FetchApkSliceAsync>d__65::<req>5__2
+027a ldarg.0           
+027b ldnull            
+027c stfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+0281 ldarg.0           
+0282 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+0287 ldloc.s           local(0x000C)
+0289 call              TypeSpec(1511819d011d05)::SetException
+028e leave.s           690
+0290 ldarg.0           
+0291 ldc.i4.s          -2
+0293 stfld             .<FetchApkSliceAsync>d__65::<>1__state
+0298 ldarg.0           
+0299 ldnull            
+029a stfld             .<FetchApkSliceAsync>d__65::<req>5__2
+029f ldarg.0           
+02a0 ldnull            
+02a1 stfld             .<FetchApkSliceAsync>d__65::<resp>5__3
+02a6 ldarg.0           
+02a7 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+02ac ldloc.2           
+02ad call              TypeSpec(1511819d011d05)::SetResult
+02b2 ret               
+
+METHOD 0x55574 .<FetchApkSliceAsync>d__65::SetStateMachine SIG 20010112818d [(1, 'stateMachine')]
+0001 ldarg.0           
+0002 ldflda            .<FetchApkSliceAsync>d__65::<>t__builder
+0007 ldarg.1           
+0008 call              TypeSpec(1511819d011d05)::SetStateMachine
+000d ret               

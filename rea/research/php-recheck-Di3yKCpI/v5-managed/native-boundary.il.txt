@@ -1,0 +1,164 @@
+
+METHOD 0x2478 Hongguo.Core.Interop.NativeCore::InitV5Material SIG 0001011511510105 [(1, 'materialBytes')]
+000c ldarga.s          argument(0x0000)
+000e call              TypeSpec(1511510105)::GetPinnableReference
+0013 stloc.0           
+0014 ldloc.0           
+0015 conv.u            
+0016 ldarga.s          argument(0x0000)
+0018 call              TypeSpec(1511510105)::get_Length
+001d conv.i            
+001e call              Hongguo.Core.Interop.NativeCore::hg_init_v5_material
+0023 call              Hongguo.Core.Interop.NativeCore::ThrowIfError
+0028 ldc.i4.0          
+0029 conv.u            
+002a stloc.0           
+002b ret               
+
+METHOD 0x2648 Hongguo.Core.Interop.NativeCore::SignTabV5 SIG 000512180e0e0e0e0b [(1, 'profileJson'), (2, 'origin'), (3, 'pathname'), (4, 'videoId'), (5, 'ticketMs')]
+000c call              System.Text.Encoding::get_UTF8
+0011 ldarg.0           
+0012 callvirt          System.Text.Encoding::GetBytes
+0017 stloc.0           
+0018 call              System.Text.Encoding::get_UTF8
+001d ldarg.1           
+001e callvirt          System.Text.Encoding::GetBytes
+0023 stloc.1           
+0024 call              System.Text.Encoding::get_UTF8
+0029 ldarg.2           
+002a callvirt          System.Text.Encoding::GetBytes
+002f stloc.2           
+0030 call              System.Text.Encoding::get_UTF8
+0035 ldarg.3           
+0036 callvirt          System.Text.Encoding::GetBytes
+003b stloc.3           
+003c ldloca.s          local(0x0004)
+003e initobj           Hongguo.Core.Interop.HgBuffer
+0044 ldloc.0           
+0045 dup               
+0046 stloc.s           local(0x0006)
+0048 brfalse.s         80
+004a ldloc.s           local(0x0006)
+004c ldlen             
+004d conv.i4           
+004e brtrue.s          86
+0050 ldc.i4.0          
+0051 conv.u            
+0052 stloc.s           local(0x0005)
+0054 br.s              97
+0056 ldloc.s           local(0x0006)
+0058 ldc.i4.0          
+0059 ldelema           System.Byte
+005e conv.u            
+005f stloc.s           local(0x0005)
+0061 ldloc.1           
+0062 dup               
+0063 stloc.s           local(0x0008)
+0065 brfalse.s         109
+0067 ldloc.s           local(0x0008)
+0069 ldlen             
+006a conv.i4           
+006b brtrue.s          115
+006d ldc.i4.0          
+006e conv.u            
+006f stloc.s           local(0x0007)
+0071 br.s              126
+0073 ldloc.s           local(0x0008)
+0075 ldc.i4.0          
+0076 ldelema           System.Byte
+007b conv.u            
+007c stloc.s           local(0x0007)
+007e ldloc.2           
+007f dup               
+0080 stloc.s           local(0x000A)
+0082 brfalse.s         138
+0084 ldloc.s           local(0x000A)
+0086 ldlen             
+0087 conv.i4           
+0088 brtrue.s          144
+008a ldc.i4.0          
+008b conv.u            
+008c stloc.s           local(0x0009)
+008e br.s              155
+0090 ldloc.s           local(0x000A)
+0092 ldc.i4.0          
+0093 ldelema           System.Byte
+0098 conv.u            
+0099 stloc.s           local(0x0009)
+009b ldloc.3           
+009c dup               
+009d stloc.s           local(0x000C)
+009f brfalse.s         167
+00a1 ldloc.s           local(0x000C)
+00a3 ldlen             
+00a4 conv.i4           
+00a5 brtrue.s          173
+00a7 ldc.i4.0          
+00a8 conv.u            
+00a9 stloc.s           local(0x000B)
+00ab br.s              184
+00ad ldloc.s           local(0x000C)
+00af ldc.i4.0          
+00b0 ldelema           System.Byte
+00b5 conv.u            
+00b6 stloc.s           local(0x000B)
+00b8 ldloc.s           local(0x0005)
+00ba ldloc.0           
+00bb ldlen             
+00bc conv.i4           
+00bd conv.i            
+00be ldloc.s           local(0x0007)
+00c0 ldloc.1           
+00c1 ldlen             
+00c2 conv.i4           
+00c3 conv.i            
+00c4 ldloc.s           local(0x0009)
+00c6 ldloc.2           
+00c7 ldlen             
+00c8 conv.i4           
+00c9 conv.i            
+00ca ldloc.s           local(0x000B)
+00cc ldloc.3           
+00cd ldlen             
+00ce conv.i4           
+00cf conv.i            
+00d0 ldarg.s           argument(0x0004)
+00d2 ldloca.s          local(0x0004)
+00d4 conv.u            
+00d5 call              Hongguo.Core.Interop.NativeCore::hg_sign_tab_v5
+00da call              Hongguo.Core.Interop.NativeCore::ThrowIfError
+00df ldnull            
+00e0 stloc.s           local(0x000C)
+00e2 ldnull            
+00e3 stloc.s           local(0x000A)
+00e5 ldnull            
+00e6 stloc.s           local(0x0008)
+00e8 ldnull            
+00e9 stloc.s           local(0x0006)
+00eb ldloca.s          local(0x0004)
+00ed call              Hongguo.Core.Interop.HgBuffer::AsSpan
+00f2 call              Hongguo.Core.Interop.NativeInteropJsonContext::get_Default
+00f7 callvirt          Hongguo.Core.Interop.NativeInteropJsonContext::get_WireSignedDto
+00fc call              System.Text.Json.JsonSerializer::Deserialize<0a011234>
+0101 dup               
+0102 brtrue.s          274
+0104 pop               
+0105 ldc.i4.s          -3
+0107 ldstr             'Empty tab v5 wire DTO'
+010c newobj            Hongguo.Core.Interop.NativeCoreException::.ctor
+0111 throw             
+0112 stloc.s           local(0x000D)
+0114 ldloc.s           local(0x000D)
+0116 callvirt          Hongguo.Core.Interop.WireSignedDto::get_Url
+011b ldloc.s           local(0x000D)
+011d callvirt          Hongguo.Core.Interop.WireSignedDto::get_Headers
+0122 call              Hongguo.Core.Interop.NativeCore::ToHeaderPairs
+0127 call              System.Array::Empty<0a0105>
+012c newobj            Hongguo.Core.Interop.NativeSignedRequest::.ctor
+0131 stloc.s           local(0x000E)
+0133 leave.s           317
+0135 ldloc.s           local(0x0004)
+0137 call              Hongguo.Core.Interop.NativeCore::hg_free_buffer
+013c endfinally        
+013d ldloc.s           local(0x000E)
+013f ret               

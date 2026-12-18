@@ -1,0 +1,216 @@
+
+METHOD 0x2732c Hongguo.Engine.Net.DeviceIdentityManager::BuildCookieHeader SIG 00020e124c151180b5010a [(1, 'device'), (2, 'nowMs')]
+000c ldarg.0           
+000d callvirt          Hongguo.Engine.StoredDeviceState::get_InstallId
+0012 call              System.String::IsNullOrEmpty
+0017 brfalse.s         44
+0019 ldarg.0           
+001a callvirt          Hongguo.Engine.StoredDeviceState::get_Ttreq
+001f call              System.String::IsNullOrEmpty
+0024 brfalse.s         44
+0026 ldstr             ''
+002b ret               
+002c ldarg.1           
+002d stloc.2           
+002e ldloca.s          local(0x0002)
+0030 call              TypeSpec(151180b5010a)::get_HasValue
+0035 brtrue.s          70
+0037 call              System.DateTimeOffset::get_UtcNow
+003c stloc.3           
+003d ldloca.s          local(0x0003)
+003f call              System.DateTimeOffset::ToUnixTimeMilliseconds
+0044 br.s              77
+0046 ldloca.s          local(0x0002)
+0048 call              TypeSpec(151180b5010a)::GetValueOrDefault
+004d stloc.0           
+004e call              System.StringComparer::get_OrdinalIgnoreCase
+0053 newobj            TypeSpec(151280c5020e0e)::.ctor
+0058 dup               
+0059 ldstr             'passport_csrf_token'
+005e ldstr             ''
+0063 callvirt          TypeSpec(151280c5020e0e)::set_Item
+0068 dup               
+0069 ldstr             'passport_csrf_token_default'
+006e ldstr             ''
+0073 callvirt          TypeSpec(151280c5020e0e)::set_Item
+0078 dup               
+0079 ldstr             'store-region'
+007e ldstr             'kh'
+0083 callvirt          TypeSpec(151280c5020e0e)::set_Item
+0088 dup               
+0089 ldstr             'store-region-src'
+008e ldstr             'did'
+0093 callvirt          TypeSpec(151280c5020e0e)::set_Item
+0098 dup               
+0099 ldstr             'install_id'
+009e ldarg.0           
+009f callvirt          Hongguo.Engine.StoredDeviceState::get_InstallId
+00a4 callvirt          TypeSpec(151280c5020e0e)::set_Item
+00a9 stloc.1           
+00aa ldarg.0           
+00ab callvirt          Hongguo.Engine.StoredDeviceState::get_SessionCookies
+00b0 stloc.s           local(0x0004)
+00b2 ldloc.s           local(0x0004)
+00b4 brfalse           328
+00b9 ldloc.s           local(0x0004)
+00bb callvirt          TypeSpec(151280c5020e1248)::get_Count
+00c0 ldc.i4.0          
+00c1 ble               328
+00c6 ldarg.0           
+00c7 callvirt          Hongguo.Engine.StoredDeviceState::get_SessionCookies
+00cc callvirt          TypeSpec(151280c5020e1248)::GetEnumerator
+00d1 stloc.s           local(0x0005)
+00d3 br.s              303
+00d5 ldloca.s          local(0x0005)
+00d7 call              TypeSpec(15118129020e1248)::get_Current
+00dc stloc.s           local(0x0006)
+00de ldloca.s          local(0x0006)
+00e0 call              TypeSpec(1511812d020e1248)::get_Key
+00e5 ldstr             'ttreq'
+00ea ldc.i4.5          
+00eb callvirt          System.String::Equals
+00f0 brtrue.s          303
+00f2 ldloca.s          local(0x0006)
+00f4 call              TypeSpec(1511812d020e1248)::get_Value
+00f9 callvirt          Hongguo.Engine.StoredCookieEntry::get_ExpiresAtMs
+00fe stloc.2           
+00ff ldloca.s          local(0x0002)
+0101 call              TypeSpec(151180b5010a)::get_HasValue
+0106 brfalse.s         278
+0108 ldloca.s          local(0x0002)
+010a call              TypeSpec(151180b5010a)::GetValueOrDefault
+010f stloc.s           local(0x0007)
+0111 ldloc.s           local(0x0007)
+0113 ldloc.0           
+0114 ble.s             303
+0116 ldloc.1           
+0117 ldloca.s          local(0x0006)
+0119 call              TypeSpec(1511812d020e1248)::get_Key
+011e ldloca.s          local(0x0006)
+0120 call              TypeSpec(1511812d020e1248)::get_Value
+0125 callvirt          Hongguo.Engine.StoredCookieEntry::get_Value
+012a callvirt          TypeSpec(151280c5020e0e)::set_Item
+012f ldloca.s          local(0x0005)
+0131 call              TypeSpec(15118129020e1248)::MoveNext
+0136 brtrue.s          213
+0138 leave.s           328
+013a ldloca.s          local(0x0005)
+013c constrained.      TypeSpec(15118129020e1248)
+0142 callvirt          System.IDisposable::Dispose
+0147 endfinally        
+0148 ldarg.0           
+0149 callvirt          Hongguo.Engine.StoredDeviceState::get_Ttreq
+014e call              System.String::IsNullOrEmpty
+0153 brtrue.s          358
+0155 ldloc.1           
+0156 ldstr             'ttreq'
+015b ldarg.0           
+015c callvirt          Hongguo.Engine.StoredDeviceState::get_Ttreq
+0161 callvirt          TypeSpec(151280c5020e0e)::set_Item
+0166 ldstr             '; '
+016b ldloc.1           
+016c ldsfld            .<>c::<>9__54_0
+0171 dup               
+0172 brtrue.s          395
+0174 pop               
+0175 ldsfld            .<>c::<>9
+017a ldftn             .<>c::<BuildCookieHeader>b__54_0
+0180 newobj            TypeSpec(15128139021511812d020e0e0e)::.ctor
+0185 dup               
+0186 stsfld            .<>c::<>9__54_0
+018b call              System.Linq.Enumerable::Select<0a021511812d020e0e0e>
+0190 call              System.String::Join
+0195 ret               
+
+METHOD 0x28844 Hongguo.Engine.Net.UpstreamHttpClient::ApplyReadingContextHeaders SIG 2002011283fd124c [(1, 'req'), (2, 'device')]
+000c ldarg.1           
+000d callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+0012 ldstr             'x-ss-dp'
+0017 ldstr             '8662'
+001c callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+0021 pop               
+0022 ldarg.1           
+0023 callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+0028 ldstr             'lc'
+002d ldstr             '101'
+0032 callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+0037 pop               
+0038 ldarg.1           
+0039 callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+003e ldstr             'x-tt-store-region'
+0043 ldstr             'cn'
+0048 callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+004d pop               
+004e ldarg.1           
+004f callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+0054 ldstr             'x-tt-store-region-src'
+0059 ldstr             'uid'
+005e callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+0063 pop               
+0064 ldarg.2           
+0065 callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceToken
+006a call              System.String::IsNullOrEmpty
+006f brtrue.s          136
+0071 ldarg.1           
+0072 callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+0077 ldstr             'x-tt-dt'
+007c ldarg.2           
+007d callvirt          Hongguo.Engine.StoredDeviceState::get_DeviceToken
+0082 callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+0087 pop               
+0088 ldarg.2           
+0089 ldarg.0           
+008a ldfld             Hongguo.Engine.Net.UpstreamHttpClient::_utcNowMs
+008f callvirt          TypeSpec(15128135010a)::Invoke
+0094 newobj            TypeSpec(151180b5010a)::.ctor
+0099 call              Hongguo.Engine.Net.DeviceIdentityManager::BuildCookieHeader
+009e stloc.0           
+009f ldloc.0           
+00a0 call              System.String::IsNullOrEmpty
+00a5 brtrue.s          185
+00a7 ldarg.1           
+00a8 callvirt          System.Net.Http.HttpRequestMessage::get_Headers
+00ad ldstr             'Cookie'
+00b2 ldloc.0           
+00b3 callvirt          System.Net.Http.Headers.HttpHeaders::TryAddWithoutValidation
+00b8 pop               
+00b9 ret               
+
+METHOD 0x29ae4 Hongguo.Engine.Net.DeviceProfileJsonContext::DeviceProfileModelSerializeHandler SIG 20020112811d1280f4 [(1, 'writer'), (2, 'value')]
+000c ldarg.2           
+000d brtrue.s          22
+000f ldarg.1           
+0010 callvirt          System.Text.Json.Utf8JsonWriter::WriteNullValue
+0015 ret               
+0016 ldarg.1           
+0017 callvirt          System.Text.Json.Utf8JsonWriter::WriteStartObject
+001c ldarg.1           
+001d ldsfld            Hongguo.Engine.Net.DeviceProfileJsonContext::PropName_fields
+0022 callvirt          System.Text.Json.Utf8JsonWriter::WritePropertyName
+0027 ldarg.0           
+0028 ldarg.1           
+0029 ldarg.2           
+002a callvirt          Hongguo.Engine.Net.DeviceProfileModel::get_Fields
+002f call              Hongguo.Engine.Net.DeviceProfileJsonContext::ListListStringSerializeHandler
+0034 ldarg.1           
+0035 ldsfld            Hongguo.Engine.Net.DeviceProfileJsonContext::PropName_user_agent
+003a ldarg.2           
+003b callvirt          Hongguo.Engine.Net.DeviceProfileModel::get_UserAgent
+0040 callvirt          System.Text.Json.Utf8JsonWriter::WriteString
+0045 ldarg.1           
+0046 ldsfld            Hongguo.Engine.Net.DeviceProfileJsonContext::PropName_ttreq
+004b ldarg.2           
+004c callvirt          Hongguo.Engine.Net.DeviceProfileModel::get_Ttreq
+0051 callvirt          System.Text.Json.Utf8JsonWriter::WriteString
+0056 ldarg.1           
+0057 callvirt          System.Text.Json.Utf8JsonWriter::WriteEndObject
+005c ret               
+
+METHOD 0x526d2 .<>c::<BuildCookieHeader>b__54_0 SIG 20010e1511812d020e0e [(1, 'kv')]
+0001 ldarga.s          argument(0x0001)
+0003 call              TypeSpec(1511812d020e0e)::get_Key
+0008 ldstr             '='
+000d ldarga.s          argument(0x0001)
+000f call              TypeSpec(1511812d020e0e)::get_Value
+0014 call              System.String::Concat
+0019 ret               

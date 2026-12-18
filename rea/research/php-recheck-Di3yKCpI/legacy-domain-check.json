@@ -1,0 +1,20 @@
+{
+  "../latest-installer-20261014/extracted/app/hongguo.pyc": {
+    "sha256": "7a5b66a67dac3629c7d4c92a564ec1b4b90134e020670b1e7d348943b82be479",
+    "content_domain": true,
+    "model_marker": true,
+    "vendor_domain": false
+  },
+  "../latest-installer-20261016/extracted/app/hongguo.pyc": {
+    "sha256": "7b16bd257d40d13de85989326620d64e29e8a3798634a0b4d8f8b3b9c74ee371",
+    "content_domain": true,
+    "model_marker": true,
+    "vendor_domain": false
+  },
+  "../latest-installer-20261026/extracted/app/hongguo.pyc": {
+    "sha256": "1e31f90cb656dec89b40f3460e46f668520bc3a9ea281f5b3a506ee8de148cc2",
+    "content_domain": true,
+    "model_marker": true,
+    "vendor_domain": false
+  }
+}

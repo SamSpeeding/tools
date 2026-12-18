@@ -1,0 +1,37 @@
+{
+  "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.23",
+  "archive": "HongguoWinUI-2.0.23-full.nupkg",
+  "total": 583,
+  "selected": {
+    "lib/app/Hongguo.Licensing.dll": [
+      532480,
+      246896,
+      "ebe4ca7c"
+    ],
+    "lib/app/engine/engine.json": [
+      343,
+      164,
+      "f3f62755"
+    ],
+    "lib/app/engine/hongguo_core.dll": [
+      3902976,
+      1688327,
+      "ef20b3d9"
+    ],
+    "lib/app/engine/hongguo-engine.exe": [
+      87136006,
+      42082051,
+      "facafc67"
+    ],
+    "lib/app/engine/vcruntime140_1.dll": [
+      50112,
+      27003,
+      "9181ef53"
+    ],
+    "lib/app/engine/vcruntime140.dll": [
+      178616,
+      87684,
+      "92723758"
+    ]
+  }
+}

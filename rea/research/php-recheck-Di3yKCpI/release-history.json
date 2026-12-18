@@ -1,0 +1,750 @@
+[
+  {
+    "tag": "v2.0.24",
+    "date": "2026-12-17T15:26:53Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.24",
+    "summary": "### What's new\n\n- Click an actor, studio or director on a drama's page to see all their dramas, also for dramas in your **Library**.\n- **Ranking** covers show each drama's place in the top corner, and a **Downloaded** mark when you already have it.\n- **Settings** → **What's New** lists every version's changes, and the newest show once after an update.\n\n### What's fixed\n\n- Drama pages show the cast again after a change at Hongguo.\n\n### How to update\n\n- In the app: **Update available** → **Download update** → **Install now**.\n- On an older version: download the installer from [hongguodownloader.com](https://hongguodownloader.com).\n- Your key and downloads are kept.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `3049b912666b69c1a42768c2076f249f3f46898f5fcc8ced5eb0ddb9bafe3857`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.24/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250061,
+        "digest": "sha256:4014b15d80535c45078b4909b64bcea95d7aa16792d3517b343a57ae0db6b8bb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.24/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 190269741,
+        "digest": "sha256:3049b912666b69c1a42768c2076f249f3f46898f5fcc8ced5eb0ddb9bafe3857",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.24/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.24-full.nupkg",
+        "size": 182559021,
+        "digest": "sha256:238e51af0804c3b85a6e2a52d6d8f45d8204e82318bf076a4630e6ef2daa24d6",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.24/HongguoWinUI-2.0.24-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1285,
+        "digest": "sha256:8aa455a05536ce120983bcd90a9a01e3bb1b27c9b97e7168640389f2a59cd4c6",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.24/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.23",
+    "date": "2026-12-16T12:51:09Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.23",
+    "summary": "### What's fixed\n\n- Drama pages and downloads work again after a change at Hongguo.\n\n### Improvements\n\n- The **Library** shows a card for every folder, also when one drama is saved in two folders.\n- Episodes that come out later show as new again after you download the earlier new ones.\n- A drama saved in two folders gets its new episodes in the folder with the most episodes.\n- **Check now** tells you when Hongguo doesn't answer.\n- A finished drama no longer shows Ongoing again after a restart.\n- New seasons are remembered after a restart, and one failed check no longer hides a drama's seasons.\n- Merge after download also takes in a single new episode.\n\n### How to update\n\n- In the app: **Update available** → **Download update** → **Install now**.\n- On an older version: download the installer from [hongguodownloader.com](https://hongguodownloader.com).\n- Your key and downloads are kept.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `04b8cd8b8b70715c3c3d028224fcf2c68bb7094b6d7c5c83320cc86508d19b3b`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.23/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250061,
+        "digest": "sha256:4014b15d80535c45078b4909b64bcea95d7aa16792d3517b343a57ae0db6b8bb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.23/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 190177228,
+        "digest": "sha256:04b8cd8b8b70715c3c3d028224fcf2c68bb7094b6d7c5c83320cc86508d19b3b",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.23/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.23-full.nupkg",
+        "size": 182466508,
+        "digest": "sha256:f0bd2859482e619bf559d11bf1306dcbebcc9aa3e3e678e380879d9c4b9333a3",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.23/HongguoWinUI-2.0.23-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1604,
+        "digest": "sha256:6003aabec0635f476ecd5094f1739c6642bab68b6849627c79543c2488cba573",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.23/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.22",
+    "date": "2026-12-16T05:22:37Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.22",
+    "summary": "### What's new\n\n- Covers show which dramas still get new episodes, and how often, such as **Ongoing · Daily**.\n- An orange tab names the season that's coming, with its day once Hongguo sets it, such as **Season 8 · Dec 18**.\n- A drama's page says Ongoing or Completed, when its next season comes out, and around what time new episodes usually come, in your PC's time.\n- **Browse** has a **New season** filter: dramas with a new season coming, or those without.\n- The **Library** has a **New episodes** tab: a red number shows how many new episodes each drama has, with a button to download them.\n- New episodes can download by themselves: turn on **Download automatically** on that tab or in Settings.\n- Episode files can be named after the drama, such as 持械入宋：第一季 EP001.mp4.\n\n### Improvements\n\n- Downloads are more reliable.\n- The Status filter no longer shows for Live action, whose dramas come out complete.\n\n### How to update\n\n- In the app: **Update available** → **Download update** → **Install now**.\n- On an older version: download the installer from [hongguodownloader.com](https://hongguodownloader.com).\n- Your key and downloads are kept.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `3d3c1476201e5ce5fdeff6338102f223dc260db87c28c622f1835e02dfe14721`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.22/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250061,
+        "digest": "sha256:26e938665293f6e48a7f212a36810bbe4e5c890a2ae7d76a14644757353a0417",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.22/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 190175246,
+        "digest": "sha256:3d3c1476201e5ce5fdeff6338102f223dc260db87c28c622f1835e02dfe14721",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.22/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.22-full.nupkg",
+        "size": 182464526,
+        "digest": "sha256:c564b7cbb009fbeaaf04c768851bfa6f5a3515dbcb9b8db8d98375292127b64e",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.22/HongguoWinUI-2.0.22-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 2614,
+        "digest": "sha256:be2ee1216b0452726c9f10705029398cdc797479dfe43d06477a2a3dfba88614",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.22/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.21",
+    "date": "2026-12-11T03:27:15Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.21",
+    "summary": "### What's new\n\n- **Buy** now offers card payment, as well as crypto.\n- Season rows now match Hongguo's own seasons: side stories no longer show up as an extra season.\n- A sequel opened on its own shows its real season number, and its first season is back in the row.\n- Download all seasons, and the new seasons the Library offers, follow the corrected row.\n\n### Improvements\n\n- Your licence and plan purchases work on more networks, including ones with family filters.\n- Licence adjustments and minor fixes.\n\n### How to update\n\n- In the app: **Update available** → **Download update** → **Install now**.\n- On an older version: download the installer from [hongguodownloader.com](https://hongguodownloader.com).\n- Your key and downloads are kept.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `1cb3100931108a360cb42f5f7deb9f3750f20092bba81ff06ba4162a94a79d07`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.21/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250061,
+        "digest": "sha256:26e938665293f6e48a7f212a36810bbe4e5c890a2ae7d76a14644757353a0417",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.21/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 190009637,
+        "digest": "sha256:1cb3100931108a360cb42f5f7deb9f3750f20092bba81ff06ba4162a94a79d07",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.21/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.21-full.nupkg",
+        "size": 182298917,
+        "digest": "sha256:a440f106890dc82fc58f4d2d47bad5a4c2649db935942219de955e6b8e29cb34",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.21/HongguoWinUI-2.0.21-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1029,
+        "digest": "sha256:2d635da9235561930ee9b9fb5b54527d447477eb95f0302a89a21a823598714b",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.21/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.20",
+    "date": "2026-12-08T06:59:32Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.20",
+    "summary": "### What's new\n\n- New-format episodes download on PCs without HEVC support, saved as H.264.\n- Conversion quality applies to new-format episodes: Balanced and Smaller file produce much smaller files, and Best quality is unchanged.\n- Episodes can be selected by number range, for example 1 to 100.\n- Share links to dramas uploaded by users are supported.\n\n### Improvements\n\n- An episode or drama unavailable from Hongguo no longer holds up other downloads.\n- Settings are grouped by topic, and Browse tags are shown in English.\n- Minor fixes and security improvements.\n\n### How to update\n\n- In the app: **Update available** → **Download update** → **Install now**.\n- On an older version: download the installer from [hongguodownloader.com](https://hongguodownloader.com).\n- Your key and downloads are kept.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `9db9fa8070b2f359d5bbb0dd0786320d79cbcfcf00e31f3a82326a877c0b152f`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.20/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250061,
+        "digest": "sha256:8b2217b465ea12f92d5edf3de886b239e38aeac554b610d8982ea6dd6bcc2c92",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.20/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 189941745,
+        "digest": "sha256:9db9fa8070b2f359d5bbb0dd0786320d79cbcfcf00e31f3a82326a877c0b152f",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.20/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.20-full.nupkg",
+        "size": 182231025,
+        "digest": "sha256:3d172f522c6ddfab58776cbfb6ba90bcd6e8638e56ed55342ace31c0fc95592b",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.20/HongguoWinUI-2.0.20-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1761,
+        "digest": "sha256:cdea7bf46ea1d43f6e10d4f5a617f76e43083be87caff12c20bd597ec4ab48c9",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.20/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.19",
+    "date": "2026-12-02T16:37:12Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.19",
+    "summary": "🛠 Hongguo Downloader 2.0.19: the app opens after every update\n\n🚀 Updates no longer leave the app unable to open on PCs with strict protection software.\n⏬ A download that stopped halfway restarts by itself instead of staying on one number.\n📚 One stuck episode no longer holds up the rest of the series.\n🎬 \"Merge episodes after download\" works again, also with \"Delete episodes after merging\" on.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `cb4e40a1498eb2e1100ef0e09e8e82f0182ef6487689f18fe472b7b3f0555a46`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.19/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250041,
+        "digest": "sha256:97e0581bb14216438a682807f328cbf95af7b29b7905627b0b64fa0f07e94701",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.19/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 189695423,
+        "digest": "sha256:cb4e40a1498eb2e1100ef0e09e8e82f0182ef6487689f18fe472b7b3f0555a46",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.19/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.19-full.nupkg",
+        "size": 181984703,
+        "digest": "sha256:f72d317a837f56c914e3ac34b18b5702ee06b0e83c60625b84ad20abcf329c13",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.19/HongguoWinUI-2.0.19-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1297,
+        "digest": "sha256:0c7e16cb09407d1d2f79902bec06f4593021a7a5ee6fe4599bd0c3c5645db338",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.19/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.18",
+    "date": "2026-12-02T05:01:34Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.18",
+    "summary": "🛠 Hongguo Downloader 2.0.18: downloads keep going\n\n⏬ Downloads no longer get stuck on \"Waiting\": when the video service turns a request away, the app gets a fresh connection and carries on.\n📚 If a whole series can't be fetched at once, each episode is fetched on its own instead of pausing the queue.\n✅ Episodes no longer fail when several downloads finish at the same moment.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `b29838ce12ae7d52cbf461ff155abb6a2991b7330cd855e7a0a497142f4dd4b6`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.18/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250041,
+        "digest": "sha256:362963fba1cdee73ef87d8472b8f03f18ab0831e5cffc37f152239e323561388",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.18/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 189611967,
+        "digest": "sha256:b29838ce12ae7d52cbf461ff155abb6a2991b7330cd855e7a0a497142f4dd4b6",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.18/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.18-full.nupkg",
+        "size": 181901247,
+        "digest": "sha256:342ecc74b08ad011b5faab734ba508075edb647424815cabaac4adfc53f1d6d6",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.18/HongguoWinUI-2.0.18-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1152,
+        "digest": "sha256:b523e0f53cf9d92a6d9198c36d4bb2d3c12c9c846ba1ab63a643e9aedec82740",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.18/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.17",
+    "date": "2026-11-28T12:29:28Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.17",
+    "summary": "🛠 Hongguo Downloader 2.0.17: Browse channels, actor pages and Ranking in English\n\n📺 New Browse channels: For you, Live action, Comic, Discover, Live picks and Comic picks.\n🏆 Ranking reads in English, sorted by kind: Featured, Live action, Comic, AI drama, Collections, Actors.\n🎭 The series window shows the cast and more like it; click a name to see their other dramas.\n🖼️ Covers show on every PC, whole and uncut.\n🔗 Merge now finishes even when episodes were encoded differently.\n🎞️ H.264 copies get their own H264 folder, or can replace the original.\n📎 Links from the Hongguo comic-drama app now open in Link.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `df0b1f2dda421166d7b3250c8bfc656d96f7e875e60fdb471568028c7dfd564e`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.17/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250041,
+        "digest": "sha256:90cce87908b925d24a5a65d4168c0dd28e7f4d16fa978efe46ede0af110d1daf",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.17/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 189611810,
+        "digest": "sha256:df0b1f2dda421166d7b3250c8bfc656d96f7e875e60fdb471568028c7dfd564e",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.17/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.17-full.nupkg",
+        "size": 181901090,
+        "digest": "sha256:c4cf86f9834bdd5d85a6b73df93a623c13e3f543ecff7ea3b6c5b03ce61b9791",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.17/HongguoWinUI-2.0.17-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 4068,
+        "digest": "sha256:e69cd408cd7b7cfb4e564852ad120365841c0af4724ff983b5095c64ffed1e2c",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.17/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.16",
+    "date": "2026-11-27T12:54:00Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.16",
+    "summary": "🛠 Hongguo Downloader 2.0.16: a new, lighter download engine\n\n🪶 A new download engine: the app is about 17 MB smaller to download.\n🎞️ New-format episodes now convert while they download, so other players can open them.\n🔗 Merge episodes after download makes one file that skips ahead smoothly, even when episodes differ.\n👥 A link to one video of an uploader's collection now brings the whole collection.\n📺 Series pages show the right seasons, and an announced one shows as Soon.\n⏯️ Steadier downloads: the queue starts as soon as your plan is confirmed, and finished episodes aren't downloaded again.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `2971b0ddea42c0f5e4ceaba1c224343c77f79ee97721692cd24c44c404064a38`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.16/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250041,
+        "digest": "sha256:90cce87908b925d24a5a65d4168c0dd28e7f4d16fa978efe46ede0af110d1daf",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.16/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 189299165,
+        "digest": "sha256:2971b0ddea42c0f5e4ceaba1c224343c77f79ee97721692cd24c44c404064a38",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.16/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.16-full.nupkg",
+        "size": 181588445,
+        "digest": "sha256:1e09790a35e8cebf6dd4d132f8576920622ad9d721e8a1cb72b6c466a844d6f2",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.16/HongguoWinUI-2.0.16-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1551,
+        "digest": "sha256:2bb838c077139ea7e1742a500d3d22b27f2873973d6ef6752f172bf540bdab94",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.16/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.14",
+    "date": "2026-11-23T15:30:40Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.14",
+    "summary": "🛠 Hongguo Downloader 2.0.14: steadier downloads and faster converting\n\n📶 Downloads are steadier: when Hongguo is slow to hand over an episode, the app switches to a backup route on its own, so more episodes finish on the first try.\n✅ Fixed: some share links, for dramas that Hongguo users uploaded themselves, showed \"0 of 0\" episodes and couldn't download. Now every episode shows and downloads.\n⚡ Converting new-format episodes is now noticeably faster.\n⚙️ Fixes and improvements in the download engine.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nThe player uses our own build of FFmpeg 8.1.2 (LGPL 2.1 or later). Its source code is attached to this release as FFmpeg-8.1.2-source.zip.\n\nConvert and the download helper use our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `2c32e8e6e694059f4fe8b9b1ad0a1f553d17de2db77ed048cb2231cabdb83bfa`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.14/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250041,
+        "digest": "sha256:90cce87908b925d24a5a65d4168c0dd28e7f4d16fa978efe46ede0af110d1daf",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.14/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 206884743,
+        "digest": "sha256:2c32e8e6e694059f4fe8b9b1ad0a1f553d17de2db77ed048cb2231cabdb83bfa",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.14/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.14-full.nupkg",
+        "size": 199174023,
+        "digest": "sha256:383c0f2ebb3f59d203b00e4e7470742e9a373e83ef8b0c06d8a70aaf4f10e0f4",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.14/HongguoWinUI-2.0.14-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1315,
+        "digest": "sha256:0c3c07502aeae9b8f1f5e2b045e66640f7e0ae259803ff53456e6f47eeb59e60",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.14/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.13",
+    "date": "2026-11-18T18:44:48Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.13",
+    "summary": "🛠 Hongguo Downloader 2.0.13: downloads fixed, and every episode in full 1080p\n\n✅ Fixed: on new installs, downloads could keep waiting for Hongguo and never start. They start right away now.\n🎬 Episodes in Hongguo's newest video format now download in the size you pick, up to full 1080p, instead of failing or coming smaller.\n🔄 After the download, the app converts those episodes so other players can open them and you can merge them. A second bar shows how far it is. You can turn this off in Settings.\n📚 Library: dramas you downloaded before can be converted too. Right-click a drama, open its page, or use Select, then pick \"Convert new-format episodes\".\n⚙️ Fixes and improvements in the download engine.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `f0e0d5b24eb2e2e761899e348d9d9a91bb7d712b9662aca37b1b6bc52d38358a`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738596,
+        "digest": "sha256:3a357375c0932b4a3666b4c60804df9f59e35c51d79a65dddb577846d8d819eb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.13/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23253667,
+        "digest": "sha256:8be084de98dee3a71138025c3ffd8a5d015a3c0a9a9ec5b8c260ac3c15f43168",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.13/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 195535833,
+        "digest": "sha256:f0e0d5b24eb2e2e761899e348d9d9a91bb7d712b9662aca37b1b6bc52d38358a",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.13/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.13-full.nupkg",
+        "size": 187825113,
+        "digest": "sha256:aac4540abb42cb7e6ee3162a09c2c43a94a71e6a0b87c83421e17c130cca154d",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.13/HongguoWinUI-2.0.13-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1726,
+        "digest": "sha256:f058577d9c1c499455160a7e7e0bb126d471cb24213705d7a8f85bb3fc087a9b",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.13/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.11",
+    "date": "2026-11-17T14:57:50Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.11",
+    "summary": "🛠 Hongguo Downloader 2.0.11: every episode in the size you pick, and a new \"Ongoing\" tab\n\n✅ Downloads come in the size you choose, from 1080p down to 360p, for every episode, even when Hongguo keeps an episode only in a bigger size.\n🟠 New: dramas with a new season coming soon show an orange \"Ongoing\" tab on their cover, so you can see at a glance which stories continue.\n🔥 A drama's heat on its page now matches its card, and big numbers are shortened the same way everywhere (\"6.8M\").\n🗑 Library: Delete now says plainly what goes to the Recycle Bin: the episodes, and any merged or H.264 copies with them.\n♿ Screen readers now read the right drama's name on each card's download button.\n⚙️ Fixes and improvements in the download engine.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `323db1d57c9b70124aa29865794c160aa33a7f9f753a5fe3dbac5df9df200b75`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738496,
+        "digest": "sha256:169dc54f0e83938bea4a788620e975df11e29fc30fc405dad2acdeb77f570929",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.11/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250272,
+        "digest": "sha256:7b368ef702fd2777f68d0c3bfc20319b60b38988cfd370dc221515532d35df44",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.11/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 188430189,
+        "digest": "sha256:323db1d57c9b70124aa29865794c160aa33a7f9f753a5fe3dbac5df9df200b75",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.11/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.11-full.nupkg",
+        "size": 180719469,
+        "digest": "sha256:694e904c11f7b558870875f88c52ed8087e53d5f11183459d1aa0e5b321618ca",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.11/HongguoWinUI-2.0.11-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1803,
+        "digest": "sha256:e76f97b4fc6f303828e0ba101b402d0467eea2135a9b646295d92715902c7b2e",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.11/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.10",
+    "date": "2026-11-17T02:51:59Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.10",
+    "summary": "Hongguo Downloader 2.0.10\n\nDownloads\n- Downloads run through the app's own engine build that still answers Hongguo's player route: full 1080p episodes again,\n  decrypted, and the episodes the service only encodes as bytevc2 are decoded and saved as H.264 at the chosen size.\n- The download row now shows a real progress bar: each episode is queued, then reports its bytes as it downloads.\n- Episodes already on disk are detected and skipped: downloading a series again fetches only the missing episodes.\n- The quality you pick is honoured (1080p, 720p, 540p, 480p, 360p), and the series dialog lists all five as available.\n- File names follow Settings → Output → File names (S01E001, 第001集, Episode 001).\n\nPlayer\n- The in-app player uses the same engine path, so episodes play again: it prepares the chosen quality and serves the\n  decrypted file locally; seeking and replay are instant once cached.\n\nLibrary and merge\n- Merge runs after a series as before (mixed pictures matched, one sound track, checked joins), and Convert is unchanged.\n\nNote\n- A legacy-import build without the two constants that open the older apps' saved device secrets: v1 keys import without\n  their device secret.\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 27738496,
+        "digest": "sha256:169dc54f0e83938bea4a788620e975df11e29fc30fc405dad2acdeb77f570929",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.10/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250272,
+        "digest": "sha256:2bcf669f28e685065f0a05577bba6f89a24885873ce1f32d2964a8aefdf45d26",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.10/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 200194190,
+        "digest": "sha256:5aae971f62f27932696d37dce3b0dcf32a8d29447368751acb1b75c4637b4f6d",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.10/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.10-full.nupkg",
+        "size": 192483470,
+        "digest": "sha256:e00550aad59f118695a05b8db12f802e43239813c52b5ff507cb5097094ecb95",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.10/HongguoWinUI-2.0.10-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 2858,
+        "digest": "sha256:a0221fa85d046b331724513b0d0ce782b277358657162c3c650201ceb36bed99",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.10/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.5",
+    "date": "2026-11-12T16:29:43Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.5",
+    "summary": "🛠 Hongguo Downloader 2.0.5: downloads fixed, and Merge + Convert in your Library\n\n✅ Episodes that failed with \"Only in a format this app can't save yet\" now download. Press Retry on dramas that failed.\n✅ 1080p means 1080p. If a drama has no 1080p, its row says how many episodes came smaller.\n✅ Downloads run steadily to the last episode, and carry on after you close the app.\n⏳ When Hongguo is busy, the row says \"Waiting for Hongguo\" and carries on by itself.\n📚 New: merge a drama into one file, or convert it to H.264, right from your Library.\n\n📚 Merge and Convert, in detail\n🎬 Merge: a whole drama becomes one file, merged.mp4. It's fast: about a minute for 100+ episodes. Episodes with different sizes, frame rates or sound still join smoothly, so the file plays straight through.\n🔁 Convert to H.264, for TVs, phones and editors that can't play HEVC:\n• Best quality: looks the same as the original (the biggest files)\n• Balanced: very close to the original, smaller files\n• Fast: the quickest, at a little lower quality\nConvert uses your graphics card (NVIDIA, Intel or AMD) or your processor; Auto picks for you. The copies go into the drama's H264 folder.\n🗂 Open a drama in the Library or right-click its card. Select several dramas to do them one after another. Progress shows on each card, and Stop works at any time.\n🛡 Your episodes are never changed or deleted by Merge or Convert.\n\n🔄 Automatic update checks are back on where an early version had switched them off.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nConvert uses our own build of FFmpeg 8.1.2 with x264 (GPL v2 or later). Its complete source code is attached to this release as Convert-FFmpeg-source.zip.\n\nSHA-256 (HongguoDownloader-Setup.exe): `17fb5e1d772f1d1fc445b72e6162c0362b365a51fa33681a0aee7b162e2854e1`\n",
+    "assets": [
+      {
+        "name": "Convert-FFmpeg-source.zip",
+        "size": 25697427,
+        "digest": "sha256:461bf2ea57f7e20ad82246c9d480ba1f9a72229705de201983f011c007ce1247",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.5/Convert-FFmpeg-source.zip"
+      },
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250272,
+        "digest": "sha256:3259075683c03e7a27e0cb0f9a88eef216a449a9c3893fe46e93b761b5650094",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.5/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 177895269,
+        "digest": "sha256:17fb5e1d772f1d1fc445b72e6162c0362b365a51fa33681a0aee7b162e2854e1",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.5/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.5-full.nupkg",
+        "size": 170184549,
+        "digest": "sha256:1bd5519b8ccfa39fb38709379b4756fb583f04f6ecf514d4bdd9fba388617eae",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.5/HongguoWinUI-2.0.5-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1942,
+        "digest": "sha256:d08c354bd972186ca408770796edaa59f3768ed438848d048b383855fb306414",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.5/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.4",
+    "date": "2026-11-11T17:41:02Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.4",
+    "summary": "🛠 Hongguo Downloader 2.0.4: downloads keep working\n\n✅ Hongguo changed its servers. This update follows the change, so downloading works as before.\n➕ Includes everything in 2.0.3: merging works on PCs that write numbers with a comma, long series merge in the right order, and Settings lets you choose the H.264 copy's quality.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nSHA-256 (HongguoDownloader-Setup.exe): `b7ee197271600f1454f2633c617a856f05a89544667f1d96eb2793465dd6b18b`\n",
+    "assets": [
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250272,
+        "digest": "sha256:d2be5ecde0aef3e3a3d6a40031c7c438af33a8de369ddc17c3deefc3b057cabb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.4/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 169142966,
+        "digest": "sha256:b7ee197271600f1454f2633c617a856f05a89544667f1d96eb2793465dd6b18b",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.4/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.4-full.nupkg",
+        "size": 161432246,
+        "digest": "sha256:24b43a9442f878be8bf2767a7d44d7b58d1422f1e4c65a1d4b9f53ac7b73e57d",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.4/HongguoWinUI-2.0.4-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 935,
+        "digest": "sha256:a7453b015198045f4f64821a05925484ab332aa8522abfb2dcaf32be7f64d51e",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.4/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.3",
+    "date": "2026-11-10T16:16:55Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.3",
+    "summary": "🛠 Hongguo Downloader 2.0.3: merging fixed\n\n✅ Merge episodes after download now works on PCs that write numbers with a comma, as most PCs in Vietnam, Cambodia and Indonesia do.\n🔢 Long series merge with every episode in the right order.\n🧩 If a series can't be merged, its Downloads row says so, and all your episodes are kept.\n🎛 New in Settings: choose the H.264 copy's quality: Best quality, Balanced or Smaller file.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key and your downloads stay.\n\n---\n\nSHA-256 (HongguoDownloader-Setup.exe): `cde9ab5eff25ea8699677bc4f3a26ee5f829476b679baa784c9e46faea5bead8`\n",
+    "assets": [
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23250272,
+        "digest": "sha256:4989b599cdff3cce82343a404af05c0f031afd69ea2c2609ecbc7f41d73e7057",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.3/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 169047523,
+        "digest": "sha256:cde9ab5eff25ea8699677bc4f3a26ee5f829476b679baa784c9e46faea5bead8",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.3/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.3-full.nupkg",
+        "size": 161336803,
+        "digest": "sha256:bf1a3625deb70a16a8f6799eb969f46a446226b9907659ff172d1bfc78366589",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.3/HongguoWinUI-2.0.3-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 1298,
+        "digest": "sha256:3a0a8ea4b8cee5f89f48b137f92973f20367a24426aeaa4cde2250a029679863",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.3/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "v2.0.0",
+    "date": "2026-11-07T05:40:40Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.0",
+    "summary": "🎉 Hongguo Downloader 2.0.0: a brand-new app 🎉\n\n✨ Rebuilt for Windows 10 and 11, with a fresh look in light and dark.\n⚡ Much faster downloads in the original 1080p, several series at once.\n🎬 A built-in player: watch any episode right in the app.\n📚 A new Library: your episodes play straight from your PC, no internet needed.\n🆓 Try it free: 2 new series a day and the first 5 episodes of every series.\n\n⬆️ How to update\n🆕 Click \"Update available\" → Download update → Install now. The new app installs and opens by itself, with no Next or Finish.\n📦 On an older version? Get it at https://hongguodownloader.com\n\n🔑 Your key comes with you, and your downloads stay too.\n\n---\n\nSHA-256 (HongguoDownloader-Setup.exe): `36bd3ffc0d10f7b08401d3ccec29d2120d4cd1c693a46a20f403b085f315a5bb`\n",
+    "assets": [
+      {
+        "name": "FFmpeg-8.1.2-source.zip",
+        "size": 23249579,
+        "digest": "sha256:d3fbd2bd14190c641a733c91ac34e0a6ecc7593202ab75a22a8ff275c31620dc",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.0/FFmpeg-8.1.2-source.zip"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 166352664,
+        "digest": "sha256:36bd3ffc0d10f7b08401d3ccec29d2120d4cd1c693a46a20f403b085f315a5bb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.0/HongguoDownloader-Setup.exe"
+      },
+      {
+        "name": "HongguoWinUI-2.0.0-full.nupkg",
+        "size": 158641944,
+        "digest": "sha256:55c4f48858676925c2b6414fd0fe8c53f3b9664614c0d239555a56e483456374",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.0/HongguoWinUI-2.0.0-full.nupkg"
+      },
+      {
+        "name": "releases.win.json",
+        "size": 3574,
+        "digest": "sha256:e734cb7fe48436e3e890e3871b484788d1e4d429ad19d4dbcee359751db433e0",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/v2.0.0/releases.win.json"
+      }
+    ]
+  },
+  {
+    "tag": "1.0.0.85",
+    "date": "2026-11-05T15:53:53Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/1.0.0.85",
+    "summary": "🎉 Hongguo Downloader v1.0.0.85 🎉\n\n🔧 Fixed: downloads work again. If the app said \"the download server is busy\" and nothing downloaded, this update fixes it.\n✅ Recommended for all users. Please update now.\n\n⬆️ How to update\n🆕 On v1.0.0.70 or newer: \"Update available\" → What's new → Download update → Install now, then Next → Next → Finish.\n📦 On an older version: download the installer at https://hongguodownloader.com and run it — no need to uninstall first.\n\n🔑 Your license stays put, and your downloads stay too.\n💡 Can't connect after updating? Check that your PC's date and time are correct.\n\n---\n\nSHA-256 (HongguoDownloader-Setup.exe and HongguoDownloader-Setup-1.0.0.85.exe, identical files): `a276aac3b07308604d2ce2aa70296a25214e59b20fe15d0711540d05bdd8363f`\n",
+    "assets": [
+      {
+        "name": "HongguoDownloader-Setup-1.0.0.85.exe",
+        "size": 142031558,
+        "digest": "sha256:a276aac3b07308604d2ce2aa70296a25214e59b20fe15d0711540d05bdd8363f",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.85/HongguoDownloader-Setup-1.0.0.85.exe"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 142031558,
+        "digest": "sha256:a276aac3b07308604d2ce2aa70296a25214e59b20fe15d0711540d05bdd8363f",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.85/HongguoDownloader-Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag": "1.0.0.77",
+    "date": "2026-10-19T06:45:24Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/1.0.0.77",
+    "summary": "🎉 Hongguo Downloader v1.0.0.77 🎉\n\n🔧 Fixed: downloads that could stop with \"the download server is busy\" now start and finish normally.\n⚙️ Improved: the app is more resilient at startup, so downloads keep working reliably.\n🔒 Security and stability improvements.\n✅ Recommended for all users — especially if you ever saw \"the download server is busy\".\n\n⬆️ How to update\n🆕 On v1.0.0.70 or newer: \"Update available\" → What's new → Download update → Install now, then Next → Next → Finish.\n📦 On an older version: download the installer at https://hongguodownloader.com and run it — no need to uninstall first.\n\n🔑 Your license stays put, and your downloads stay too.\n💡 Can't connect after updating? Check that your PC's date and time are correct.\n\n---\n\nSHA-256 (HongguoDownloader-Setup.exe and HongguoDownloader-Setup-1.0.0.77.exe, identical files): `d8d75a328c175e294c5b34c3be31481f3ec708a082f4a6260ac9d2a7c5bd70cb`\n",
+    "assets": [
+      {
+        "name": "HongguoDownloader-Setup-1.0.0.77.exe",
+        "size": 142030069,
+        "digest": "sha256:d8d75a328c175e294c5b34c3be31481f3ec708a082f4a6260ac9d2a7c5bd70cb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.77/HongguoDownloader-Setup-1.0.0.77.exe"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 142030069,
+        "digest": "sha256:d8d75a328c175e294c5b34c3be31481f3ec708a082f4a6260ac9d2a7c5bd70cb",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.77/HongguoDownloader-Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag": "1.0.0.76",
+    "date": "2026-10-15T15:50:18Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/1.0.0.76",
+    "summary": "🎉 Hongguo Downloader v1.0.0.76 🎉\n\n🔧 Fixed: your downloads are working again —\n🎬 grab any drama and watch to the end!\n\n🔄 Improved: a hiccup won't stop the show,\n⚡ downloads recover and carry on as they go.\n\n🌐 Busy servers and shaky connections too\nare handled much better, all the way through.\n\n🔒 Security tightened, ⚙️ stability strong —\n✅ recommended for all, so update along!\n\n🚀 About download speed\n🐢 Speed comes from the source, so it may run slow,\n🏁 but each episode finishes — just give it time to go.\n💡 Want the most speed? Here's the trick to do:\n🔢 set Series × Episodes to 16 — like 1 series × 16 for you!\n\n⬆️ How to update\n🆕 On v1.0.0.70 or newer, it's easy to do:\n\"Update available\" → What's new → Download update → Install now,\nthen Next → Next → Finish — and you're through! 🎯\n📦 On an older one? No uninstall to dread —\nget the installer at https://hongguodownloader.com and run it instead.\n\n🔑 Your license stays put, and your downloads stay too,\n🕒 can't connect? Check your PC's date and time are true.\n\n---\n\nSHA-256 (HongguoDownloader-Setup.exe and HongguoDownloader-Setup-1.0.0.76.exe, identical files): `958d1518d473e4448aa3cf06b4bc4abac0c74e5879c0c925336de985e78e0fe7`\n",
+    "assets": [
+      {
+        "name": "HongguoDownloader-Setup-1.0.0.76.exe",
+        "size": 142034700,
+        "digest": "sha256:958d1518d473e4448aa3cf06b4bc4abac0c74e5879c0c925336de985e78e0fe7",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.76/HongguoDownloader-Setup-1.0.0.76.exe"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 142034700,
+        "digest": "sha256:958d1518d473e4448aa3cf06b4bc4abac0c74e5879c0c925336de985e78e0fe7",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.76/HongguoDownloader-Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag": "1.0.0.73",
+    "date": "2026-10-13T10:05:42Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/1.0.0.73",
+    "summary": "**Fixed**\n- Downloads now complete correctly for all series (fixed an issue where some episodes failed to download).\n- The free 3-episode preview plays again.",
+    "assets": [
+      {
+        "name": "HongguoDownloader-Setup-1.0.0.73.exe",
+        "size": 142018164,
+        "digest": "sha256:df7cb1fae6f0e8637fb630d85f8205b9d2b3ae59cde7c83bf6e37f67af83612f",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.73/HongguoDownloader-Setup-1.0.0.73.exe"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 142018164,
+        "digest": "sha256:df7cb1fae6f0e8637fb630d85f8205b9d2b3ae59cde7c83bf6e37f67af83612f",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.73/HongguoDownloader-Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag": "1.0.0.72",
+    "date": "2026-09-29T17:44:32Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/1.0.0.72",
+    "summary": "New: new seasons, every season in search, your download settings on the download bar, and faster downloads.\n\n- 🆕 New seasons, found for you — Update all finds new seasons of the dramas in your Library and downloads them into their own folders (for a very large batch it asks first). Older seasons are suggested, with Add or Not now\n- 🔎 Every season in search — all seasons of a drama in one row, with Add all, plus More results\n- 🎛️ Download settings, right on the download bar — choose your preferred Quality, how many dramas download at once and how many episodes of each. Update all uses the same settings, and they are remembered\n- ⚡ Faster downloads — downloads start right away, and slow episodes are fetched in parallel pieces\n- 📶 Live speed — see the download speed and progress of every drama as it downloads\n- 🔗 红果漫剧 links — paste share links from the 红果漫剧 app, just like 红果 links. Pasted links always add exactly the drama they point to\n- 🛟 Backup source — if the main server is busy, search and Library checks keep working, and downloads pause and resume by themselves\n- 📁 Downloading a drama you already have tops up its existing folder, and dramas with the same title keep separate folders\n- ▶️ Fixed: Preview plays again, and recovers if an episode stalls\n- 🖼️ Covers load more reliably\n- 🔒 Security improvements\n- 🛠️ Various reliability fixes\n- ✅ Recommended for all users\n\n**How to update:** in the app, click What's new → Download update → Install now. Or download the latest installer and run it over your current install — your license and library are preserved.\nDownload: https://hongguodownloader.com\n\n---\n\nSHA-256 (`HongguoDownloader-Setup.exe`): `9d77a2548cc1bde92c4a269a3f482655b4f5fc538421f328af8d959d6739b592`\n\n### Screenshots\n\n![Every season of a drama in one search row, with Add all](https://hongguodownloader.com/img/v72/seasons-light.jpg)\n\n![Quality, Series and Episodes settings on the download bar](https://hongguodownloader.com/img/v72/downloads-light.jpg)\n",
+    "assets": [
+      {
+        "name": "HongguoDownloader-Setup-1.0.0.72.exe",
+        "size": 142018614,
+        "digest": "sha256:9d77a2548cc1bde92c4a269a3f482655b4f5fc538421f328af8d959d6739b592",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.72/HongguoDownloader-Setup-1.0.0.72.exe"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 142018614,
+        "digest": "sha256:9d77a2548cc1bde92c4a269a3f482655b4f5fc538421f328af8d959d6739b592",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.72/HongguoDownloader-Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag": "1.0.0.71",
+    "date": "2026-09-26T05:45:20Z",
+    "page": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/1.0.0.71",
+    "summary": "# Hongguo Downloader v1.0.0.71\n\nNew: a cleaner, rounder look.\n\n- ✨ Refreshed design — every button, tab, chip and menu now shares one smooth, rounded style, in light and dark\n- ☀ | ☾ New day/night switch\n- 🎚️ Update all · Quality · Speed · Series now sit together in one control — in the Library and on the download bar\n- 📂 Open folder and Set folder now open right in front of the app, with the modern Windows folder picker\n- 🈶 Folders with Chinese or accented names now work with Set folder\n- 🧹 Closing the app now closes it completely\n- 🔒 Security improvements\n- 🛠️ Various reliability fixes\n- ✅ Recommended for all users\n\n**How to update:** download the latest installer and run it over your current install — your license and library are preserved.\nDownload: https://hongguodownloader.com\n\n---\n\nSHA-256 (`HongguoDownloader-Setup.exe`): `addb250e6f9c4493463fbc87347e9e51e4dfa6e68b0f2b821c090584596059a9`\n",
+    "assets": [
+      {
+        "name": "HongguoDownloader-Setup-1.0.0.71.exe",
+        "size": 141874503,
+        "digest": "sha256:addb250e6f9c4493463fbc87347e9e51e4dfa6e68b0f2b821c090584596059a9",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.71/HongguoDownloader-Setup-1.0.0.71.exe"
+      },
+      {
+        "name": "HongguoDownloader-Setup.exe",
+        "size": 141874503,
+        "digest": "sha256:addb250e6f9c4493463fbc87347e9e51e4dfa6e68b0f2b821c090584596059a9",
+        "browser_download_url": "https://github.com/M4St3r0/hongguo-downloader/releases/download/1.0.0.71/HongguoDownloader-Setup.exe"
+      }
+    ]
+  }
+]

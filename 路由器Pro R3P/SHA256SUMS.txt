@@ -1,0 +1,22 @@
+e2c9cc54392a15878a59e3dd758ea0f81a0c8164b49d5aa5ba7b825c64861a25  原厂固件/开发版/miwifi_r3p_firmware_daddf_2.13.65.bin
+754253a9a4f41b722ae764ea15e45b315dc0b6ee799d7fd3cedef065373f0580  原厂固件/开发版/miwifi_r3p_firmware_77d64_2.13.68.bin
+aadabaa09f6692e2fe2a0b0d34ceffa416c3a2d921bfa47d65860b33ef5a148b  原厂固件/稳定版/miwifi_r3p_firmware_f5d80_2.16.29.bin
+7ec368780ae336f2df1d860cf44e2f8e77619a1f59a269230ba331d2c109c426  原厂固件/稳定版/miwifi_r3p_firmware_22ae2_2.16.31.bin
+58c95c5c1591fcbe4eb9bd6be511f97d1a917676fa143ec598a0d4c15807d8a4  原厂固件/历史 ESMT 专用/miwifi_r3p_all_75bd9_2.10.41.bin
+bffd2cba6b98c48c83068f838a3ef6212acd7f2655f7d5386d145802ac0745bc  引导程序/PB-BOOT/pb-boot-xiaomi_r3p-20190317-61b6d33.img
+87a995dc1c297c0550370bd6c8a5474bc8e5ff3de724cfb3d5fb54e81743e9af  引导程序/Breed/breed-mt7621-xiaomi-r3g-r3p.bin
+b53c85c2d1b5e7ec357c5bbe824f41e27217f789801dd8034791f71673f91d09  Padavan/PB-BOOT 普通版/MI-R3P_3.4.3.9-099.trx
+ffaf1368f1b8f9326f603c69300543bc11737df68da94cba97ba56564ce3573b  Padavan/Breed 版/MI-R3P-breed_3.4.3.9-099.trx
+3586c07d0e36daebb3042bb9900602739856c151025fa7a336c94df95e151c95  Padavan/Breed 版/历史网盘版/MI-R3P-breed_3.4.3.9-099.trx
+b1bf1f39d2c1ff53945301baa6cda98121e53dbc0dcd2a025d0e71203810b9b6  Padavan/SPI 改造机/MI-R3P-spi_3.4.3.9-099.trx
+910b875daf502c00a982a92d163298a40737ddc8bc8162df433b13b1587c0442  恢复资料/原厂内核/kernel0.bin
+3980b32dee5ad7123c183b3715df64c9b825b12d2c2113dd1453bbc2fa91bfbb  恢复资料/串口 TFTP/openwrt-24.10.4-ramips-mt7621-xiaomi_mi-router-3-pro-initramfs-kernel.bin
+f7e0c5071b456401afc6296004a0bf15a30d55f7776548e9688ff17d7e56b301  恢复资料/SPI 硬件救砖/pb-boot-r3p-spi.bin
+646626e2740c589bfc664783510b35c7502f939246760e3d849a997e489eca03  恢复资料/SPI 硬件救砖/pb-boot-nand-r3p.img
+116f8c4d8b4429adde4dc8e42299586882e6bc893f4745912f6f0118a34c3c04  恢复资料/SPI 硬件救砖/pb-boot-nand-r3p-256KiB.bin
+5477f5cb126fd9b6751d6b605722e107b54cff95397c86edafdab8e7a6de2f9c  恢复资料/SPI 硬件救砖/板图/背面.jpg
+6bfa76cf08e5c88bdc3f2af9d3306a264d9c07868a7b698a195285e8f6ae60cb  恢复资料/SPI 硬件救砖/板图/背面R3P.jpg
+f22490620ce497f8dd84c495305b1a1bb720aaa27d4ad002e8e0cc5859709705  恢复资料/SPI 硬件救砖/板图/微信图片_20190219231742.jpg
+4923f68a408e15adce52e9d6e8881b4525913baccaf8ddf66f17b6d77bcc9065  恢复资料/串口 TFTP/PandoraBox-ralink-mt7621-xiaomi-r3p-initramfs-kernel.bin
+207e383c40e1e8b2dddf6aeae74f0f34476a037ad0d5603cfb81167d729e8bdf  恢复资料/盘古原始参考/救砖说明.txt
+0af9f9301b96dc9bbc2ec51f238db630ffcd9be9aaa0ebd6b77c17ce8ec50afb  恢复资料/盘古原始参考/样机分区表.txt

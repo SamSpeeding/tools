@@ -1,0 +1,157 @@
+{
+  "scope": "Published package metadata, no client execution. Only application assemblies in the .NET bundle for the listed versions. Domain markers are literal matches only. Resources compared by hash only.",
+  "releases": {
+    "v2.0.24": {
+      "source": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.24",
+      "engine_sha256": "8838a2e5caf18cd871c26b7897077af21e794fa4ee5ab03ae538c39111f9832a",
+      "modules": {
+        "hongguo-engine.dll": {
+          "sha256": "a400d05d8486e5b6469bfad2346986ce961dc6fd32de7e1d42f4c0081ef44346",
+          "domain_markers": []
+        },
+        "Hongguo.Core.Interop.dll": {
+          "sha256": "5cb5ed2cb73993610995a97e35fbd59ef738cf6cc2bb34a15e48e2118625abe1",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.Client.dll": {
+          "sha256": "734df5a71bd59292591f08434764ba429eb3425d20b69738b298aa88d6977588",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.dll": {
+          "sha256": "56de6054d79401df87bbedfdee738ceee050737a4d0d2b986c4ea76d0940bdaa",
+          "domain_markers": [
+            "content",
+            "distribution"
+          ],
+          "manifest_resources": [
+            {
+              "size": 5412313,
+              "sha256": "7c5ddfae7065f079414dd447451c238cd1bdc39dffc3bb6d465c96b445082a9a"
+            }
+          ],
+          "resource_count": 1
+        },
+        "Hongguo.Presentation.dll": {
+          "sha256": "81d347f187924a0f3fe61c8b2b44c7d455ce72a3590add3412bed2f60bbccefa",
+          "domain_markers": [
+            "vendor"
+          ]
+        }
+      }
+    },
+    "v2.0.23": {
+      "source": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.23",
+      "engine_sha256": "0ff11c982236b0982d848a3b39485ae14e84e5fad863793a4cacb056a2a281cc",
+      "modules": {
+        "hongguo-engine.dll": {
+          "sha256": "8bcfd5d63dff2306a1cbc2341a175fb0df7c81abdab26c754d78dd5f201c888f",
+          "domain_markers": []
+        },
+        "Hongguo.Core.Interop.dll": {
+          "sha256": "4248ce9174b46f19dd124e1997b67c678bcc134c8782fe3e6d28d179179848db",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.Client.dll": {
+          "sha256": "cdfc5e1a81e94a44e641546bffc83e4a9f28ef175e034ef64ada81ee3e344999",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.dll": {
+          "sha256": "c536b8d7e5715fdfff33f134753c9c71c90793e48a46fb403e0343efb5444774",
+          "domain_markers": [
+            "content",
+            "distribution"
+          ],
+          "manifest_resources": [
+            {
+              "size": 5412313,
+              "sha256": "7c5ddfae7065f079414dd447451c238cd1bdc39dffc3bb6d465c96b445082a9a"
+            }
+          ],
+          "resource_count": 1
+        },
+        "Hongguo.Presentation.dll": {
+          "sha256": "5a844df9bfe949c3d239e5b1dedc5bc82ec65523b09300ea531057e594e81fb6",
+          "domain_markers": [
+            "vendor"
+          ]
+        }
+      }
+    },
+    "v2.0.22": {
+      "source": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.22",
+      "engine_sha256": "9b035e74c391d4ce498c2069465f9c265c1d87c5d72fdcbccaf7416a91fc050d",
+      "modules": {
+        "hongguo-engine.dll": {
+          "sha256": "2547989bfa816850b54f447abb2da150ad997ad5e62a9e0daa1e4f7cf8c5399c",
+          "domain_markers": []
+        },
+        "Hongguo.Core.Interop.dll": {
+          "sha256": "8acbd551b7829863b9843ba28919ef4265448f4d52e3be2bf232a94c4c4bc8ac",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.Client.dll": {
+          "sha256": "e430dd53544b3f8847f300b9452b44b5c22e96b29484e8b57ad19be37a16d300",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.dll": {
+          "sha256": "f77cf6804b6dc75fd0fd64cb5566a60c83479986172b94daa174b6ad512228a1",
+          "domain_markers": [
+            "content",
+            "distribution"
+          ],
+          "manifest_resources": [
+            {
+              "size": 5412313,
+              "sha256": "7c5ddfae7065f079414dd447451c238cd1bdc39dffc3bb6d465c96b445082a9a"
+            }
+          ],
+          "resource_count": 1
+        },
+        "Hongguo.Presentation.dll": {
+          "sha256": "81a15afd8aff79752ba75901b3fde91f2a2889557d42bf0128cc5076a820bf49",
+          "domain_markers": [
+            "vendor"
+          ]
+        }
+      }
+    },
+    "v2.0.16": {
+      "source": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.16",
+      "engine_sha256": "2b770cfe1052d9d306f26d3d0d0efc92a016372127b28db5f7ae7be7c6e3959a",
+      "modules": {
+        "hongguo-engine.dll": {
+          "sha256": "cb737ab6ec2366e214e53fff9a5cc120e3003bf2a4c0fd54f62c456834b294bb",
+          "domain_markers": []
+        },
+        "Hongguo.Core.Interop.dll": {
+          "sha256": "993b8c31edb6f4e666cc14f6662f73e94ee0a9a31cbb56c965ee185db949d569",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.Client.dll": {
+          "sha256": "f99bc28065a3ea2e64925e9884a49a331477f74cde99f7446c8ff292ac432991",
+          "domain_markers": []
+        },
+        "Hongguo.Engine.dll": {
+          "sha256": "8fcc9be201cd1a0b14dec0bf0023380e21e3648ee0ceed9639b6a99809c07ffc",
+          "domain_markers": [
+            "content",
+            "distribution"
+          ],
+          "manifest_resources": [
+            {
+              "size": 5412313,
+              "sha256": "7c5ddfae7065f079414dd447451c238cd1bdc39dffc3bb6d465c96b445082a9a"
+            }
+          ],
+          "resource_count": 1
+        },
+        "Hongguo.Presentation.dll": {
+          "sha256": "f7c1274abd4ed6f51f876235d2a44081631daeecec56b5afd529a3eb957ec5c0",
+          "domain_markers": [
+            "vendor"
+          ]
+        }
+      }
+    }
+  }
+}

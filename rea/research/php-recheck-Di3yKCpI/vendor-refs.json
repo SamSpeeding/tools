@@ -1,0 +1,63 @@
+{
+  "scope": "v2.0.24 static inventory. Methods loading string literals containing hongguodownloader.com. Only UI and engine, excluding commerce and licensing assemblies. No full URLs, keys, or request values saved.",
+  "modules": {
+    "lib/app/HongguoWinUI.dll": {
+      "method_bodies": 3708,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": [
+        "AccountPopup.Privacy_Click",
+        "AccountPopup.Refunds_Click",
+        "AccountPopup.Terms_Click",
+        "App.UpdateApp",
+        "Launch.IsAllowed"
+      ]
+    },
+    "lib/app/Hongguo.Presentation.dll": {
+      "method_bodies": 5291,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": [
+        "<>c__DisplayClass34_0.<FollowUpdateAsked>b__0",
+        "AccountViewModel.Mail",
+        "AccountViewModel.RunAsync",
+        "AnnouncementLinks.IsSafe",
+        "AnnouncementSource..cctor"
+      ]
+    },
+    "lib/app/Hongguo.Engine.Client.dll": {
+      "method_bodies": 4491,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": []
+    },
+    "pc/Hongguo.Presentation.dll": {
+      "method_bodies": 5291,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": [
+        "<>c__DisplayClass34_0.<FollowUpdateAsked>b__0",
+        "AccountViewModel.Mail",
+        "AccountViewModel.RunAsync",
+        "AnnouncementLinks.IsSafe",
+        "AnnouncementSource..cctor"
+      ]
+    },
+    "pc/Hongguo.Engine.Client.dll": {
+      "method_bodies": 4491,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": []
+    },
+    "pc/Hongguo.Core.Interop.dll": {
+      "method_bodies": 301,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": []
+    },
+    "pc/Hongguo.Engine.dll": {
+      "method_bodies": 3552,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": []
+    },
+    "pc/hongguo-engine.dll": {
+      "method_bodies": 77,
+      "read_errors": 0,
+      "direct_vendor_literal_methods": []
+    }
+  }
+}

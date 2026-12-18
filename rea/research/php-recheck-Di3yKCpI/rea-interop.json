@@ -1,0 +1,23 @@
+{
+  "evidence_id": "ev_cc9f7af8793f466e1759d6688c72e675b6cd61ccf415ce889b837bdfeb7e1952",
+  "artifact": {
+    "path": "/Users/tt/tools/rea/research/php-recheck-Di3yKCpI/pc/Hongguo.Core.Interop.dll",
+    "sha256": "5cb5ed2cb73993610995a97e35fbd59ef738cf6cc2bb34a15e48e2118625abe1",
+    "byte_length": 59904,
+    "format": "pe"
+  },
+  "authority": "shipped-artifact",
+  "confidence": "observed",
+  "implementation": "cil",
+  "assembly": "Hongguo.Core.Interop",
+  "frameworks": [
+    ".NETCoreApp,Version=v10.0"
+  ],
+  "coverage": {
+    "state": "complete",
+    "issues": []
+  },
+  "limitations": [
+    "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+  ]
+}

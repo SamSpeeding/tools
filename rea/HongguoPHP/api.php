@@ -115,6 +115,45 @@ function hg_api_search_items(array $cells): array {
     }
     return hg_api_unique($out);
 }
+function hg_api_search_page(array $raw,string $q,array $cursor): array {
+    $offset=$cursor['offset'];
+    if(!isset($raw['search_tabs'])||!is_array($raw['search_tabs']))throw new RuntimeException('平台搜索结构不完整');
+    $tab=$raw['search_tabs'][0]??[];$cells=$tab['data']??[];
+    if(!is_array($cells))throw new RuntimeException('平台搜索列表格式错误');
+    $next=['offset'=>$tab['next_offset']??$offset,'passback'=>$tab['passback']??($cursor['passback']??''),'search_id'=>$tab['search_id']??($cursor['search_id']??'')];
+    $more=hg_api_more($tab['has_more']??false);$warnings=[];
+    $old=['offset'=>$offset,'passback'=>$cursor['passback']??'','search_id'=>$cursor['search_id']??''];
+    if($more&&(!$cells||$next==$old)){$more=false;$warnings[]='平台游标未推进，停止翻页';}
+    return hg_api_page(hg_api_search_items($cells),$more,$more?$next:null,['query'=>$q,'source'=>'search','warnings'=>$warnings]);
+}
+/** App suggestions can include plain words as well as links to real series. */
+function hg_api_suggestions(string $q,callable $request): array {
+    $raw=$request('GET','/reading/bookapi/search/suggest/v',[
+        'q'=>$q,'count'=>'20','search_source'=>'1','tab_type'=>'11']);
+    $rows=$raw['data']['query_result_v2']??null;
+    if(!is_array($rows))throw new RuntimeException('平台搜索建议结构不完整');
+    // Suggestions may contain unrelated popular dramas even for a nonexistent title.
+    $normalize=static fn(string $s): string=>strtolower(preg_replace('/[\s\p{P}\p{Z}]+/u','',$s)??'');
+    $needle=$normalize($q);
+    if($needle==='')throw new InvalidArgumentException('搜索词需要包含有效字符');
+    $items=[];
+    foreach($rows as $row){
+        if(!is_array($row)||!in_array($row['word_type_str']??'',['short_play_name','title'],true))continue;
+        $v=is_array($row['video_data']??null)?$row['video_data']:[];
+        $sid=hg_api_text($v['series_id']??null,$row['keyword']??null);
+        $alias=hg_api_text($row['name']??null);
+        $title=hg_api_text($v['title']??null,$alias);
+        if(!preg_match('/^\d{10,24}$/D',$sid)||$title==='')continue;
+        $matched=str_contains($normalize($title),$needle)?$title:$alias;
+        if(!str_contains($normalize($matched),$needle))continue;
+        $items[]=['series_id'=>$sid,'title'=>$title,'matched_title'=>$matched,'episode_cnt'=>$v['episode_cnt']??null,
+            'intro'=>hg_api_text($v['video_desc']??null),'score'=>$v['score']??'','play_cnt'=>$v['play_cnt']??0,
+            'hot'=>'','cover'=>hg_api_cover($v['cover']??$row['pic_url']??''),'vid'=>(string)($v['vid']??''),
+            'source_type'=>'suggest'];
+    }
+    return hg_api_page(hg_api_unique($items),false,null,['query'=>$q,'source'=>'suggest',
+        'warnings'=>['完整搜索暂不可用（101144），仅显示剧名或别名匹配的搜索建议。部分资料需打开详情查看，建议不支持翻页。']]);
+}
 function hg_api_detail(array $raw,string $sid): array {
     $data=$raw['data'][$sid]['video_data']??null;
     if(!is_array($data)||!isset($data['video_list'])||!is_array($data['video_list']))throw new RuntimeException('平台详情结构不完整');
@@ -166,15 +205,14 @@ function hg_api_dispatch(array $p,?callable $request=null): array {
         if($q===''||preg_match_all('/./us',$q)>100)throw new InvalidArgumentException('q 应为 1–100 个字符');
         $query=['query'=>$q,'tab_name'=>'feed','search_source'=>'1','offset'=>(string)$offset,'count'=>'0','use_correct'=>'true'];
         foreach(['passback','search_id'] as $k)if(!empty($cursor[$k]))$query[$k]=$cursor[$k];
-        $raw=$request('GET','/reading/bookapi/search/tab/v',$query);
-        if(!isset($raw['search_tabs'])||!is_array($raw['search_tabs']))throw new RuntimeException('平台搜索结构不完整');
-        $tab=$raw['search_tabs'][0]??[];$cells=$tab['data']??[];
-        if(!is_array($cells))throw new RuntimeException('平台搜索列表格式错误');
-        $next=['offset'=>$tab['next_offset']??$offset,'passback'=>$tab['passback']??($cursor['passback']??''),'search_id'=>$tab['search_id']??($cursor['search_id']??'')];
-        $more=hg_api_more($tab['has_more']??false);$warnings=[];
-        $old=['offset'=>$offset,'passback'=>$cursor['passback']??'','search_id'=>$cursor['search_id']??''];
-        if($more&&(!$cells||$next==$old)){$more=false;$warnings[]='平台游标未推进，停止翻页';}
-        $out=hg_api_page(hg_api_search_items($cells),$more,$more?$next:null,['query'=>$q,'warnings'=>$warnings]);
+        try{
+            $raw=$request('GET','/reading/bookapi/search/tab/v',$query);
+            $out=hg_api_search_page($raw,$q,$cursor);
+        }catch(RuntimeException $e){
+            // Suggestions do not accept the search cursor. Never repeat page one on a continuation.
+            if($e->getCode()!==101144||$offset!==0||isset($query['passback'])||isset($query['search_id']))throw $e;
+            $out=hg_api_suggestions($q,$request);
+        }
     }elseif($action==='rank'){
         $category=hg_api_choice($p,'category',array_keys(HG_RANKS),'all');$board=hg_api_choice($p,'board',['recommend','hot','new'],'hot');
         [$selected,$boards]=HG_RANKS[$category];

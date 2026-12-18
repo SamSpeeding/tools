@@ -8,13 +8,22 @@ require_once __DIR__.'/common.php';
 
 function hg_model(string $vid): array {
     hg_vid($vid);
-    $json=hg_app_request('POST','/novel/player/video_model/v1/',[],[
-        'biz_param'=>['detail_page_version'=>0,'device_level'=>3,'disable_digg_stat'=>false,
-            'disable_video_relate_book'=>false,'need_all_video_definition'=>true,'need_mp4_align'=>false,
-            'use_os_player'=>false,'use_server_dns'=>false,'video_platform'=>1024],'video_id'=>$vid]);
+    try {
+        $json=hg_app_request('POST','/novel/player/video_model/v1/',[],[
+            'biz_param'=>['detail_page_version'=>0,'device_level'=>3,'disable_digg_stat'=>false,
+                'disable_video_relate_book'=>false,'need_all_video_definition'=>true,'need_mp4_align'=>false,
+                'use_os_player'=>false,'use_server_dns'=>false,'video_platform'=>1024],'video_id'=>$vid]);
+    } catch(RuntimeException $e) {
+        throw new RuntimeException('获取视频模型失败，'.$e->getMessage(),$e->getCode(),$e);
+    }
     $model=$json['data']['video_model']??null;
-    if(is_string($model))$model=json_decode($model,true,512,JSON_THROW_ON_ERROR|JSON_BIGINT_AS_STRING);
-    if(!is_array($model)||empty($model['video_list']))throw new RuntimeException('平台没有返回可用的视频模型');
+    if(is_string($model)){
+        if(trim($model)==='')throw new RuntimeException('平台返回的视频模型为空');
+        try{$model=json_decode($model,true,512,JSON_THROW_ON_ERROR|JSON_BIGINT_AS_STRING);}
+        catch(JsonException $e){throw new RuntimeException('视频模型 JSON 无法解析',0,$e);}
+    }
+    if(!is_array($model)||!$model)throw new RuntimeException('平台返回的视频模型为空或格式无效');
+    if(!is_array($model['video_list']??null)||!$model['video_list'])throw new RuntimeException('视频模型中的视频列表为空或格式无效');
     $json['data']['video_model']=$model;return $json;
 }
 function hg_modelMain(): void {

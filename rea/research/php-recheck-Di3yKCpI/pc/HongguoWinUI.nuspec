@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+<metadata>
+<id>HongguoWinUI</id>
+<title>Hongguo Downloader</title>
+<description>Hongguo Downloader</description>
+<authors>HongguoWinUI</authors>
+<version>2.0.24</version>
+<channel>win</channel>
+<mainExe>HongguoWinUI.exe</mainExe>
+<os>win</os>
+<rid>win-x64</rid>
+<shortcutLocations>Desktop,StartMenuRoot</shortcutLocations>
+<shortcutAumid>velopack.HongguoWinUI</shortcutAumid>
+<releaseNotes><![CDATA[
+Click any name on a drama's page, and see each drama's place in Ranking.
+
+- Click an actor, studio or director on a drama's page to see all their dramas, also for dramas in your Library.
+- Ranking covers show each drama's place in the top corner, and a Downloaded mark when you already have it.
+- A new What's New section in Settings lists every version's changes, and the newest show once after an update.
+- Drama pages show the cast again after a change at Hongguo.
+
+]]></releaseNotes>
+<releaseNotesHtml><![CDATA[
+<p>Click any name on a drama's page, and see each drama's place in Ranking.</p>
+<ul>
+<li>Click an actor, studio or director on a drama's page to see all their dramas, also for dramas in your Library.</li>
+<li>Ranking covers show each drama's place in the top corner, and a Downloaded mark when you already have it.</li>
+<li>A new What's New section in Settings lists every version's changes, and the newest show once after an update.</li>
+<li>Drama pages show the cast again after a change at Hongguo.</li>
+</ul>
+
+]]></releaseNotesHtml>
+<machineArchitecture>x64</machineArchitecture>
+</metadata>
+</package>

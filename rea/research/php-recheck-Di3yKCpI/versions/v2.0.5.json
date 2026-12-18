@@ -1,0 +1,797 @@
+{
+  "release": "https://github.com/M4St3r0/hongguo-downloader/releases/tag/v2.0.5",
+  "archive": "HongguoWinUI-2.0.5-full.nupkg",
+  "total": 728,
+  "selected": {
+    "lib/app/Hongguo.Licensing.dll": [
+      491520,
+      227155,
+      "1b2483c1"
+    ],
+    "lib/app/engine/engine.json": [
+      413,
+      255,
+      "82c36674"
+    ],
+    "lib/app/engine/signer/classes.jar": [
+      3709987,
+      3321866,
+      "1c8604c7"
+    ],
+    "lib/app/engine/signer/stubs.jar": [
+      3986,
+      2656,
+      "2dce4922"
+    ],
+    "lib/app/engine/runtime/release": [
+      135,
+      114,
+      "9808503d"
+    ],
+    "lib/app/engine/runtime/lib/classlist": [
+      72950,
+      9780,
+      "dc566658"
+    ],
+    "lib/app/engine/runtime/lib/jrt-fs.jar": [
+      110507,
+      102767,
+      "fad99cfe"
+    ],
+    "lib/app/engine/runtime/lib/jvm.cfg": [
+      29,
+      31,
+      "64e11bf1"
+    ],
+    "lib/app/engine/runtime/lib/jvm.lib": [
+      1041100,
+      175051,
+      "ccc3f451"
+    ],
+    "lib/app/engine/runtime/lib/modules": [
+      21909372,
+      7161221,
+      "c3d05da1"
+    ],
+    "lib/app/engine/runtime/lib/tzdb.dat": [
+      102820,
+      40727,
+      "e1daddd4"
+    ],
+    "lib/app/engine/runtime/lib/tzmappings": [
+      22143,
+      4852,
+      "3cf9192e"
+    ],
+    "lib/app/engine/runtime/lib/security/blocked.certs": [
+      2527,
+      1360,
+      "d543f366"
+    ],
+    "lib/app/engine/runtime/lib/security/cacerts": [
+      167185,
+      119244,
+      "0b2be8ed"
+    ],
+    "lib/app/engine/runtime/lib/security/default.policy": [
+      10936,
+      1575,
+      "a1a85d42"
+    ],
+    "lib/app/engine/runtime/lib/security/public_suffix_list.dat": [
+      230382,
+      88186,
+      "af04c96a"
+    ],
+    "lib/app/engine/runtime/legal/jdk.unsupported/ADDITIONAL_LICENSE_INFO": [
+      49,
+      51,
+      "15cb3780"
+    ],
+    "lib/app/engine/runtime/legal/jdk.unsupported/ASSEMBLY_EXCEPTION": [
+      44,
+      46,
+      "b5ea3012"
+    ],
+    "lib/app/engine/runtime/legal/jdk.unsupported/LICENSE": [
+      33,
+      35,
+      "384bdaac"
+    ],
+    "lib/app/engine/runtime/legal/jdk.httpserver/ADDITIONAL_LICENSE_INFO": [
+      49,
+      51,
+      "15cb3780"
+    ],
+    "lib/app/engine/runtime/legal/jdk.httpserver/ASSEMBLY_EXCEPTION": [
+      44,
+      46,
+      "b5ea3012"
+    ],
+    "lib/app/engine/runtime/legal/jdk.httpserver/LICENSE": [
+      33,
+      35,
+      "384bdaac"
+    ],
+    "lib/app/engine/runtime/legal/jdk.crypto.ec/ADDITIONAL_LICENSE_INFO": [
+      49,
+      51,
+      "15cb3780"
+    ],
+    "lib/app/engine/runtime/legal/jdk.crypto.ec/ASSEMBLY_EXCEPTION": [
+      44,
+      46,
+      "b5ea3012"
+    ],
+    "lib/app/engine/runtime/legal/jdk.crypto.ec/LICENSE": [
+      33,
+      35,
+      "384bdaac"
+    ],
+    "lib/app/engine/runtime/legal/java.management/ADDITIONAL_LICENSE_INFO": [
+      49,
+      51,
+      "15cb3780"
+    ],
+    "lib/app/engine/runtime/legal/java.management/ASSEMBLY_EXCEPTION": [
+      44,
+      46,
+      "b5ea3012"
+    ],
+    "lib/app/engine/runtime/legal/java.management/LICENSE": [
+      33,
+      35,
+      "384bdaac"
+    ],
+    "lib/app/engine/runtime/legal/java.logging/ADDITIONAL_LICENSE_INFO": [
+      49,
+      51,
+      "15cb3780"
+    ],
+    "lib/app/engine/runtime/legal/java.logging/ASSEMBLY_EXCEPTION": [
+      44,
+      46,
+      "b5ea3012"
+    ],
+    "lib/app/engine/runtime/legal/java.logging/LICENSE": [
+      33,
+      35,
+      "384bdaac"
+    ],
+    "lib/app/engine/runtime/legal/java.instrument/ADDITIONAL_LICENSE_INFO": [
+      49,
+      51,
+      "15cb3780"
+    ],
+    "lib/app/engine/runtime/legal/java.instrument/ASSEMBLY_EXCEPTION": [
+      44,
+      46,
+      "b5ea3012"
+    ],
+    "lib/app/engine/runtime/legal/java.instrument/LICENSE": [
+      33,
+      35,
+      "384bdaac"
+    ],
+    "lib/app/engine/runtime/legal/java.base/ADDITIONAL_LICENSE_INFO": [
+      2114,
+      950,
+      "520f887b"
+    ],
+    "lib/app/engine/runtime/legal/java.base/aes.md": [
+      1444,
+      772,
+      "d041eac1"
+    ],
+    "lib/app/engine/runtime/legal/java.base/asm.md": [
+      1584,
+      874,
+      "90d45d8a"
+    ],
+    "lib/app/engine/runtime/legal/java.base/ASSEMBLY_EXCEPTION": [
+      1522,
+      745,
+      "0ca3ab2b"
+    ],
+    "lib/app/engine/runtime/legal/java.base/c-libutl.md": [
+      1556,
+      817,
+      "fbc16aa1"
+    ],
+    "lib/app/engine/runtime/legal/java.base/cldr.md": [
+      9130,
+      3712,
+      "b0dbe91c"
+    ],
+    "lib/app/engine/runtime/legal/java.base/icu.md": [
+      11086,
+      3902,
+      "c5a4f067"
+    ],
+    "lib/app/engine/runtime/legal/java.base/LICENSE": [
+      19274,
+      7238,
+      "d5b79b3b"
+    ],
+    "lib/app/engine/runtime/legal/java.base/public_suffix.md": [
+      17785,
+      5720,
+      "a928aad2"
+    ],
+    "lib/app/engine/runtime/legal/java.base/siphash.md": [
+      8256,
+      3349,
+      "15d3c2fb"
+    ],
+    "lib/app/engine/runtime/legal/java.base/unicode.md": [
+      2384,
+      1233,
+      "76c690d5"
+    ],
+    "lib/app/engine/runtime/legal/java.base/wepoll.md": [
+      1454,
+      791,
+      "d2cd7ff2"
+    ],
+    "lib/app/engine/runtime/legal/java.base/zlib.md": [
+      1010,
+      546,
+      "682a204f"
+    ],
+    "lib/app/engine/runtime/conf/logging.properties": [
+      2732,
+      951,
+      "57902e37"
+    ],
+    "lib/app/engine/runtime/conf/net.properties": [
+      7504,
+      2622,
+      "c9978f50"
+    ],
+    "lib/app/engine/runtime/conf/security/java.policy": [
+      2293,
+      505,
+      "a04e776f"
+    ],
+    "lib/app/engine/runtime/conf/security/java.security": [
+      68779,
+      18990,
+      "e2855203"
+    ],
+    "lib/app/engine/runtime/conf/security/policy/README.txt": [
+      2390,
+      1023,
+      "7ce0f408"
+    ],
+    "lib/app/engine/runtime/conf/security/policy/unlimited/default_local.policy": [
+      193,
+      142,
+      "7e3fc6ad"
+    ],
+    "lib/app/engine/runtime/conf/security/policy/unlimited/default_US_export.policy": [
+      146,
+      119,
+      "ededdfc4"
+    ],
+    "lib/app/engine/runtime/conf/security/policy/limited/default_local.policy": [
+      647,
+      211,
+      "663da83b"
+    ],
+    "lib/app/engine/runtime/conf/security/policy/limited/default_US_export.policy": [
+      146,
+      119,
+      "ededdfc4"
+    ],
+    "lib/app/engine/runtime/conf/security/policy/limited/exempt_local.policy": [
+      566,
+      222,
+      "24d96ccc"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-console-l1-1-0.dll": [
+      22056,
+      7759,
+      "b381aa82"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-console-l1-2-0.dll": [
+      22096,
+      7824,
+      "1a71b8d1"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-datetime-l1-1-0.dll": [
+      22096,
+      7589,
+      "4d65bdc8"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-debug-l1-1-0.dll": [
+      22096,
+      7595,
+      "91fea936"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-errorhandling-l1-1-0.dll": [
+      22096,
+      7656,
+      "9dff9ef5"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-fibers-l1-1-0.dll": [
+      22056,
+      7582,
+      "d8ee255e"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-file-l1-1-0.dll": [
+      26168,
+      8844,
+      "8936d669"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-file-l1-2-0.dll": [
+      22056,
+      7600,
+      "60d97c6d"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-file-l2-1-0.dll": [
+      22056,
+      7743,
+      "ef735ecc"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-handle-l1-1-0.dll": [
+      22096,
+      7616,
+      "9d7445b3"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-heap-l1-1-0.dll": [
+      22056,
+      7786,
+      "fba37a89"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-interlocked-l1-1-0.dll": [
+      22072,
+      7671,
+      "2916d845"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-libraryloader-l1-1-0.dll": [
+      22056,
+      7957,
+      "5561a620"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-localization-l1-2-0.dll": [
+      22080,
+      8562,
+      "0ed8f15b"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-memory-l1-1-0.dll": [
+      22056,
+      7794,
+      "96150aeb"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-namedpipe-l1-1-0.dll": [
+      22056,
+      7727,
+      "9b25d9a0"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-processenvironment-l1-1-0.dll": [
+      22080,
+      7890,
+      "53cb6ce4"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-processthreads-l1-1-0.dll": [
+      22056,
+      8432,
+      "01cd397a"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-processthreads-l1-1-1.dll": [
+      22072,
+      7847,
+      "d6d9cb99"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-profile-l1-1-0.dll": [
+      22080,
+      7569,
+      "360686a2"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-rtlsupport-l1-1-0.dll": [
+      22096,
+      7845,
+      "4518a4a7"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-string-l1-1-0.dll": [
+      22096,
+      7682,
+      "caae6a2e"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-synch-l1-1-0.dll": [
+      22072,
+      8260,
+      "046f0090"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-synch-l1-2-0.dll": [
+      22072,
+      7889,
+      "9eb8304f"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-sysinfo-l1-1-0.dll": [
+      22080,
+      7979,
+      "a6ae7339"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-timezone-l1-1-0.dll": [
+      22056,
+      7785,
+      "adc7ad01"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-core-util-l1-1-0.dll": [
+      22096,
+      7605,
+      "e0e4c45d"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-conio-l1-1-0.dll": [
+      22080,
+      7974,
+      "8f5858c8"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-convert-l1-1-0.dll": [
+      26192,
+      9211,
+      "39216ba8"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-environment-l1-1-0.dll": [
+      22048,
+      7781,
+      "21be21ee"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-filesystem-l1-1-0.dll": [
+      22080,
+      8481,
+      "9cbb825c"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-heap-l1-1-0.dll": [
+      22080,
+      7955,
+      "b9291598"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-locale-l1-1-0.dll": [
+      22096,
+      7907,
+      "3516e446"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-math-l1-1-0.dll": [
+      30272,
+      11333,
+      "26c7820e"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-multibyte-l1-1-0.dll": [
+      30288,
+      10302,
+      "b5bd891d"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-private-l1-1-0.dll": [
+      75328,
+      23768,
+      "59c12347"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-process-l1-1-0.dll": [
+      22056,
+      8006,
+      "be7594a6"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-runtime-l1-1-0.dll": [
+      26168,
+      9379,
+      "41049bf0"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-stdio-l1-1-0.dll": [
+      26152,
+      9861,
+      "ef4b09b9"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-string-l1-1-0.dll": [
+      26176,
+      10022,
+      "cae92582"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-time-l1-1-0.dll": [
+      22096,
+      8586,
+      "942c817b"
+    ],
+    "lib/app/engine/runtime/bin/api-ms-win-crt-utility-l1-1-0.dll": [
+      22072,
+      7979,
+      "8355387f"
+    ],
+    "lib/app/engine/runtime/bin/instrument.dll": [
+      41984,
+      21148,
+      "be1294b6"
+    ],
+    "lib/app/engine/runtime/bin/java.dll": [
+      139776,
+      60746,
+      "c603a8ea"
+    ],
+    "lib/app/engine/runtime/bin/java.exe": [
+      39936,
+      18596,
+      "12c7772c"
+    ],
+    "lib/app/engine/runtime/bin/javaw.exe": [
+      39936,
+      18655,
+      "e3fe1ee7"
+    ],
+    "lib/app/engine/runtime/bin/jimage.dll": [
+      24064,
+      11921,
+      "13b40e4d"
+    ],
+    "lib/app/engine/runtime/bin/jli.dll": [
+      79360,
+      48837,
+      "51875a00"
+    ],
+    "lib/app/engine/runtime/bin/keytool.exe": [
+      13824,
+      6352,
+      "073d13c5"
+    ],
+    "lib/app/engine/runtime/bin/management.dll": [
+      19456,
+      7831,
+      "df32628c"
+    ],
+    "lib/app/engine/runtime/bin/msvcp140.dll": [
+      557648,
+      190957,
+      "5bc303e3"
+    ],
+    "lib/app/engine/runtime/bin/net.dll": [
+      90112,
+      43372,
+      "a956caef"
+    ],
+    "lib/app/engine/runtime/bin/nio.dll": [
+      71168,
+      31250,
+      "fb11059b"
+    ],
+    "lib/app/engine/runtime/bin/ucrtbase.dll": [
+      1123896,
+      544881,
+      "45865cef"
+    ],
+    "lib/app/engine/runtime/bin/vcruntime140_1.dll": [
+      49744,
+      26890,
+      "7bf0d2dc"
+    ],
+    "lib/app/engine/runtime/bin/vcruntime140.dll": [
+      124496,
+      62178,
+      "8f11b70b"
+    ],
+    "lib/app/engine/runtime/bin/verify.dll": [
+      45568,
+      23787,
+      "38af1505"
+    ],
+    "lib/app/engine/runtime/bin/zip.dll": [
+      77312,
+      46812,
+      "11b3cbfc"
+    ],
+    "lib/app/engine/runtime/bin/server/jvm.dll": [
+      12735488,
+      4917610,
+      "ed3e3bee"
+    ],
+    "lib/app/engine/lib/annotations-23.0.0.jar": [
+      29371,
+      20298,
+      "515ed24b"
+    ],
+    "lib/app/engine/lib/engine.jar": [
+      762965,
+      725781,
+      "34e671f4"
+    ],
+    "lib/app/engine/lib/helper.jar": [
+      340213,
+      314675,
+      "63241711"
+    ],
+    "lib/app/engine/lib/jna-jpms-5.14.0.jar": [
+      1879108,
+      1854121,
+      "93e58ff7"
+    ],
+    "lib/app/engine/lib/kaml-jvm-0.79.0.jar": [
+      198522,
+      184521,
+      "d51aff8a"
+    ],
+    "lib/app/engine/lib/kotlin-stdlib-2.4.21.jar": [
+      1853315,
+      1733356,
+      "28e98665"
+    ],
+    "lib/app/engine/lib/kotlinx-coroutines-core-jvm-1.11.0.jar": [
+      1577052,
+      1446179,
+      "010942d4"
+    ],
+    "lib/app/engine/lib/kotlinx-coroutines-slf4j-1.11.0.jar": [
+      4446,
+      3230,
+      "6b8dafaa"
+    ],
+    "lib/app/engine/lib/kotlinx-datetime-jvm-0.8.0-0.6.x-compat.jar": [
+      753869,
+      688257,
+      "cde12fca"
+    ],
+    "lib/app/engine/lib/kotlinx-io-bytestring-jvm-0.9.1.jar": [
+      22776,
+      20690,
+      "214ac105"
+    ],
+    "lib/app/engine/lib/kotlinx-io-core-jvm-0.9.1.jar": [
+      153576,
+      146427,
+      "b61f8b39"
+    ],
+    "lib/app/engine/lib/kotlinx-serialization-core-jvm-1.12.0.jar": [
+      416396,
+      380768,
+      "21f4cb7b"
+    ],
+    "lib/app/engine/lib/kotlinx-serialization-json-io-jvm-1.12.0.jar": [
+      8685,
+      7398,
+      "c99c3496"
+    ],
+    "lib/app/engine/lib/kotlinx-serialization-json-jvm-1.12.0.jar": [
+      306230,
+      286392,
+      "5d62b8f8"
+    ],
+    "lib/app/engine/lib/ktor-client-content-negotiation-jvm-3.6.0.jar": [
+      32652,
+      29315,
+      "a6ee3581"
+    ],
+    "lib/app/engine/lib/ktor-client-core-jvm-3.6.0.jar": [
+      963192,
+      888066,
+      "c7b60ca6"
+    ],
+    "lib/app/engine/lib/ktor-client-okhttp-jvm-3.6.0.jar": [
+      63998,
+      59460,
+      "174550c6"
+    ],
+    "lib/app/engine/lib/ktor-events-jvm-3.6.0.jar": [
+      6397,
+      5637,
+      "e14dae5a"
+    ],
+    "lib/app/engine/lib/ktor-http-cio-jvm-3.6.0.jar": [
+      134494,
+      125925,
+      "af8df162"
+    ],
+    "lib/app/engine/lib/ktor-http-jvm-3.6.0.jar": [
+      458908,
+      430546,
+      "7c845dd7"
+    ],
+    "lib/app/engine/lib/ktor-io-jvm-3.6.0.jar": [
+      303591,
+      277240,
+      "923546b3"
+    ],
+    "lib/app/engine/lib/ktor-network-jvm-3.6.0.jar": [
+      202163,
+      185470,
+      "c9311591"
+    ],
+    "lib/app/engine/lib/ktor-openapi-schema-jvm-3.6.0.jar": [
+      572250,
+      536598,
+      "4e6026da"
+    ],
+    "lib/app/engine/lib/ktor-serialization-jvm-3.6.0.jar": [
+      23007,
+      20116,
+      "9503bab5"
+    ],
+    "lib/app/engine/lib/ktor-serialization-kotlinx-json-jvm-3.6.0.jar": [
+      26741,
+      23236,
+      "176dc75f"
+    ],
+    "lib/app/engine/lib/ktor-serialization-kotlinx-jvm-3.6.0.jar": [
+      29084,
+      26148,
+      "a9b55388"
+    ],
+    "lib/app/engine/lib/ktor-sse-jvm-3.6.0.jar": [
+      8415,
+      7637,
+      "d7677913"
+    ],
+    "lib/app/engine/lib/ktor-utils-jvm-3.6.0.jar": [
+      397498,
+      371626,
+      "745b9f9a"
+    ],
+    "lib/app/engine/lib/ktor-websocket-serialization-jvm-3.6.0.jar": [
+      7268,
+      6180,
+      "63687c74"
+    ],
+    "lib/app/engine/lib/ktor-websockets-jvm-3.6.0.jar": [
+      192926,
+      181659,
+      "e516c912"
+    ],
+    "lib/app/engine/lib/okhttp-jvm-5.5.0.jar": [
+      961167,
+      910595,
+      "836f57c6"
+    ],
+    "lib/app/engine/lib/okio-jvm-3.18.2.jar": [
+      392462,
+      381228,
+      "16a38578"
+    ],
+    "lib/app/engine/lib/shared-jvm.jar": [
+      434813,
+      415905,
+      "a626e2c0"
+    ],
+    "lib/app/engine/lib/slf4j-api-2.0.19.jar": [
+      70246,
+      62162,
+      "5bbe777f"
+    ],
+    "lib/app/engine/lib/slf4j-nop-2.0.19.jar": [
+      4969,
+      3348,
+      "1572717e"
+    ],
+    "lib/app/engine/lib/snakeyaml-engine-kmp-jvm-3.1.1.jar": [
+      444908,
+      397819,
+      "b5a59c92"
+    ],
+    "lib/app/engine/lib/urlencoder-lib-jvm-1.6.0.jar": [
+      6512,
+      5783,
+      "54f1df9d"
+    ],
+    "lib/app/engine/lib/native/jnidispatch.dll": [
+      254464,
+      109792,
+      "98f30f82"
+    ],
+    "lib/app/engine/ffmpeg/ffmpeg.exe": [
+      6935552,
+      2669943,
+      "487befab"
+    ],
+    "lib/app/engine/ffmpeg/ffprobe.exe": [
+      6705664,
+      2551650,
+      "24460303"
+    ],
+    "lib/app/engine/ffmpeg/LICENSE.txt": [
+      26517,
+      9378,
+      "9a6846c0"
+    ],
+    "lib/app/engine/ffmpeg/README.txt": [
+      909,
+      568,
+      "a3e98804"
+    ]
+  }
+}

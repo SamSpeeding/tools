@@ -1,0 +1,16 @@
+[
+  {
+    "part": "dex",
+    "compressed": 3914490,
+    "uncompressed": 10367780,
+    "magic": "6465780a303335002537ea146c93ff37",
+    "sha256": "202b08b04e91ae29078dbfe2afa809fd4a2e8fe07b645360ae52f2ff376dcb0c"
+  },
+  {
+    "part": "elf",
+    "compressed": 1497823,
+    "uncompressed": 4501136,
+    "magic": "7f454c46020101000000000000000000",
+    "sha256": "c6831ab265a0cb76dacfa3b7041e9ea0f706490106a74e12f39058671cc14fe3"
+  }
+]

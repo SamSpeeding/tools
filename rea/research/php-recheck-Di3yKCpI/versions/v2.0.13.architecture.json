@@ -1,0 +1,42 @@
+{
+  "tag": "v2.0.13",
+  "source": "GitHub release ZIP selected members only, CRC32 checked",
+  "parts": {
+    "Hongguo.Licensing.dll": {
+      "size": 491520,
+      "sha256": "43a109d18129d81b073fdd48344474e82488d493e34b2e114dae7b3ccfebc74a",
+      "markers": [
+        "activation",
+        "author_domain",
+        "free_limit",
+        "user_access"
+      ],
+      "references_http_assembly": true,
+      "related_application_assemblies": [],
+      "method_categories": {
+        "quota_or_usage": 11,
+        "authorization": 53,
+        "platform_security": 0,
+        "video_models": 0
+      }
+    },
+    "engine.jar": {
+      "size": 843927,
+      "sha256": "e0e97cd72a40ff37461c97978ca69099a9939d3f7dc82b627c261352f2098f48",
+      "class_count": 322,
+      "occurrences_by_class": {
+        "catalog_domain": 5
+      },
+      "mixed_vendor_and_model": 0
+    },
+    "helper.jar": {
+      "size": 364418,
+      "sha256": "3f383f911bad3dcd58196bcb30588a98a4142647330e032c74fcbbb4a7ef5343",
+      "class_count": 157,
+      "occurrences_by_class": {
+        "user_access": 8
+      },
+      "mixed_vendor_and_model": 0
+    }
+  }
+}
