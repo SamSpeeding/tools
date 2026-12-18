@@ -1,0 +1,97 @@
+{
+  "scope": "Loopback test only. Synthetic model and historical clear MP4. No live platform request, signature, decryption or new episode.",
+  "source": "HongguoDesktop/docs/evidence/downloads/坠崖捡个参娃娃_7689863296106646590/第002集_1080p.mp4",
+  "errors": {
+    "zero_bytes": {
+      "source_http": 200,
+      "source_body_bytes": 0,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "whitespace": {
+      "source_http": 200,
+      "source_body_bytes": 3,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "invalid_json": {
+      "source_http": 200,
+      "source_body_bytes": 1,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "http_401": {
+      "source_http": 401,
+      "source_body_bytes": 0,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "http_403": {
+      "source_http": 403,
+      "source_body_bytes": 0,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "http_429": {
+      "source_http": 429,
+      "source_body_bytes": 0,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "business_error": {
+      "source_http": 200,
+      "source_body_bytes": 29,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "no_model": {
+      "source_http": 200,
+      "source_body_bytes": 20,
+      "actions_checked": 3,
+      "local_http": 502
+    },
+    "no_tracks": {
+      "source_http": 200,
+      "source_body_bytes": 51,
+      "actions_checked": 3,
+      "local_http": 502
+    }
+  },
+  "model_calls": 34,
+  "media_calls_on_errors": 0,
+  "verified_ranges": [
+    [
+      0,
+      1023
+    ],
+    [
+      262121,
+      262499
+    ],
+    [
+      2240419,
+      2242466
+    ],
+    [
+      4480326,
+      4480837
+    ]
+  ],
+  "download_blocks": 18,
+  "download_bytes": 4480838,
+  "download_matches_source": true,
+  "sha256": "ffbfcfb34273e650cc4c02a2221959a69a33b8cc46685a62dec352edafdad794",
+  "ffmpeg": "passed",
+  "AVFoundation": {
+    "audio_end": 62.43986394557823,
+    "both_readers_completed": true,
+    "decoded_audio_buffers": 371,
+    "decoded_video_frames": 1872,
+    "duration_seconds": 62.415,
+    "height": 1920,
+    "isPlayable": true,
+    "local_only": true,
+    "video_end": 62.36666666666667,
+    "width": 1080
+  }
+}

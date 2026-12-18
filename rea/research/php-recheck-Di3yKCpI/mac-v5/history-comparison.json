@@ -1,0 +1,27 @@
+{
+  "scope": "Offline JSON envelopes in the research directory, at most 16 MiB per file. Counts may include duplicate requests.",
+  "post_runs_with_empty_upstream": 3,
+  "detail_episode_count": 74,
+  "sample_matches_test_episode_and_series": true,
+  "sample_bytes": 4480838,
+  "batch_entries_by_archive": {
+    "latest-installer-20261026": 24,
+    "get-batch-limit-20261016": 117,
+    "get-batch-live-20261016": 48
+  },
+  "batch_entries_matching_episode": {
+    "latest-installer-20261026": 4,
+    "get-batch-limit-20261016": 8,
+    "get-batch-live-20261016": 8
+  },
+  "matching_entries_expired_at_post_test": 20,
+  "matching_entries_by_number_of_tracks": {
+    "5": 20
+  },
+  "matching_entries_by_1080p_declared_bytes": {
+    "4507067": 20
+  },
+  "single_model_records_by_request_id": {
+    "other_episode": 2
+  }
+}
