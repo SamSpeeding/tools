@@ -1,0 +1,11 @@
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+dist/
+*.app/
+*.dmg
+*.dmg.sha256
+!releases/*.dmg
+!releases/*.dmg.sha256
